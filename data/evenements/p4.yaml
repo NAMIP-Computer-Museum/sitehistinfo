@@ -23,7 +23,7 @@
 - id: e0379
   date: 1979 jan
   annee: 1979
-  texte: 'IBM annonce les **43XX** (Serie "E" ou Serie 4300) Technologie : chips de 64 K multicouches.'
+  texte: 'IBM annonce les **43XX** (Série "E" ou Série 4300). Technologie : chips de 64 K multicouches.'
   constructeurs:
   - IBM
   nature: machine
@@ -32,7 +32,7 @@
 - id: e0380
   date: 1979 mars
   annee: 1979
-  texte: face au **4331**, Bull annonce les 64 DPS 2,4 et 6 .
+  texte: face au **4331**, Bull annonce les 64 DPS 2, 4 et 6.
   constructeurs:
   - Bull
   nature: machine
@@ -50,7 +50,7 @@
 - id: e0382
   date: 1979 sep
   annee: 1979
-  texte: 'Annonce des premiers **Bull DPS7: 7/60, 7/70, 7/80 sous GCOS 64E** Disques MSU 0555 de 0,635 Gb'
+  texte: 'Annonce des premiers **Bull DPS7: 7/60, 7/70, 7/80 sous GCOS 64E**. Disques MSU 0555 de 0,635 Gb'
   constructeurs:
   - Bull
   nature: machine
@@ -85,7 +85,7 @@
 - id: e0386
   date: '1980'
   annee: 1980
-  texte: Microsoft s'installe à Seattle et décide IBM d'équiper ses premiers PC de **MS-DOS**
+  texte: Microsoft s'installe à Seattle et décide IBM à équiper ses premiers PC de **MS-DOS**
   nature: machine
   themes:
   - Ordinateurs et calculateurs
@@ -93,14 +93,14 @@
 - id: e0387
   date: '1980'
   annee: 1980
-  texte: Microsoft s'installe à Seattle et décide IBM d'équiper ses premiers PC de **MS-DOS**
+  texte: Microsoft s'installe à Seattle et décide IBM à équiper ses premiers PC de **MS-DOS**
   themes:
   - Ordinateurs et calculateurs
 
 - id: e0388
   date: '1980'
   annee: 1980
-  texte: John Mac Afee serait le premier à avoir produit un anti-virus. Il fondera sa société quelques années plus
+  texte: John McAfee serait le premier à avoir produit un anti-virus. Il fondera sa société quelques années plus
     tard.
   themes:
   - Sécurité et chiffrement
@@ -144,7 +144,7 @@
   date: '1980'
   annee: 1980
   texte: Digital Equipment Company, DEC, devient le second constructeur informatique après IBM. Position qu'il maintiendra
-    une dizaine d'année.
+    une dizaine d'années.
   constructeurs:
   - DEC
   source: '[http://en.wikipedia.org/wiki/Digital\_Equipment\_Corporation](http://en.wikipedia.org/wiki/Digital_Equipment_Corporation)'
@@ -152,7 +152,7 @@
 - id: e0394
   date: 1980 jan
   annee: 1980
-  texte: Siemens annone la serie **7500** sous **BS 2000**, face à la série E d'IBM.
+  texte: Siemens annonce la série **7500** sous **BS 2000**, face à la série E d'IBM.
   nature: machine
   source: Market Flash n° 148
 
@@ -178,8 +178,8 @@
 - id: e0397
   date: '1981'
   annee: 1981
-  texte: Commercialisation de l' **Osborne 1, considéré** comme le premier ordinateur "transportable". Il n'avait
-    pas de batteries et pesait 11 kg. processeur 4 Mhz.
+  texte: Commercialisation de l'**Osborne 1, considéré** comme le premier ordinateur "transportable". Il n'avait
+    pas de batteries et pesait 11 kg. Processeur 4 Mhz.
   nature: machine
   themes:
   - Ordinateurs et calculateurs
@@ -189,7 +189,7 @@
 - id: e0398
   date: '1981'
   annee: 1981
-  texte: '**Sony** lance le **Mavica** (Magnetic Video Camera). Premier **appareil photo numérique** ! il stocke
+  texte: '**Sony** lance le **Mavica** (Magnetic Video Camera). Premier **appareil photo numérique** ! Il stocke
     les photos numériquement sur une mini-disquette d''une capacité de cinquante photos. Avec des accessoires supplémentaires,
     il est possible de visualiser les photographies sur un téléviseur, les imprimer ou les envoyer par le réseau
     téléphonique, sans possibilité de retouche'
@@ -203,8 +203,8 @@
 - id: e0399
   date: 1981 aout
   annee: 1981
-  texte: Lancement de **IBM PC ( IBM 5150)** (inexplicablement associé dans sa pub avec Charlot) processeur Intel
-    8088, 4,77Mhz, 64 K de Ram Le choix **MS-Dos** en fera un standard de fait en matière d'OS pour PC.
+  texte: Lancement de **IBM PC (IBM 5150)** (inexplicablement associé dans sa pub avec Charlot). Processeur Intel
+    8088, 4,77Mhz, 64 K de Ram. Le choix **MS-Dos** en fera un standard de fait en matière d'OS pour PC.
   constructeurs:
   - IBM
   nature: machine
@@ -216,7 +216,7 @@
 - id: e0400
   date: 1981 dec
   annee: 1981
-  texte: John Walker résume le projer d'un software pour la conception d'objets industriels. Ce sera **Autocad**
+  texte: John Walker résume le projet d'un software pour la conception d'objets industriels. Ce sera **Autocad**
     de **AutoDesk**.
   source: '[http://www.fourmilab.ch/autofile/www/tableofcontents2\_117.html](http://www.fourmilab.ch/autofile/www/tableofcontents2_117.html)'
 
@@ -232,7 +232,7 @@
 - id: e0402
   date: '1982'
   annee: 1982
-  texte: Honeywell annonce le DPS 88 destiné à remplacer la série DPS 66. mais sa performance s'avérera trop faible
+  texte: Honeywell annonce le DPS 88 destiné à remplacer la série DPS 66, mais sa performance s'avérera trop faible
     face à la concurrence, ce qui poussera Bull à négocier avec NEC un autre support pour GCOS 8.
   constructeurs:
   - Bull
@@ -252,8 +252,8 @@
 - id: e0404
   date: '1982'
   annee: 1982
-  texte: ': la European Conference of Postal and Telecommunications Administrations (CEPT) crée un commité special
-    consacré à définir des normes européennes en matière de téléphonie mobile. (**GSM**) On peut faire aussi coincider
+  texte: ': la European Conference of Postal and Telecommunications Administrations (CEPT) crée un comité spécial
+    consacré à définir des normes européennes en matière de téléphonie mobile (**GSM**). On peut faire aussi coïncider
     cette année avec l’émission aux US du premier « **SMS** » : « Happy Christmas ».'
   themes:
   - Réseaux et télécoms
@@ -262,14 +262,14 @@
 - id: e0405
   date: 1982 fev
   annee: 1982
-  texte: '**Sun Microsystem** pdémarre avec une première station de travail'
+  texte: '**Sun Microsystems** démarre avec une première station de travail'
   constructeurs:
   - Sun
 
 - id: e0406
   date: 1982 avrl
   annee: 1982
-  texte: Nationalisation de **CII-HB** par le gouvernement français. Ceci du au fait que Honeywell veut vendre sa
+  texte: Nationalisation de **CII-HB** par le gouvernement français. Ceci dû au fait que Honeywell veut vendre sa
     division Information System et Bull se doit de la racheter pour garder GCOS 8.
   constructeurs:
   - Bull
@@ -313,7 +313,7 @@
 - id: e0411
   date: '1983'
   annee: 1983
-  texte: Début des opérations de **Sun Microsystem** **en Europe**. Sun passe accord avec Computervision.
+  texte: Début des opérations de **Sun Microsystems** **en Europe**. Sun passe un accord avec Computervision.
   constructeurs:
   - Sun
   themes:
@@ -331,8 +331,8 @@
 - id: e0413
   date: '1983'
   annee: 1983
-  texte: 'Commercialisation aux USA du premier téléphone mobile portable : le Dyna-Tech 8000 X de Motorola. Inventé
-    10 ans plus tôt par Martin Cooper de Motorola. Aussi encombrant et pesant qu''un Walkie-Tolkie de l''époque,
+  texte: 'Commercialisation aux USA du premier téléphone mobile portable : le DynaTAC 8000 X de Motorola. Inventé
+    10 ans plus tôt par Martin Cooper de Motorola. Aussi encombrant et pesant qu''un Walkie-Talkie de l''époque,
     muni d''un clavier à touches.'
   constructeurs:
   - Motorola
@@ -353,9 +353,9 @@
 - id: e0415
   date: '1983'
   annee: 1983
-  texte: Paul Mockapetris, à l'université de Southern California met au point le système **d'adressage DNS**. Ce
-    système permet l'adressage des composants d'un réseau d'ordinateurs. En l'occurrence Arpanet. Met il reste à
-    la base du système d'adressage I**nternet** actuel
+  texte: Paul Mockapetris, à l'université de Southern California, met au point le système **d'adressage DNS**. Ce
+    système permet l'adressage des composants d'un réseau d'ordinateurs. En l'occurrence Arpanet. Mais il reste à
+    la base du système d'adressage **Internet** actuel
   themes:
   - Ordinateurs et calculateurs
   - Réseaux et télécoms
@@ -383,7 +383,7 @@
 - id: e0418
   date: '1984'
   annee: 1984
-  texte: H.P. lance sa première **imprimante lazer**. La première d'une longue série !
+  texte: H.P. lance sa première **imprimante laser**. La première d'une longue série !
   constructeurs:
   - HP
   source: GN
@@ -391,7 +391,7 @@
 - id: e0419
   date: '1984'
   annee: 1984
-  texte: '**Sun** licencie le protocole d''échange de fichier en ligne **NFS**'
+  texte: '**Sun** licencie le protocole d''échange de fichiers en ligne **NFS**'
   source: '[http://www.sun.com](http://www.sun.com)'
 
 - id: e0420
@@ -466,8 +466,7 @@
 - id: e0427
   date: '1985'
   annee: 1985
-  texte: Michael Stonebraker crée la base de données **Postgres** (Post Ingres). Ce nom sera changé en 1996 en Postgre
-    SQL
+  texte: Michael Stonebraker crée la base de données **Postgres** (Post Ingres). Ce nom sera changé en 1996 en PostgreSQL
   nature: technique
   themes:
   - Logiciels et langages
@@ -513,8 +512,8 @@
 - id: e0432
   date: 1985 aout
   annee: 1985
-  texte: IBM dans sa "Computer Gallery" crée un **musée** de l'informatique IBM Il sera hélas dispersé quelques
-    années plus tard. Voir à la Maison de la Métalurgfie
+  texte: IBM dans sa "Computer Gallery" crée un **musée** de l'informatique IBM. Il sera hélas dispersé quelques
+    années plus tard. Voir à la Maison de la Métallurgie
   constructeurs:
   - IBM
   themes:
@@ -524,14 +523,14 @@
 - id: e0433
   date: 1986 janv
   annee: 1986
-  texte: Il n'y a encore que 5 compagnies qui ont pris un nom de domaine .com . Parmi elles, DEC, Northrop et Xerox.
+  texte: Il n'y a encore que 5 compagnies qui ont pris un nom de domaine .com. Parmi elles, DEC, Northrop et Xerox.
   nature: technique
   source: whoisd service
 
 - id: e0434
   date: '1986'
   annee: 1986
-  texte: Les câbles à fibres optique commencent à remplacer les cables télécom traditionels
+  texte: Les câbles à fibres optiques commencent à remplacer les cables télécom traditionnels
   nature: technique
   themes:
   - Réseaux et télécoms
@@ -589,7 +588,7 @@
 - id: e0440
   date: 1986 juillet
   annee: 1986
-  texte: 'Bull **CP8** conclu un contrat avec Crédit Européen Lux : CP8 sur **cartes Visa**'
+  texte: 'Bull **CP8** conclut un contrat avec Crédit Européen Lux : CP8 sur **cartes Visa**'
   constructeurs:
   - Bull
   lieux:
@@ -609,9 +608,9 @@
 - id: e0442
   date: '1987'
   annee: 1987
-  texte: Création d'un logiciel de présentation, nommé **PowerPoint** et initialement définit pour Apple. Très vite
+  texte: Création d'un logiciel de présentation, nommé **PowerPoint** et initialement défini pour Apple. Très vite
     racheté par Microsoft qui en fera un produit phare de sa suite bureautique. On finira par parler de "PowerPointmania"
-    tellement on usera et abusera de ce logisiel dans les présentations via PC.
+    tellement on usera et abusera de ce logiciel dans les présentations via PC.
   themes:
   - Ordinateurs et calculateurs
   - Logiciels et langages
@@ -621,8 +620,8 @@
 - id: e0443
   date: '1987'
   annee: 1987
-  texte: Conception d'une architecture cognitive et symbolique, SOAR, qui permetra la programmation de systèmes
-    experts, précédant ainsi les systèmes d'Intelligence Artificilelle. Né par trois savants à l'Université Carnegie-Melon.
+  texte: Conception d'une architecture cognitive et symbolique, SOAR, qui permettra la programmation de systèmes
+    experts, précédant ainsi les systèmes d'Intelligence Artificielle. Né par trois savants à l'Université Carnegie-Mellon.
   themes:
   - Intelligence artificielle
   source: '[Soar (architecture cognitive) — Wikipédia (wikipedia.org)](https://fr.wikipedia.org/wiki/Soar_%28architecture_cognitive%29)'
@@ -631,7 +630,7 @@
   date: 1987 sept
   annee: 1987
   texte: Adoption de la norme **GSM par 13 pays européens**. Cela va permettre l'industrialisation massive du tél
-    portable , surtout à partir des années 90.
+    portable, surtout à partir des années 90.
   themes:
   - Réseaux et télécoms
   source: GN
@@ -639,7 +638,7 @@
 - id: e0445
   date: '1987'
   annee: 1987
-  texte: IBM lance le système d'exploitation multitâche **OS/2** , en collaboration avec Microsoft. Destiné aux
+  texte: IBM lance le système d'exploitation multitâche **OS/2**, en collaboration avec Microsoft. Destiné aux
     PC, en particulier à IBM PS/2, il se pose en concurrent à Windows et Unix. Le IBM PS/2 peut avoir jusque 20
     MB de RAM et 230 MB sur disque. 1 ou 2 disquettes de3 1/4 " y font leur apparition.
   constructeurs:
@@ -670,7 +669,7 @@
 - id: e0448
   date: 1988 jun
   annee: 1988
-  texte: IBM annonce le **AS400**, système succédant au Systeme 38
+  texte: IBM annonce le **AS400**, système succédant au Système 38
   constructeurs:
   - IBM
   nature: machine
@@ -686,7 +685,7 @@
 - id: e0450
   date: 1988 aout
   annee: 1988
-  texte: Unisys rachète **Convergent Technologies** , car il commercialise leur système Bull aussi, c'est le Q400.
+  texte: Unisys rachète **Convergent Technologies**, car il commercialise leur système. Bull aussi, c'est le Q400.
     Toutefois les accords passés restent valables
   nature: machine
   themes:
@@ -695,8 +694,8 @@
 - id: e0451
   date: '1989'
   annee: 1989
-  texte: 'Chercheur au CERN, Tim Berners-Lee élabore les premiers éléments propres internet : **HTML** (Hypertext
-    Markup Lang. et http (Hypertext Transfer Protocol et **URL** (Universal Resource Locator). +infos'
+  texte: 'Chercheur au CERN, Tim Berners-Lee élabore les premiers éléments propres à internet : **HTML** (Hypertext
+    Markup Lang.) et http (Hypertext Transfer Protocol) et **URL** (Universal Resource Locator). +infos'
   themes:
   - Réseaux et télécoms
   source: LLE 19/06/99 et 14 /03/09
@@ -736,8 +735,8 @@
   date: '1989'
   annee: 1989
   texte: Création du [European Telecommunications Standards Institute](http://en.wikipedia.org/wiki/European_Telecommunications_Standards_Institute)
-    (ETSI) qui remplace le CEPT. Désormais valable pour toute l’Europe occidentale, le standard en **téléphonie
-    mobile** est régi par cet institut. Une bande se 900 MHz est définie pour le **GSM**.
+    (ETSI) qui remplace la CEPT. Désormais valable pour toute l’Europe occidentale, le standard en **téléphonie
+    mobile** est régi par cet institut. Une bande de 900 MHz est définie pour le **GSM**.
   themes:
   - Composants et mémoires
   - Réseaux et télécoms
@@ -786,8 +785,8 @@
 - id: e0460
   date: 1990 jan
   annee: 1990
-  texte: 'Début de la grande crise de l''Informatique traditionnelle au niveau mondial Toutes les grandes sociétés
-    licencient et revoient leurs stratégie Causes : forte concurrence sur les **sytèmes ouverts et les P.C**. et
+  texte: 'Début de la grande crise de l''Informatique traditionnelle au niveau mondial. Toutes les grandes sociétés
+    licencient et revoient leurs stratégies. Causes : forte concurrence sur les **systèmes ouverts et les P.C**. et
     les fabricants de "clones" PC vont casser les prix.'
   themes:
   - Ordinateurs et calculateurs
@@ -846,7 +845,7 @@
 - id: e0466
   date: '1991'
   annee: 1991
-  texte: '**Sun Microsystem** installe une filiale en Belgique'
+  texte: '**Sun Microsystems** installe une filiale en Belgique'
   lieux:
   - Belgique
   themes:
@@ -893,7 +892,7 @@
 - id: e0471
   date: '1991'
   annee: 1991
-  texte: Essor de ll'architecture **RISC** (Reduce Instruction Set Comp.), pour les stations de travail, en particulier
+  texte: Essor de l'architecture **RISC** (Reduced Instruction Set Comp.), pour les stations de travail, en particulier
     chez SUN
   nature: technique
   source: '[www.privateline.com](http://www.privateline.com)'
@@ -901,7 +900,7 @@
 - id: e0472
   date: '1991'
   annee: 1991
-  texte: 'Linus Torvalds de Helsinski réunit une équipe de programmeurs et ils créent le noyau ld''un nouvel operating
+  texte: 'Linus Torvalds de Helsinki réunit une équipe de programmeurs et ils créent le noyau d''un nouvel operating
     system : **LINUX**'
   nature: machine
   themes:
@@ -911,7 +910,7 @@
 - id: e0473
   date: '1991'
   annee: 1991
-  texte: Premières spécifications des normes du protocole **TCP/IP** , qui existe depuis 82, et qui sera largement
+  texte: Premières spécifications des normes du protocole **TCP/IP**, qui existe depuis 82, et qui sera largement
     utilisé pour Internet.
   themes:
   - Réseaux et télécoms
@@ -920,7 +919,7 @@
 - id: e0474
   date: '1991'
   annee: 1991
-  texte: '**ATT** Information Solution rachète **NCR**., Dans le même temps, ATT rachète **Teradata** qui est joint
+  texte: '**ATT** Information Solution rachète **NCR**. Dans le même temps, ATT rachète **Teradata** qui est joint
     au groupe NCR. Teradata est un spécialiste du stockage des données.'
   constructeurs:
   - NCR
@@ -932,7 +931,7 @@
   date: 1991 juil
   annee: 1991
   texte: le 19 juillet, premier test en Belgique du système de **vote électronique**, dans les cantons de Verlaine
-    et Waarschot. Sytèmes présentés par Bull et Philips.
+    et Waarschot. Systèmes présentés par Bull et Philips.
   constructeurs:
   - Bull
   lieux:
@@ -942,7 +941,7 @@
 - id: e0476
   date: 1991 aout
   annee: 1991
-  texte: Apparition du noyau **Linux** 0.01 développé par Linus Torvald. Complété par la suite, gratuit, il se posera
+  texte: Apparition du noyau **Linux** 0.01 développé par Linus Torvalds. Complété par la suite, gratuit, il se posera
     en concurrent de Unix et Windows pour les utilisateurs privés.
   themes:
   - Logiciels et langages

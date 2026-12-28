@@ -5,7 +5,7 @@
   - {abrege: Bull Saga, variantes: "Bull La Saga", reference: "Patrick de Gmeline, *Bull, la saga de l'informatique franco-européenne*, éd. de Venise, 2006 (également document interne, 2007)"}
   - {abrege: Gardner, reference: "*Histoire des machines logiques*"}
   - {abrege: HUC, reference: "*Histoire universelle des chiffres*, Robert Laffont, 1994"}
-  - {abrege: Lars Eide, variantes: "Lars Heide", reference: "*Punched-Card Systems and the Early Information Explosion 1880-1945*, The Johns Hopkins University Press, Baltimore, 2009"}
+  - {abrege: Lars Heide, reference: "*Punched-Card Systems and the Early Information Explosion 1880-1945*, The Johns Hopkins University Press, Baltimore, 2009"}
   - {abrege: SIE, reference: "*Histoire d'entreprises, Siemens*, éd. Institute, Paris, 1990"}
   - {abrege: VdP, reference: "D. Van der Plassche, *La Grande Trappe*, Comp Press, 1995"}
   - {abrege: "", reference: "Michael R. Williams, *A History of Computing Technology*, Prentice-Hall, Englewood Cliffs, NJ, 1985 (ISBN 0-13-389917-9)"}
@@ -60,6 +60,6 @@
   - {abrege: BG, reference: "Bill Gates"}
   - {abrege: Encarta, reference: "Encyclopédie Microsoft Encarta"}
   - {abrege: Guilliers, reference: "www.citeweb.net/guillers/his_info/_index.html (consulté en mai 1999)"}
-  - {abrege: Ken Polsson, variantes: "Ken Polssen, Ken Poisson", reference: "http://www.islandnet.com/~kpolsson/comphist/"}
+  - {abrege: Ken Polsson, reference: "http://www.islandnet.com/~kpolsson/comphist/"}
   - {abrege: "LLE 11/7/98", reference: "Article de *La Libre Entreprise* sur Marc Lassus"}
   - {abrege: Mark Brader, variantes: "Marc Brader", reference: "[A Chronology of Digital Computing Machines](http://www.davros.org/misc/chronology.html) (consulté en octobre 2000)"}
