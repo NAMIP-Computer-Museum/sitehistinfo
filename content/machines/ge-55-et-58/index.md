@@ -27,17 +27,17 @@ Mémoire centrale de 2.500 ou 5.000 caractères.
 
 Sa conception initiale est purement Bull, date des années 1964. En interne : "La machine de Bouvier" ou Gamma 5.
 
-Commercialisé en 1966 il se se nomma Gamma 53 ou 55.
+Commercialisé en 1966 il se nomma Gamma 53 ou 55.
 
 Le clavier et le perforateur sont des éléments de la poinçonneuse P112.\
 L'imprimante MB50 est d'origine Olivetti : c'était une télé-imprimante. Son originalité : elle imprimait une première ligne de gauche à droite, la seconde de droite à gauche, et ainsi de suite.\
-Relativement fragile, car non conçue à l'origine pour un usage intensif à 50 car/sec..\
+Relativement fragile, car non conçue à l'origine pour un usage intensif à 50 car/sec.\
 Le lecteur de cartes, face à l'opérateur, est un développement propre au système.\
-Non visible sur la photo, face à l'opérateur se trouve un petit écran de visualisation à 6 positions destiné aux communications entre système et programme et opérateur. Prémisse de l'écran de contrôle devenu courant dans les années 1970.
+Non visible sur la photo, face à l'opérateur se trouve un petit écran de visualisation à 6 positions destiné aux communications entre système et programme et opérateur. Prémices de l'écran de contrôle devenu courant dans les années 1970.
 
 ![](ge-55-2.jpg)
 
-Le système d'exploitation comprenait un langage de programmation type "macro" : le GESAL, facile à utiliser..
+Le système d'exploitation comprenait un langage de programmation type "macro" : le GESAL, facile à utiliser.
 
 Cette machine très originale compta parmi les premiers ordinateurs que l'on pouvait installer dans un environnement de bureau. Elle eut un succès certain en France et au Benelux.
 
@@ -48,7 +48,7 @@ Les plots de visualisation numériques sont visibles également, face à l'opér
 
 **Le Bull GE 53**
 
-Resta une variante "marketing" du GE55 : mêmes fonctionnalités, mais plus limitées. (voir tableau comparatif ci-dessous).
+Resta une variante "marketing" du GE55 : mêmes fonctionnalités, mais plus limitées (voir tableau comparatif ci-dessous).
 
 4,0
 
@@ -59,7 +59,7 @@ Ensemble électronique de bureau **Bull-GE : GE 58** (1969)
 ![](ge-58-1.jpg)
 
 Successeur du GE 55, ordinateur à cartes perforées, le **GE 58 est un ordinateur avec lecteur et perforateur de cartes, mais aussi avec unités de disques** amovibles. Sa capacité mémoire était portée à 10.000 caractères.\
-Il a évolué légèrement , Honeywell ayant pris la place de GE dans la société : HB-61/58. Successeur : le 61/60.
+Il a évolué légèrement, Honeywell ayant pris la place de GE dans la société : HB-61/58. Successeur : le 61/60.
 
 L'ensemble ci-contre comporte :\
 deux unités de disques amovibles DSU162, de 2,5 ou 5 Mb chacune. (même modèle que le DSU 160 sur GE400 ou DSU 161 sur GE100)\
@@ -90,7 +90,7 @@ Comme son prédécesseur, le GE58 alias 61/58 eut un bon succès de vente en Fra
 | Imprimante MB Imprimante I41 | 40 car/sec 96 ou 128 col 100 à 150 l/min | 50 car/sec 96 ou 128 col 100 ou 200 l/min | non 96 ou 128 col 50 à 100 l/min ou 100 à 200 l/min |
 | Disque DS 162 1 million d'octets ou 2,3 millions de car par unité | non | non | 1 ou 2 unités simple ou double capacité |
 | Unités de rubans magn MFTU 50 | non | 3,5 ou 7 dérouleurs | ? |
-| Datanet DN 51 600 ,1.200 ou 2.400 bauds | oui | oui | oui |
+| Datanet DN 51 600, 1.200 ou 2.400 bauds | oui | oui | oui |
 | Lect/perf de bande papier 5,7 ou 8 voies, tous codes | oui | oui | oui |
 | Table traçante | non | non | Benson ou autre sur demande |
 | Unité de Tambour Magnétique UTM | 64 ou 128 pistes | 64 ou 128 pistes | non |
@@ -107,7 +107,7 @@ La grande évolution entre le système GE58 de base et le GE 58 et ses suivants 
 
 Il y avait alors 2 disques systèmes : un “mono”, pour les développements et les traitements batch, et un “multi” permettant une gestion simultanée pouvant aller jusqu’à 16 programmes “transactionnels”. C’est là que le système de pagination était en œuvre. C’était faisable grâce à la faible quantité d’octets à échanger (8600). Et cela permettait d’assurer une grande sécurité contre les incidents (coupure de courant) en redémarrant au dernier "swapping" effectué.
 
-La gestion des terminaux (de 1 à 16, asynchrones), était assurée par un FEP (Front End Processor Datapoint 1800 puis 2200).
+La gestion des terminaux (de 1 à 16, asynchrones) était assurée par un FEP (Front End Processor Datapoint 1800 puis 2200).
 
 La photo ci-contre a été prise lors d'une exposition avec démonstrations.\
 On y voyait des terminaux en connexion avec le GE/58, dont le terminal programmable "MTS 7500", une sorte de PC.
@@ -130,22 +130,22 @@ Bien entendu, le cadre des caves du château offre aussi un joli contraste.
 
 La photo ci-contre a été prise au musée Bull-FEBB. De là l'étagère avec différents systèmes.
 
-Cet Ensemble 61DPS ( 61/60 introduit dans la série des "DPS xxx") a fonctionné chez Nilfisk Belgique.\
+Cet ensemble 61DPS (61/60 introduit dans la série des "DPS xxx") a fonctionné chez Nilfisk Belgique.\
 Dernier modèle de la série 50, et le premier de la série à ne plus être équipé pour les cartes perforées
 
 Processeur Central : CPU (64k - cycle 700ns)
 
 La console (à droite) est un micro d'origine Datapoint de 56k de mémoire.\
-ce micro sert aussi de processeur de télécommunication.\
+Ce micro sert aussi de processeur de télécommunication.\
 La table de console faisait partie de l'ensemble.
 
 Lecteur de disquettes 8" à gauche de l'opérateur.
 
-Unité de disque : 2 x 80 Mb ( Type SMD "removable" 115 Mb formaté)
+Unité de disque : 2 x 80 Mb (Type SMD "removable" 115 Mb formaté)
 
 Tout à fait à gauche, l'imprimante est un Terminet 340 d'origine GE.
 
-Derrière l'imprimante on aperçoit un des terminaux écran qui étaient en liaison avec le 61/DPS .
+Derrière l'imprimante on aperçoit un des terminaux écran qui étaient en liaison avec le 61/DPS.
 
-plus d'infos disponibles dans l'article de René Koebel :\
+Plus d'infos disponibles dans l'article de René Koebel :\
 [http://www.feb-patrimoine.com/projet/ge55/ge55.htm](http://www.feb-patrimoine.com/projet/ge55/ge55.htm)

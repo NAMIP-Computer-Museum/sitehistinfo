@@ -19,7 +19,7 @@ aliases:
 
 ![](micral-200.jpg)
 
-P.C. Commercialisé en 1989.
+P.C. commercialisé en 1989.
 
 Processeur Intel 286 (8bits)
 

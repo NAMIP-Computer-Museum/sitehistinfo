@@ -18,7 +18,7 @@ aliases:
 
 ![](prd-pl-1.jpg)
 
-Au dessus de la piste de lecture de la Perforatrice-Duplicatrice de cartes (PRD) on voit le dispositif qui contient les cellules de photolecture des marques sur la carte.
+Au-dessus de la piste de lecture de la Perforatrice-Duplicatrice de cartes (PRD) on voit le dispositif qui contient les cellules de photolecture des marques sur la carte.
 
 Le dispositif est relié à l'armoire logique électronique qui décode les signaux et commande les perforations correspondantes dans la piste de perforation de la PRD.\
 La machine permet le marquage de 1 à 40 chiffres contigus sur une face de la carte. Vitesse : 50 ou 120 cartes/min.\

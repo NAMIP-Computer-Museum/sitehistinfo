@@ -26,7 +26,7 @@ Il prit la responsabilité complète de la réalisation technique, depuis la cr�
 et l'assistance technique avant et pendant la votation.\
 Le matériel n'était pas de fabrication Bull, mais Bull en assurait la vente et la garantie.
 
-Souvent contesté, le vote électronique a en tous cas soulagé les bureaux de vote du pénible travail de dépouillement des bulletins,\
+Souvent contesté, le vote électronique a en tout cas soulagé les bureaux de vote du pénible travail de dépouillement des bulletins,\
 en particulier dans les grandes villes.
 
 Pour les élections de 2012, un sérieux problème d'obsolescence du matériel se pose.

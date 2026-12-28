@@ -14,7 +14,7 @@ aliases:
 
 ![](perfdup-a.jpg)
 
-Cette machine était destinée à poinçonner automatiquement des cartes perforées , et cela avec une grande vitesse (120 cartes par min).\
+Cette machine était destinée à poinçonner automatiquement des cartes perforées, et cela avec une grande vitesse (120 cartes par min).\
 Le but est d'obtenir la **reproduction de jeux de cartes** avec ou sans modification de certaines données.\
 L'appareil comporte une première piste (à droite sur la photo), on y met les cartes à reproduire qui passent successivement sous les brosses de sélection, de lecture et de relecture pour contrôle des cartes perforées.
 

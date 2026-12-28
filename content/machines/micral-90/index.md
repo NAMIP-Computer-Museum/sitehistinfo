@@ -21,14 +21,14 @@ aliases:
 
 ![](micral-20.jpg)
 
-Tous deux furent développé par R2E, devenu filiale de CII-Honeywell-Bull avant d'être entièrement absorbé par le groupe.
+Tous deux furent développés par R2E, devenu filiale de CII-Honeywell-Bull avant d'être entièrement absorbé par le groupe.
 
 Micral 20
 
-Processeur : INTEL 8088, 16 bits(l'équivalent de 29.000 transistors)\
+Processeur : INTEL 8088, 16 bits (l'équivalent de 29.000 transistors)\
 Horloge : 5 Mhz\
 Mémoire RAM : 256 Kb (extension possible jusque 1Mb)\
-Disquette : deux unités de 5.1/4 pouce 600 Kb, dans un e boîtier séparé (à droite, celui du haut).\
+Disquette : deux unités de 5.1/4 pouce 600 Kb, dans un boîtier séparé (à droite, celui du haut).\
 Disque dur : 5 ou 10 Mb, boîtier séparé (à droite, en bas).\
 Moniteur : 14 pouces monochrome.
 
@@ -46,8 +46,8 @@ Disque dur de 5 ou 10 Mb.\
 Deux disquettes de 5"1/4, 600 Mb.\
 Moniteur de 14 pouces monochrome.
 
-Operating System Prologue, lequel accepte aussi un "décor" CP/M .\
-Prologue permettait à ce système d'être double poste de travail, sur la même base de donnée propre à Prologue, mais sans protections.
+Operating System Prologue, lequel accepte aussi un "décor" CP/M.\
+Prologue permettait à ce système d'être double poste de travail, sur la même base de données propre à Prologue, mais sans protections.
 
 Prix de l'époque : à partir de 383.000 BEF,\
 soit 8.400 euros de 2002.

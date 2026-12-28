@@ -35,16 +35,16 @@ Cartes télécommunication asyn et syn.\
 Connexion lecteur de carte à puce "CP8".
 
 *Logiciel*:\
-MS-DOS 3.1 (version qui ne gère max. 640 KB de RAM).\
+MS-DOS 3.1 (version qui ne gère que max. 640 KB de RAM).\
 CP/M et Prologue.\
 XENIX (type Unix).\
 DBase III\
 Multiplan et Word.
 
-*Encombrement* : coffret UC de 55 cm long, 40 cm de large et 15,5 cm de haut.\
-poids : environ 20 kg sans le clavier.
+*Encombrement* : coffret UC de 55 cm de long, 40 cm de large et 15,5 cm de haut.\
+Poids : environ 20 kg sans le clavier.
 
-Imprimantes standard : série des PRT 19xx .
+Imprimantes standard : série des PRT 19xx.
 
 *Prix* : à partir de 335.600 BEF, soit environ 8.400 euros. (!)
 

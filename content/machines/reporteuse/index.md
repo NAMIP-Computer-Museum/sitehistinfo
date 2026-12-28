@@ -20,7 +20,7 @@ La reporteuse permet d'imprimer sur des cartes compte des inscriptions de mouvem
 
 Le modèle de reporteuse présenté date de 1961.\
 On distingue à droite la piste d'alimentation et d'impression des cartes compte.\
-Ces cartes sont les mêmes que celles utilisées dans les autres appareils mécanographiques, mais avec une grille différente. Une carte compte peut comporter 19 lignes.\
+Ces cartes sont les mêmes que celles utilisées dans les autres appareils mécanographiques, mais avec une grille différente. Une carte compte peut comporter 19 lignes\
 (sur deux faces). Voir deux exemples sur la photo de droite.
 
 Sur la face avant, trois cases de réception des cartes compte imprimées.

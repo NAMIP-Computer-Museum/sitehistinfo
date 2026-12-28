@@ -22,8 +22,8 @@ Fortes de la conception du Gamma 60, les équipes de la Compagnie des Machines B
 Ce sera la **série 300 T.I**. (Traitement Information).
 
 Il s'agissait d'un ensemble de périphériques coordonnés par un calculateur électronique central programmable : **le Gamma 300**.\
-Comme périphériques, on retrouvait l' imprimante utilisées par le Gamma 60. On retrouvait aussi, assez théoriquement, les dérouleurs de ruban magnétique.\
-La grande innovation était le lecteur-perforateur de cartes à 300 cartes par minute, ainsi l'ensemble était conçu pour fonctionner à 300 cartes par minutes en lecture, perforation et impression.\
+Comme périphériques, on retrouvait l'imprimante utilisée par le Gamma 60. On retrouvait aussi, assez théoriquement, les dérouleurs de ruban magnétique.\
+La grande innovation était le lecteur-perforateur de cartes à 300 cartes par minute, ainsi l'ensemble était conçu pour fonctionner à 300 cartes par minute en lecture, perforation et impression.\
 Originalité : possibilité de traiter des cartes réduites au format 24 colonnes (tickets). Il a même existé des poinçonneuses et vérificatrices de cartes 24 colonnes.
 
 Le système n'était pas facile à programmer. Il combinait aussi programme enregistré et tableaux de connexions, dont un pour chaque périphérique.\

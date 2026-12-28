@@ -16,9 +16,9 @@ aliases:
 
 ![](trad-cc.jpg)
 
-Cette traductrice (ou interpêteuse) est une machine qui imprime, en caractères alphabétiques, sur le bord supérieur de la carte, la traduction "en clair" des perforations existant sur celle-ci.\
-Contrairement au modèle "80", celle-ci travaille colonne par colonne. Moins rapide mais moins chère et plus petite elle accompagnait généralement les ordinateurs à à mémoires magnétiques mais qui nécessitaient encore une entrée carte pour les programmes et les paramètres de gestion (années 1970 à 1980) .\
-Vitesse : 13 cartes/minutes. Pas de possibilité d'impression sélective.\
+Cette traductrice (ou interpréteuse) est une machine qui imprime, en caractères alphabétiques, sur le bord supérieur de la carte, la traduction "en clair" des perforations existant sur celle-ci.\
+Contrairement au modèle "80", celle-ci travaille colonne par colonne. Moins rapide mais moins chère et plus petite, elle accompagnait généralement les ordinateurs à mémoires magnétiques mais qui nécessitaient encore une entrée carte pour les programmes et les paramètres de gestion (années 1970 à 1980).\
+Vitesse : 13 cartes/minute. Pas de possibilité d'impression sélective.\
 Son bruit la faisait surnommer "la machine à laver".
 
 ![](trad-cc2.jpg)

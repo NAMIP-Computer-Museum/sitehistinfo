@@ -25,7 +25,7 @@ aliases:
 
 Les premières mémoires externes basées sur le magnétisme furent les tambours.\
 Comme celui-ci, ils servirent d'abord en connexion avec des calculateurs électro-mécaniques, puis on les utilisa avec les ordinateurs, dans des versions plus capacitaires.\
-Les disques magnétiques remplacèrent les tambours dès que leurs temps d'accès devinrent aussi rapides. (fin des années 60).
+Les disques magnétiques remplacèrent les tambours dès que leurs temps d'accès devinrent aussi rapides (fin des années 60).
 
 Le tambour ci-contre était constitué par un cylindre de 20 cm de rayon et 16 cm de haut, recouvert d'une mince couche d'oxyde de fer.\
 Des têtes magnétiques pour lecture/écriture sont disposées le long de ses génératrices. Elles définissent les "pistes".\
@@ -47,8 +47,8 @@ La disposition des têtes en quinconce permettait de définir un nombre suffisan
 que l'on aperçoit clairement sur la photo.
 
 La capacité des tambours Bull ne dépassa pas les 200.000 chiffres.\
-Des constructeurs US sortirent des tambours magnétiques rapides et puissants, mais ils nécessitaient un environnement tout à fait spécial,\
-Il en eut même qui travaillaient en atmosphère cryogénique !
+Des constructeurs US sortirent des tambours magnétiques rapides et puissants, mais ils nécessitaient un environnement tout à fait spécial.\
+Il y en eut même qui travaillaient en atmosphère cryogénique !
 
 ![](g3-ordonnateur.jpg)
 
@@ -65,7 +65,7 @@ Le calculateur Gamma 3 au fond à droite\
 L'armoire de l'extension tambour.\
 Une console pour la coordination technique, avec un "oscillographe" CRC type OC 503, d'usage courant chez Bull à cette époque.
 
-L'électronique transistorisée du début des années 1960 allait vite faire disparaître ces engins. Chez Bull naissait le Gamma 60, chez IBM le 1440, etc\
+L'électronique transistorisée du début des années 1960 allait vite faire disparaître ces engins. Chez Bull naissait le Gamma 60, chez IBM le 1440, etc.\
 Le terme "ordonnateur" allait être supplanté par celui inventé par Ph. Dreyfus et accepté par l'Académie Française comme traduction de "computer" : l'**Ordinateur**.
 
 **Extension Tambour du Gamma 3 en fabrication**.
@@ -77,7 +77,7 @@ La photo a été prise à l'usine d'Angers.\
 Sur l'armoire en premier plan on peut voir, outre tous les contacteurs, en bas à droite l'onduleur et ses six "6080" qui pilotait et régulait la vitesse du tambour.\
 Sur l'armoire vue de face à droite du pupitre,
 
-- en haut à droite, les châssis "HF" qui géraient entre autre l'interface lecture- écriture avec le tambour.
+- en haut à droite, les châssis "HF" qui géraient entre autres l'interface lecture-écriture avec le tambour.
 - à droite, les lignes à retard à magnétostriction (LMS) de 8 octades (8 fois 8 = 64 lignes à retard) qui occupaient toute la hauteur de la baie!\
 Chaque ligne est une mémoire "rapide" de même capacité que celle du tiroir Gamma 3.\
 -on reconnait la console de l'ensemble avec un oscilloscope de plus haut niveau que celui visible dans la photo du haut.

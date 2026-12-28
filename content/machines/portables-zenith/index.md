@@ -22,10 +22,10 @@ aliases:
 - /Histoire/+infos6/chr6infz.htm
 ---
 
-En 1989, Le groupe Bull acquiert **Zenith Data Corporation**, dont les produits phares sont les PC portables.\
+En 1989, le groupe Bull acquiert **Zenith Data Corporation**, dont les produits phares sont les PC portables.\
 Voici quelques-uns de ces produits qui furent commercialisés successivement par Zenith puis Bull et qui figurent dans nos collections.\
 Certaines informations nous manquent encore.\
-Ces PC portables étaient livrés avec DOS et Windows dans les versions correspondantes aux années , voir le tableau des logiciels.
+Ces PC portables étaient livrés avec DOS et Windows dans les versions correspondantes aux années, voir le tableau des logiciels.
 
 ![](z-171-pc.jpg)
 
@@ -79,7 +79,7 @@ livré avec MS-DOS 4.0 et Win 3.0
 
 **Z-NOTEFLEX de 1994**\
 Etait équipé au choix du Processeur Intel 486Sx à 33 Mhz,\
-du Intel DX2 à 50 Mhz ou du Intel DX4 à 75 ou 100 Mhz.\
+de l'Intel DX2 à 50 Mhz ou de l'Intel DX4 à 75 ou 100 Mhz.\
 Mémoire RAM de 4 à 24 Mb.\
 Ecran monochrome 10,4" ou couleur TFT 9,5".\
 Microsoft Windows 95 for Workgroup.\
@@ -106,6 +106,6 @@ Manque à notre collection
 ![](zenith-minisport-hd.jpg)
 
 **MinisPORT HD de 1991**\
-HD : Hard Disc 20 Mben place de disquttes , chargement et sauvegardes via connexions externes ou modem.\
-Rom de 1Mb\
+HD : Hard Disc 20 Mb en place de disquettes, chargement et sauvegardes via connexions externes ou modem.\
+Rom de 1 Mb\
 poids : 2,7 kg

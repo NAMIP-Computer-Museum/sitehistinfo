@@ -21,4 +21,4 @@ Le terminal qui servait à gérer ces échanges dans le réseau "Swiftnet" devai
 
 Ce terminal fut réalisé sur mesure par les services ingénierie de Bull. La maintenance de ces terminaux fut centralisée en 1993 à la filiale Bull de Bruxelles pour le monde entier, ce qui ne fut pas sans poser des problèmes administratifs et logistiques considérables. Ces terminaux ont évolué au cours du temps: type de clé de sécurité, intégration du lecteur dans les PC.
 
-L'histoire et les détails techniques de ce réseau qui fut mis en place en collaboration SWIFT et Bull peut être consultée sur ce site : Bull et Swift
+L'histoire et les détails techniques de ce réseau qui fut mis en place en collaboration entre SWIFT et Bull peuvent être consultés sur ce site : Bull et Swift

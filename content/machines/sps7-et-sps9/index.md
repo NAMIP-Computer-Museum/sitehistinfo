@@ -20,13 +20,12 @@ aliases:
 
 ![](sps-9.jpg)
 
-**Machines SPS7 et 9**, machines à vocation industrielle, en particulier CAO et CFAO. (conception et fabrication assistée par ordinateur)\
-Ce type de machines inauguraient un nouveau genre d'architecture : RISC (Reduced Instruction Set Computers), destinée à accroitre la vitesse d'exécution en simplifiant les circuits de décodage des instructions. Ce type d'architecture réduisait aussi les coûts de production des chips.\
-Actuellement l'architecture classique (CICS) et RISC se sont quasiment rejointe.\
+**Machines SPS7 et 9**, machines à vocation industrielle, en particulier CAO et CFAO (conception et fabrication assistées par ordinateur)\
+Ce type de machines inaugurait un nouveau genre d'architecture : RISC (Reduced Instruction Set Computers), destinée à accroitre la vitesse d'exécution en simplifiant les circuits de décodage des instructions. Ce type d'architecture réduisait aussi les coûts de production des chips.\
+Actuellement l'architecture classique (CISC) et RISC se sont quasiment rejointes.\
 Les SPS fonctionnaient sous UNIX.
 
-Les SPS ne connaîtront pas un grand succès, la concurrence HP, DEC, SUN étant trop forte dans ce segment de marché.\
-.
+Les SPS ne connaîtront pas un grand succès, la concurrence HP, DEC, SUN étant trop forte dans ce segment de marché.
 
 ![](sps-7.jpg)
 

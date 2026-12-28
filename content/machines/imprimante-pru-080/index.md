@@ -18,6 +18,6 @@ aliases:
 
 Petite imprimante surtout utilisée connectée à des terminaux écrans.\
 De là sa largeur limitée à 80 caractères et une seule police.\
-tête d'impression à aiguilles frappant un ruban encreur qu'on voit bien en avant de la photo.\
+Tête d'impression à aiguilles frappant un ruban encreur qu'on voit bien en avant de la photo.\
 Alimentation papier en continu avec picots.\
-Connexion par adaptateur spécial .
+Connexion par adaptateur spécial.

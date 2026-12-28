@@ -16,9 +16,9 @@ aliases:
 
 L'IPC était un dispositif qui s'adaptait à la tabulatrice pour lui permettre d'effectuer des reports d'écritures sur des feuillets de comptes séparés.
 
-Les feuillets utilisés devaient être pré-perforé avec le numéro de compte.
+Les feuillets utilisés devaient être pré-perforés avec le numéro de compte.
 
 Par une perforation latérale, la machine détecte la dernière ligne de compte.\
 Les feuillets sont remplis sur les deux faces.
 
-Ce dispositif permettait de produire la "fiche comptable"l similaire à celle produite par les machines comptables de la même époque.
+Ce dispositif permettait de produire la "fiche comptable" similaire à celle produite par les machines comptables de la même époque.

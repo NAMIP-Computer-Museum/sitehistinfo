@@ -20,4 +20,4 @@ Vérificatrice à clavier numérique, trieuse horizontale E12, reproductrice PRD
 Poinçonneuse à clavier Peler, Traductrice 80/80, Interclasseuse A,\
 Tabulatrice TAS et sa perforatrice connectée.
 
-On remarque que toutes les machines étaient noires et que les pieds de plusieurs d'entre-elles avaient la forme dite "Louis XV", forme qui leur assuraient une plus grande stabilité que la simple forme verticale.
+On remarque que toutes les machines étaient noires et que les pieds de plusieurs d'entre elles avaient la forme dite "Louis XV", forme qui leur assurait une plus grande stabilité que la simple forme verticale.

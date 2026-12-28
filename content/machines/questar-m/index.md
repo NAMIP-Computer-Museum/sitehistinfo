@@ -21,7 +21,7 @@ aliases:
 PC basé sur un processeur Zilog ZA de 64 k de mémoire RAM.\
 Deux disquettes 5"1/4 de 256 ou 600 Kb.\
 Un disque dur fixe de 5 ou 10 Mb et un amovible.\
-Un interface télécom asynchrone.
+Une interface télécom asynchrone.
 
 Claviers alpha et numérique fixes.\
 Une unité de disque MSS 1001/2/3 externe\

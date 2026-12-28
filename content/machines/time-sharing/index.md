@@ -17,8 +17,8 @@ aliases:
 
 **A)** **Le poste de travail**
 
-**I**l comportait une télé imprimante (TTY 35), ici équipée d'un lecteur perforateur de bande perforée.\
-La ligne téléphonique ,dont le numéro d'appel était formé via le téléphone à cadran, était reliée au modem dès que la liaison était établie.\
+**I**l comportait une téléimprimante (TTY 35), ici équipée d'un lecteur perforateur de bande perforée.\
+La ligne téléphonique, dont le numéro d'appel était formé via le téléphone à cadran, était reliée au modem dès que la liaison était établie.\
 Le modem généralement utilisé travaillait à la vitesse maximum autorisée en réseau commuté à cette époque : 120 bauds. (En Belgique, du moins)
 
 Ce poste de travail, efficace pour l'époque, donnait accès aux larges possibilités de calcul d'un ordinateur central :\
@@ -37,26 +37,26 @@ Visible à FEBB\
 **B) Note historique sur le Time-Sharing**
 
 Le concept de "Temps partagé" sur un ordinateur remonte à **1957**.\
-Il sera poursuivi activement au MIT, avec la collaboration de son concepteur, John Mac Carthy.\
-Dès 1959, IBM et DEC y furent intéressés;\
+Il sera poursuivi activement au MIT, avec la collaboration de son concepteur, John McCarthy.\
+Dès 1959, IBM et DEC y furent intéressés.\
 C'est ainsi que naquit
 
-**CTSS**, qui signifie ***C**ompatible **T**ime-**S**haring **S**ystem* (en français, « système accomplissant du temps partagé »), l'un des premiers systèmes d'exploitation à temps partagé. Il fut développé au MIT. La première publication de CTSS, ainsi que sa première utilisation dans un environnement à temps partagé, date de 1961 ; c'était en outre le premier système à posséder un utilitaire de formatage de texte informatisé, et l'un des premiers à proposer un Courriel entre utilisateurs.
+**CTSS**, qui signifie ***C**ompatible **T**ime-**S**haring **S**ystem* (en français, « système accomplissant du temps partagé »), l'un des premiers systèmes d'exploitation à temps partagé. Il fut développé au MIT. La première publication de CTSS, ainsi que sa première utilisation dans un environnement à temps partagé, date de 1961 ; c'était en outre le premier système à posséder un utilitaire de formatage de texte informatisé, et l'un des premiers à proposer un courriel entre utilisateurs.
 
 Bien que CTSS n'ait pas eu une grande influence du point de vue des détails techniques, il eut du moins l'importance capitale de montrer que le système du temps partagé était viable, et d'avoir pour successeur [Multics](/machines/multics/), dont tous les systèmes d'exploitation modernes sont issus, au moins dans l'esprit (à commencer par UNIX et toute sa descendance).
 
-CTSS utilisait un ordinateur central IBM 7094 modifié (pour permettre la segmentation de la mémoire) qui contenait deux bancs de 32 768 mots de mémoire centrale, au lieu d'un seul. L'un des deux bancs était réservée au programme de surveillance du temps partagé, l'autre aux programmes utilisateur
+CTSS utilisait un ordinateur central IBM 7094 modifié (pour permettre la segmentation de la mémoire) qui contenait deux bancs de 32 768 mots de mémoire centrale, au lieu d'un seul. L'un des deux bancs était réservé au programme de surveillance du temps partagé, l'autre aux programmes utilisateur
 
 (*cette note sur CTSS est basée sur l'article lui consacré dans Wikipédia*)
 
 **C) Origine et évolution du service Time Sharing (Temps Partagé) chez GE, repris ensuite par Honeywell**.
 
-De son côté, General Electric produisait aux USA, entre 1962 et 1965, une série d'ordinateurs GE 200. (voir  [http://www.dartmouth.edu/comp/about/archive/history/timeline/1960s.html](http://www.dartmouth.edu/comp/about/archive/history/timeline/1960s.html) et aussi\
+De son côté, General Electric produisait aux USA, entre 1962 et 1965, une série d'ordinateurs GE 200 (voir  [http://www.dartmouth.edu/comp/about/archive/history/timeline/1960s.html](http://www.dartmouth.edu/comp/about/archive/history/timeline/1960s.html) et aussi\
  [http://www.smecc.org/g\_e\_\_200\_series\_computers.htm](http://www.smecc.org/g_e__200_series_computers.htm) )
 
 Parallèlement, GE avait construit un ordinateur de télécommunication : le [Datanet 30](/machines/ge-265/).\
 Un ensemble fut mis à l'université de Dartmouth dans le cadre d'un projet commun.\
-Ce projet donna naissance à l'un des premiers services de Time-sharing, le MARK I de GE. Les autres étant celui d'IBM et DEC.
+Ce projet donna naissance à l'un des premiers services de Time-sharing, le MARK I de GE. Les autres étant ceux d'IBM et DEC.
 
 Des traces de ce projet existent encore, dont ci-dessous la liste de documents présents dans nos collections grâce à l'amabilité de Michel Lubelsky, un ancien du service Time Sharing à Bull Bruxelles.\
 La mise à disposition du service GE Time-sharing pour les premiers clients eut lieu en 1968, aux US et peu après en Europe, presque simultanément avec celui d'IBM. En Europe, GE Information System avait fusionné avec Bull pour former Bull-GE qui diffusa naturellement ce service.
@@ -65,10 +65,10 @@ C'est aussi au fameux MIT que fut créé le système dédié Time-sharing "[MULT
 Les atouts de ce système constituèrent un avantage considérable pour le succès du Time-sharing "MARK III" de GE à partir de 1966.\
 Le premier langage disponible avec compilateur interactif fut le BASIC. Ensuite d'autres langages furent disponibles, voir la liste.
 
-Assez curieusement, John Mc Carthy, qui œuvra aussi au MIT, semble avoir tout ignoré du T.S. de GE. Il se concentrait en 1962 sur le Time-sharing avec un DEC PDP-1.
+Assez curieusement, John McCarthy, qui œuvra aussi au MIT, semble avoir tout ignoré du T.S. de GE. Il se concentrait en 1962 sur le Time-sharing avec un DEC PDP-1.
 
-Signalons encore que le MARK I de GE fut suivi du MARK II en 1972, lequel permettait d'étendre les services via des réseau privés intercontinentaux.\
-MARK III , 1975, marqua encore une évolution, avec un service de messagerie. MARK III a été arrêté en 2009, rendu obsolète par les services de "cloud computing".
+Signalons encore que le MARK I de GE fut suivi du MARK II en 1972, lequel permettait d'étendre les services via des réseaux privés intercontinentaux.\
+MARK III, 1975, marqua encore une évolution, avec un service de messagerie. MARK III a été arrêté en 2009, rendu obsolète par les services de "cloud computing".
 
 Project GE-3864
 
@@ -76,15 +76,15 @@ Project GE-3864
 
 ![](time-sharing-miii-2-.jpg)
 
-Le réseau Mark III représenté en Europe en 1973 par Honeywell-Bull .\
+Le réseau Mark III représenté en Europe en 1973 par Honeywell-Bull.\
 Il comprenait trois centres interconnectés : à Cleveland, à Rockville et à Amsterdam.\
 Les liaisons intercontinentales passaient ou par satellite ou par câble sous-marin, question de sécurité.\
 \
 *référence : Brochure de présentation MARK III*
 
 Rosace (déposée par GE) qui figurait la structure informatique du réseau.\
-Au centre, la mémoire de stockage des données. (Images exclues en ce temps là). Elle était gér'ée par des Honeywell 6080 ou des IBM /158 en background. En " foreground", H 6080 gèrent le temps partagé.\
-Les plots jaunes représentent les concentrateurs centraux, type datanet. Les plots mauves représentent les concentrateurs haute vitesse (terminaux "lourds" avec procédure IBM 2780 ou 3780 ou G115 ou quelqu'autre encore). Haute vitesse s'entendait 2.400 à 4.800 bits/sec.\
+Au centre, la mémoire de stockage des données. (Images exclues en ce temps-là). Elle était gérée par des Honeywell 6080 ou des IBM /158 en background. En "foreground", H 6080 gèrent le temps partagé.\
+Les plots jaunes représentent les concentrateurs centraux, type datanet. Les plots mauves représentent les concentrateurs haute vitesse (terminaux "lourds" avec procédure IBM 2780 ou 3780 ou G115 ou quelque autre encore). Haute vitesse s'entendait 2.400 à 4.800 bits/sec.\
 Les plots verts représentent les concentrateurs de terminaux basse vitesse : 110 à 300 bits/sec ou moyenne vitesse (1.200 bits/sec pour le terminet 1200 par ex.)
 
 | **Littérature disponible concernant le TIME-SHARING de l’époque GE et Honeywell Bull** |  |  |  |  |

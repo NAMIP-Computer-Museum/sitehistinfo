@@ -27,12 +27,12 @@ Un des partenaires de Bull à l'époque était NEC, d'où le choix du CPU.
 
 CPU : Nec V20 à 4.77 MHz (115% à l'indice PCTOOLS 4.30)\
 RAM/ROM : 640Ko avec un slot d'extension / BIOS\
-Graphisme : CGA sur écran LCD monochrome rétro éclairé.\
-Capacité d' affichage : 24 lignes de 80 caractères. Graphisme possible. Ecran démontable.
+Graphisme : CGA sur écran LCD monochrome rétro-éclairé.\
+Capacité d'affichage : 24 lignes de 80 caractères. Graphisme possible. Ecran démontable.
 
 **Les éléments de base** :\
 " UC : CPU 1202\
-" bloc floppy disques : un ou deux de 3"1/2 pouces 1.2 MB, ou un bloc disque dur 20 Mb(Epson IDE 8 bits) .\
+" bloc floppy disques : un ou deux de 3"1/2 pouces 1.2 MB, ou un bloc disque dur 20 Mb (Epson IDE 8 bits).\
 interface pour télécom\
 " bloc alim : PSS 1202
 
@@ -45,7 +45,7 @@ Logiciel MS/DOS\
 Windows 2.11\
 avec Winword 1.0 et Excel 2.1
 
-La sacoche élégante grise à passepoil vert, typiquement Bull donc belle. Elle permet l'utilisation du portable sans le sortir : le comble du raffinement. On doit pouvoir y mettre batteries ou transformateur. la documentation également. Cette jolie housse est assez encombrante. Complet, le kit à transporter affiche ses 8 kg.
+La sacoche élégante grise à passepoil vert, typiquement Bull donc belle. Elle permet l'utilisation du portable sans le sortir : le comble du raffinement. On doit pouvoir y mettre batteries ou transformateur. La documentation également. Cette jolie housse est assez encombrante. Complet, le kit à transporter affiche ses 8 kg.
 
 **Encore quelques originalités** :\
 \

@@ -17,4 +17,4 @@ Charles Babbage (1791-1871) fut un esprit universel et un grand inventeur.
 
 Il commença à travailler à sa machine analytique en 1934 et la perfectionna jusqu'à sa mort.\
 Il s'agit d'une machine programmée sur cartes perforées et qui dispose d'une mémoire et d'une unité de calcul.\
-Cette machine ne fut jamais construite, mais ses concepts étaient en avance sur leur temps et préfiguraient déjà l'ordinateur ! Du reste, son assistante, la comtesse ADA, grâce à ses études poussées de la machine, fut considérée comme une pionière de la programmation.
+Cette machine ne fut jamais construite, mais ses concepts étaient en avance sur leur temps et préfiguraient déjà l'ordinateur ! Du reste, son assistante, la comtesse ADA, grâce à ses études poussées de la machine, fut considérée comme une pionnière de la programmation.

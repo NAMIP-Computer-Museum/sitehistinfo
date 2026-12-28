@@ -23,9 +23,9 @@ Ce PC de bureau comprenait un écran 15" et une unité centrale "mini-tour" qui 
 normalement sous le bureau.\
 Il est équipé du processeur Intel Pentium à 100 Mhz.\
 Il peut avoir une mémoire RAM de 8 à 64 Mb.\
-Le disque dur de 540 Mb, 800 ou 1200 Mb, l'unité de disquette 1,44Mb, un lecteur de CD-ROM\
+Le disque dur de 540 Mb, 800 ou 1200 Mb, l'unité de disquette 1,44 Mb, un lecteur de CD-ROM\
 sont la périphérie normale.
 
 Fourni avec le système d'exploitation Windows 95
 
-Ce PC date de l'époque où Bull a racheté Zénith Data System.
+Ce PC date de l'époque où Bull a racheté Zenith Data Systems.

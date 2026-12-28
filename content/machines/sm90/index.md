@@ -18,11 +18,10 @@ aliases:
 
 ![](sm-90.jpg)
 
-Mini ordinateur créée sous les auspices du CNET avec la collaboration de SEMS, ce prototype prélude à la série de machines UNIX SPS7 et 9, machines à vocation industrielle, en particulier CAO et CFAO. (conception et fabrication assistée par ordinateur).\
+Mini-ordinateur créé sous les auspices du CNET avec la collaboration de SEMS, ce prototype prélude à la série de machines UNIX SPS7 et 9, machines à vocation industrielle, en particulier CAO et CFAO (conception et fabrication assistées par ordinateur).\
 Fonctionnaient sous SPICX.\
-Disques Cyntia de Bull, écran de contrôle SEMS visible à gauche.
+Disques Cynthia de Bull, écran de contrôle SEMS visible à gauche.
 
 SEMS est englobé en 1983 dans le groupe CII-Honeywell-Bull, et ces machines passeront au catalogue de ce dernier constructeur.\
-Elles ne connaîtront pas un grand succès, la concurrence HP, DEC,SUN étant trop forte dans ce segment de marché.\
-.\
+Elles ne connaîtront pas un grand succès, la concurrence HP, DEC, SUN étant trop forte dans ce segment de marché.\
 -------------------

@@ -33,9 +33,9 @@ Le Datanet 30 servit de processeur frontal chargé de gérer les télécommunica
 En fonctionnement autonome, le programme se chargeait via un lecteur de bande perforée situé sous le panneau de contrôle.
 
 Le **Datanet 30** était un ordinateur de taille respectable :\
-3 m de long, 2 m de haut, 0,82 m de large il pesait une tonne. Il consommait 9 KVA.\
+3 m de long, 2 m de haut, 0,82 m de large, il pesait une tonne. Il consommait 9 KVA.\
 4 à 16.000 mots de 18 bits.\
-cycle de base : 7 microsecondes.\
+Cycle de base : 7 microsecondes.\
 Mode de fonctionnement autonome ou en liaison avec un ordinateur de la gamme GE.
 
 *ref : BGE 15.11.016 F*

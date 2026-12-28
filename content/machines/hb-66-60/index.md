@@ -23,7 +23,7 @@ Sommet de la **Série 60** annoncée en 1974, le 66/60 est le successeur direct 
 
 Machine présentée ici :
 
-Honeywell 66/60 avec 2 processeurs , 2 processeurs d'E/S, et 512K mots de 36 bits comme mémoire principale
+Honeywell 66/60 avec 2 processeurs, 2 processeurs d'E/S, et 512K mots de 36 bits comme mémoire principale
 
 3.3 GB d'espace disque sur 14 unités de disques amovibles du type 451.
 
@@ -35,7 +35,7 @@ Honeywell 66/60 avec 2 processeurs , 2 processeurs d'E/S, et 512K mots de 36 bit
 
 1 éventuel perforateur de cartes
 
-2 Datanet 6678 comme processeurs fronteaux de communication.
+2 Datanet 6678 comme processeurs frontaux de communication.
 
 OS: GCOS3 2H
 
@@ -45,7 +45,7 @@ Les possibilités pouvaient être plus larges, en fonction des modèles. Par ex 
 
 768K mots de mémoire centrale,
 
-2 disques supplémentaires, soit 16 ( 3.8 GB)
+2 disques supplémentaires, soit 16 (3.8 GB)
 
 3 imprimantes 1200 lpm
 

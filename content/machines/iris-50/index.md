@@ -20,10 +20,10 @@ aliases:
 
 ![](cii-iris-50.jpg)
 
-L'Iris 50 faisait partie de la gamme IRIS de la Cie Francaise pour L'Informatique, CII.\
-Cette gamme allait de l'IRIS 45 à L'IRIS 80 biprocesseur.
+L'Iris 50 faisait partie de la gamme IRIS de la Cie Française pour l'Informatique, CII.\
+Cette gamme allait de l'IRIS 45 à l'IRIS 80 biprocesseur.
 
-IRIS 50 avait un cycle de base de 950 ns, traitait en moyenne 190.000 opér. par sec.. Il avait une mémoire centrale de 65 à 256 Kbytes.
+IRIS 50 avait un cycle de base de 950 ns, traitait en moyenne 190.000 opér. par sec. Il avait une mémoire centrale de 65 à 256 Kbytes.
 
 IRIS 45 à IRIS 60 étaient totalement compatibles et tournaient sous le système opératoire SIRIS 2 ou SIRIS 3.
 

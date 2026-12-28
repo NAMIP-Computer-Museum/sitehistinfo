@@ -25,12 +25,12 @@ L'opérateur (généralement l'opératrice) dispose d'un clavier alphanumérique
 
 Comme dans une machine à écrire, des taquets de tabulation pouvaient être disposés.
 
-La reproduction automatique de valeurs constante est prévue, via une carte maîtresse qui se déplace avec la carte à perforer en synchronisme avec elle.
+La reproduction automatique de valeurs constantes est prévue, via une carte maîtresse qui se déplace avec la carte à perforer en synchronisme avec elle.
 
 Pour la vérification des cartes déjà perforées, deux machines d'aspect identique étaient disponibles :\
 la **VIN** pour les vérifications uniquement numériques, la **VINOD** pour les vérifications numériques et alphabétiques.
 
-Dans toutes ces machines, les dispositifs électro mécaniques étaient relativement bruyants, ce qui devenait gênant dans les ateliers de perforation ou de nombreuses machines opéraient.
+Dans toutes ces machines, les dispositifs électromécaniques étaient relativement bruyants, ce qui devenait gênant dans les ateliers de perforation où de nombreuses machines opéraient.
 
 A titre de comparaison, la photo du dessous est celle d'une PELER de 1935, sans le capot qui recouvrait normalement les électroaimants et leurs leviers.\
 On avait déjà bien un poste de travail "ergonomique", mais il n'y a pas de clavier alphabétique :\

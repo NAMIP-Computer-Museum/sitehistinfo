@@ -16,9 +16,9 @@ aliases:
 ![](minitel-1.jpg)
 
 **Le Minitel** était un appareil connectable au réseau téléphonique, et ce sous la norme "**Vidéotex**".\
-le réseau Vidéotex fut testé en France en 1980 et lancé en 1982, par les PTT, alors organisme d'Etat.
+Le réseau Vidéotex fut testé en France en 1980 et lancé en 1982, par les PTT, alors organisme d'Etat.
 
-Le matériel de télécommunication Bull de l'époque dû prendre en compte cette norme. Certains terminaux émulèrent le Minitel.
+Le matériel de télécommunication Bull de l'époque dut prendre en compte cette norme. Certains terminaux émulèrent le Minitel.
 
 Les PTT français fournissaient gratuitement le terminal, appelé "Minitel", la consommation étant payante. Elle était compensée par le fait qu'un annuaire téléphonique consultable par Vidéotex évitait aux PTT la diffusion de celui-ci en version papier.\
 Le succès en France fut énorme, et tel qu'en 2010 on comptait encore 2 millions de postes raccordés, malgré la concurrence d'Internet.
@@ -45,14 +45,14 @@ Une exception fut maintenue pour les usagers justifiant d'un handicap auditif et
 **En Belgique**
 
 Le terminal présenté ici fut agréé par la régie des télégraphes et téléphones belge (RTT). Fabrication Philips France.\
-La RTT avait en effet aussi voulu aussi offrir ce service Vidéotex, mais le fait qu'elle rendait le terminal payant limita fort son succès.\
+La RTT avait en effet aussi voulu offrir ce service Vidéotex, mais le fait qu'elle rendait le terminal payant limita fort son succès.\
 Le service fut abandonné avant 2.000. date exacte ?
 
 **En Espagne**
 
-Ci dessous 2 photos d'un terminal "IBERTEXT", identique au français Minitel-2, fabriqué par Philips.
+Ci-dessous 2 photos d'un terminal "IBERTEXT", identique au français Minitel-2, fabriqué par Philips.
 
-En Espagne, le vidéotex a été utilisé lors des élections régionales de 1983. C'était un système de kiosque avec les informations indexées. Le terminal a travaillé branché sur le réseau téléphonique de base, et le réseaux public Iberpac (Iberpac X-25).\
+En Espagne, le vidéotex a été utilisé lors des élections régionales de 1983. C'était un système de kiosque avec les informations indexées. Le terminal a travaillé branché sur le réseau téléphonique de base, et le réseau public Iberpac (Iberpac X-25).\
 Le système a échoué en Espagne, principalement parce que le terminal devait être acheté, et il n'y avait aucun système de soutien au client.\
 En 1994, on estimait cependant qu'il y avait 400 000 terminaux en Espagne.\
 référence : page du site datant de 1994 :\
@@ -66,4 +66,4 @@ Cet appareil, dont photos ci-dessous, appartient à la collection de Ernest Blan
 
 ![](minitel-iber2.jpg)
 
-Le terminal Espagnol est identique au modèle français, mais le clavier comporte la touche avec la lettre "Ñ" et "Ç", les caractéristiques de l'espagnol (Ñ) et catalan (Ç).
+Le terminal espagnol est identique au modèle français, mais le clavier comporte les touches avec les lettres "Ñ" et "Ç", les caractéristiques de l'espagnol (Ñ) et du catalan (Ç).
