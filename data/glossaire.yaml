@@ -6,8 +6,8 @@
     Technique de transmission qui permet, via modem adapté, d''utiliser une partie de la bande passante des lignes
     téléphoniques ordinaires.\
 
-    Créée en 1990 par AT&T et utilisée très largement depuis 2.000, cette technique permetait en 2005 à un PC connecté
-    au réseau d''atteindre entre 1 et 8 Mb/sec en réception . Distance max entre répéteurs : environ 5 km.\
+    Créée en 1990 par AT&T et utilisée très largement depuis 2.000, cette technique permettait en 2005 à un PC connecté
+    au réseau d''atteindre entre 1 et 8 Mb/sec en réception. Distance max entre répéteurs : environ 5 km.\
 
     Nommée "asymétrique" car la vitesse en réception est généralement 5 fois supérieure à celle en émission.'
   sigle: true
@@ -20,16 +20,16 @@
 - id: algorithme
   terme: Algorithme
   sens: 'Un **algorithme** est une suite finie et non ambiguë d''opérations ou d''instructions permettant de résoudre
-    un problème par convergence des résultats..\
+    un problème par convergence des résultats.\
 
-    (Le mot algorithme vient du mot arabe الخوارزمي, nom du mathématicien du IX e siècle Al-Khwârizmî.)\
+    (Le mot algorithme vient du mot arabe الخوارزمي, nom du mathématicien du IXe siècle Al-Khwârizmî.)\
 
     On les utilise en informatique pour résoudre automatiquement des problèmes en employant un minimum de calculs,
     et donc de ressources système.'
 - id: amara-loi-de
   terme: Amara ( loi de)
   sens: 'Observation faite par un scientifique et futurologue américain : les gens ont tendance à surestimer l''impact
-    à court terme des nouvelles technologies et à sous estimer leurs effets à long terme. Se vérifie dans ces années
+    à court terme des nouvelles technologies et à sous-estimer leurs effets à long terme. Se vérifie dans ces années
     2020 où les nouveautés technologiques se bousculent.'
 - id: an-7
   terme: AN 7
@@ -40,9 +40,9 @@
   sens: '**Ap**plication **P**rogram\
 
     Programme d''application, terme original " iTunes Application " car fut nommé ainsi par Apple en 2008 pour désigner
-    ses applications téléchargeables sur ses I phones.\
+    ses applications téléchargeables sur ses iPhones.\
 
-    Depuis, les AAPS désignent tous les logiciels d''application téléchargeables sur tél. portable ou tablette.'
+    Depuis, les APPS désignent tous les logiciels d''application téléchargeables sur tél. portable ou tablette.'
   sigle: true
 - id: ar
   terme: AR
@@ -79,21 +79,21 @@
   terme: Assembleur
   sens: 'Désigne soit un langage de programmation (voir langage);\
 
-    soit un logiciel qui transforme ce langage en langages machine.'
+    soit un logiciel qui transforme ce langage en langage machine.'
 - id: avatar
   terme: Avatar
   sens: Représentation virtuelle d'un personnage réel ou imaginaire, en 2 D ou en 3D
 - id: batx
   terme: BATX
   sens: 'Acronyme donné aux géants chinois : Baidu (2013, sorte de Google ), Alibaba (1999, sorte d''Amazon), Tencent
-    (1998, services Internet et Mobiles), Xianomi (2010, téléphones mobiles, électronique grand public). Ils se
-    positionene face aux américains GAFAM . Consulter GAFA.'
+    (1998, services Internet et Mobiles), Xiaomi (2010, téléphones mobiles, électronique grand public). Ils se
+    positionnent face aux américains GAFAM. Consulter GAFA.'
   sigle: true
 - id: bios
   terme: BIOS
   sens: 'Basic Input Output System\
 
-    Programme de base d’un système informatique. Il fournit une série de fonctions. Il est contenu, dans des mémoires
+    Programme de base d’un système informatique. Il fournit une série de fonctions. Il est contenu dans des mémoires
     dédicacées dont l''une est inaltérable, elles sont situées dans l''unité centrale ou la carte mère. Il gère
     la mise sous tension et le démarrage de l''ordinateur. Une partie modifiable contient tous les paramètres nécessaires
     à l''utilisation des différents éléments de la machine'
@@ -101,12 +101,12 @@
 - id: bitcoin
   terme: Bitcoin
   sens: '**Bitcoin** est une monnaie virtuelle que l''on peut se procurer via des sites Internet contre paiement
-    en euros ou en dollars .\
+    en euros ou en dollars.\
 
     Elle sert ensuite à payer des biens ou des services en ligne. Elle peut remplacer ainsi des paiements via cartes
     de crédit. Née en 2009 aux USA. Utilisée en Europe depuis 2012 environ.\
 
-    Le cours du bitcoin est variable. 1 bitcoin valait 1.000 US $ ne janvier 2014.'
+    Le cours du bitcoin est variable. 1 bitcoin valait 1.000 US $ en janvier 2014.'
   sigle: true
 - id: blockchain-ou-chaine-de-blocs
   terme: Blockchain ou Chaîne de blocs
@@ -114,12 +114,12 @@
     un réseau informatique. Ceci dans un contexte de transparence, de grande sécurité assurée par cryptage et sans
     organe central de stockage et de contrôle.\
 
-    Toutes les données d''un transfert, ou d''une transaction, sont mémorisées dans un bloc de donnée et protégées
-    par des procédés avancés de cryptage;\
+    Toutes les données d''un transfert, ou d''une transaction, sont mémorisées dans un bloc de données et protégées
+    par des procédés avancés de cryptage.\
 
-    Ce qu''il y a de particulier dans un réseau "blokchain", c''est qu''un très grand nombre de systèmes indépendants
-    participent à la chaîne. Chaque système se voit attribué la conservation d''un certain nombre de blocs. Il n''y
-    a donc pas de base de donnée centralisée.\
+    Ce qu''il y a de particulier dans un réseau "blockchain", c''est qu''un très grand nombre de systèmes indépendants
+    participent à la chaîne. Chaque système se voit attribuer la conservation d''un certain nombre de blocs. Il n''y
+    a donc pas de base de données centralisée.\
 
     Les blocs de données ne disparaissent jamais. Donc un utilisateur peut avoir accès à tout moment à l''historique
     de toutes ses transactions. Historique qui est réparti en blocs, suivant une règle déterminée, sur un nombre
@@ -140,7 +140,7 @@
 
     Journal personnel ou réflexions personnelles paraissant sur Internet.\
 
-    Il sont composés soit par une personne, soit par plusieurs qui rajoutent leurs réflexions sur base des précédentes.
+    Il est composé soit par une personne, soit par plusieurs qui rajoutent leurs réflexions sur base des précédentes.
 
 
     Journal personnel ou réflexions personnelles paraissant sur Internet.\
@@ -149,9 +149,9 @@
   sigle: true
 - id: blu-ray-ou-hdb
   terme: Blu-Ray ou HDB
-  sens: 'Blue Ray disc recording\
+  sens: 'Blu-Ray disc recording\
 
-    méthode qui a fini par éliminer sa concurrente HD-DVD , elle permet d''atteindre 50 Gb par disque (en double
+    méthode qui a fini par éliminer sa concurrente HD-DVD, elle permet d''atteindre 50 Gb par disque (en double
     couche), mais serait incompatible avec le DVD actuel? Appartient à Sony, Panasonic et HP.\
 
     Commercialisation lente à partir de 2007.'
@@ -195,7 +195,7 @@
 - id: calculateur-quantique
   terme: Calculateur quantique
   sens: 'Un **calculateur quantique** ou improprement **ordinateur quantique** utilise les propriétés quantiques
-    de la matière, telle les multiples valeurs qu''on peut attribuer à un la  [superposition](https://fr.wikipedia.org/wiki/Principe_de_superposition_quantique)
+    de la matière, telles les multiples valeurs qu''on peut attribuer à un la  [superposition](https://fr.wikipedia.org/wiki/Principe_de_superposition_quantique)
     *et l*''[intrication](https://fr.wikipedia.org/wiki/Intrication_quantique) afin d''effectuer des opérations
     sur des données.
 
@@ -225,8 +225,7 @@
 
 
     De très petits calculateurs quantiques ont été construits à partir des années 1990. Jusqu''en 2008, la difficulté
-    majeure concerne la réalisation physique de l''élément de base : le qubit. Le phénomène de [décohérence](https://fr.wikipedia.org/wiki/D%C3%A9coh%C3%A9rence_quantique)(perte
-    des effets quantiques en passant à l''échelle macroscopique) freine le développement des calculateurs quantiques.
+    majeure concerne la réalisation physique de l''élément de base : le qubit. Le phénomène de [décohérence](https://fr.wikipedia.org/wiki/D%C3%A9coh%C3%A9rence_quantique) (perte des effets quantiques en passant à l''échelle macroscopique) freine le développement des calculateurs quantiques.
     Le premier processeur quantique fut créé en 2009 à l''université de Yale : il comportait seulement deux qbits
     composés chacun d''un milliard d''atomes d''aluminium posés sur un support supraconducteur. En 2017, de gros
     progrès ont été faits, on a multiplié les qbits, mais le rapport coût/performance reste en faveur des supercalculateurs
@@ -293,7 +292,7 @@
   terme: CLOUD
   sens: "**C**loud **C**omputing\\\nInformatique dans les nuages, l'abréviation Cloud recouvre les activités et\
     \ services informatiques qui sont accédées via Internet.\\\n *Trois grands modèles d’usage du Cloud se dégagent\
-    \ actuellement :\\\nle Cloud d’infrastructure (**IaaS** ou Infrastructure as a Service),qui offre les services\
+    \ actuellement :\\\nle Cloud d’infrastructure (**IaaS** ou Infrastructure as a Service), qui offre les services\
     \ d’un réseau, la virtualisation, l’accès à des serveurs, des possibilités de stockage de données.\\\nle Cloud\
     \ applicatif (**PaaS** ou Platform as a Service) qui offre en plus des services permettant l’exécution de programmes,\
     \ des bases de données et des systèmes d’exploitation.\\\nle logiciel à la demande (**SaaS** ou Software as\
@@ -303,7 +302,7 @@
   terme: Cloud Computing
   sens: "**C**loud **C**omputing : littéralement : **Informatique dans les nuages**, l'abréviation Cloud recouvre\
     \ les activités et services informatiques qui sont accédées via Internet.\\\n *Trois grands modèles d’usage\
-    \ du Cloud se dégagent actuellement :\\\nle Cloud d’infrastructure (**IaaS** ou Infrastructure as a Service),qui\
+    \ du Cloud se dégagent actuellement :\\\nle Cloud d’infrastructure (**IaaS** ou Infrastructure as a Service), qui\
     \ offre les services d’un réseau, la virtualisation, l’accès à des serveurs, des possibilités de stockage de\
     \ données.\\\nle Cloud applicatif (**PaaS** ou Platform as a Service) qui offre en plus des services permettant\
     \ l’exécution de programmes, des bases de données et des systèmes d’exploitation.\\\nle logiciel à la demande\
@@ -313,12 +312,12 @@
   sens: 'Le Cloud Hybride est une infrastructure qui combine le Cloud public et le Cloud privé pour offrir aux entreprises
     et organisations les avantages des deux mondes.\
 
-    la communication entre les deux "mondes" se fait via une connexio cryptée.\
+    La communication entre les deux "mondes" se fait via une connexion cryptée.\
 
     Un usage peu évident qui favorisera des entreprises spécialisées dans le domaine. Comme IBM à partir de 2021.'
 - id: cloud-prive
   terme: CLOUD PRIVE
-  sens: Service Cloud limité à une entreprise donnée. Comparable à Intranet vis à vis d'Internet.
+  sens: Service Cloud limité à une entreprise donnée. Comparable à Intranet vis-à-vis d'Internet.
   sigle: true
 - id: code-ou-lignes-de-code
   terme: Code ou lignes de code
@@ -327,7 +326,7 @@
     D’où aussi dérivent les expressions **« lignes de code », « code source »**, qui sont des programmes écrits
     dans un langage donné.'
 - id: codes-en-informatiques-sortes-de-codes
-  terme: Codes en informatiques, Sortes de codes
+  terme: Codes en informatique, Sortes de codes
   sens: '**Un code** est une manière de représenter des chiffres, des lettres et certains caractères spéciaux par
     une série de bits (0 ou 1). **C''est le codage des données**.
 
@@ -338,7 +337,7 @@
 
 
     -En mécanographie à cartes perforées, une carte standard présentant 12 colonnes, soit 12 bits, divers codes
-    furent élaborés. le plus répandu et devenu un standard de fait après 1950, fut le **code Hollerith**.\
+    furent élaborés. Le plus répandu et devenu un standard de fait après 1950, fut le **code Hollerith**.\
 
     Mais les machines à cartes perforées avaient des limitations, donc ce code carte ne représentait que 64 chiffres,
     lettres ou caractères spéciaux.
@@ -348,7 +347,7 @@
     contrôle), représentant 10 chiffres et 54 caractères. Pour les représenter, on divisait en 3 + 3 bits. On parlait
     de **code BCD** (Binary Coded Decimal). Ils dérivaient directement des codes utilisés en cartes perforées.\
 
-    les 3 bits étaient « traduits » en impression par les signes 0 à 9 et A à F .
+    Les 3 bits étaient « traduits » en impression par les signes 0 à 9 et A à F.
 
 
     - Ensuite l’unité d’information devint l’octet. (8 bits plus un bit de contrôle).\
@@ -356,15 +355,15 @@
     Son codage permettait de représenter soit deux chiffres, soit 128 caractères. Les majuscules et minuscules pouvaient
     alors être codées différemment.\
 
-    On parlait alors, de code hexadécimal ou code **ASCII**. Il est toujours d’actualité.
+    On parlait alors de code hexadécimal ou code **ASCII**. Il est toujours d’actualité.
 
 
-    Le code ASCII sera ensuite étendu sur les 8 bits afin d’y intégrer toutes sortes de caractères, de toutes langes.
+    Le code ASCII sera ensuite étendu sur les 8 bits afin d’y intégrer toutes sortes de caractères, de toutes langues.
     Ce travail énorme mené par l’organisme ASCII a mené **à l’Unicode**. Il permet d’intégrer le graphisme des caractères,
     leur sens de lecture, et d’autres contraintes propres à une écriture.
 
 
-    But final : par exemple pouvoir transmettre un texte en hébreux ancien entre systèmes à distance.
+    But final : par exemple pouvoir transmettre un texte en hébreu ancien entre systèmes à distance.
 
 
     - Pour les calculs scientifiques, l’unité d’information est le mot afin d’y loger une représentation binaire
@@ -378,15 +377,15 @@
   terme: Compact Disque (CD)
   sens: '**C**ompact **D**isc\
 
-    Disque gravé à la production pour inscrire des données ou de la misique.\
+    Disque gravé à la production pour inscrire des données ou de la musique.\
 
-    Il peut ainsi contenir juqu''à 0,8 Gb.\
+    Il peut ainsi contenir jusqu''à 0,8 Gb.\
 
-    Il existe aussi des CD dont la couche d''écriture peut être écrite par un graveur de PC. Ce sont les "CD-R.\
+    Il existe aussi des CD dont la couche d''écriture peut être écrite par un graveur de PC. Ce sont les "CD-R".\
 
     Capacité usuelle depuis 2004 : 0,7 Gb. Elle ne changera plus, vu l''existence du DVD.\
 
-    Enfin, il existe des CD qu''un graveur de PC peur effacer et réécrire ; ce sonr les DC-RW.'
+    Enfin, il existe des CD qu''un graveur de PC peut effacer et réécrire ; ce sont les CD-RW.'
 - id: compilateur
   terme: Compilateur
   sens: 'Programme informatique qui lit un programme fourni en un langage de programmation évolué et qui le transforme
@@ -395,7 +394,7 @@
     (Programme objet) qui est rangé en bibliothèque des programmes. Le compilateur ne lance pas l''exécution d''un
     programme. Noter enfin que le compilateur ne traite que l''entièreté d''un programme ou d''un sous-programme.\
 
-    Exemples : compilateurs Fortran, Cobol, Algol, ...(Voir définitions langages).'
+    Exemples : compilateurs Fortran, Cobol, Algol, ... (Voir définitions langages).'
 - id: cpl
   terme: CPL
   sens: '**C**ourant **P**orteur de **L**igne\
@@ -408,11 +407,11 @@
   sigle: true
 - id: cpl-plc
   terme: CPL ( PLC )
-  sens: 'Courant Porteur de Ligne Technologie qui permet de construire un réseau informatique sur un réseau électrique
+  sens: 'Courant Porteur de Ligne. Technologie qui permet de construire un réseau informatique sur un réseau électrique
     de basse ou moyenne tension.\
 
-    Technique apparue vers 1930. Elle fait l''objet d''un protocole spécifique définit en 2010. Fort développée
-    par Develo.'
+    Technique apparue vers 1930. Elle fait l''objet d''un protocole spécifique défini en 2010. Fort développée
+    par Devolo.'
 - id: crm
   terme: CRM
   sens: '**C**ustomer **R**elationship **M**anagement\
@@ -426,9 +425,9 @@
   sigle: true
 - id: crt
   terme: CRT
-  sens: '**C**athodic **R**ay **T**ube\
+  sens: '**C**athode **R**ay **T**ube\
 
-    Ecrans à rayons cathodiques (faisceau d''électrons). Ont prévalu toute la deuxième moitié du XX ème siècle pour
+    Ecrans à rayons cathodiques (faisceau d''électrons). Ont prévalu toute la deuxième moitié du XXème siècle pour
     l''imagerie électronique :\
 
     oscilloscopes, télévisions, écrans de terminaux et de PC.\
@@ -450,7 +449,7 @@
     Format d''arrangement de données extraites d''un tableau : chaque donnée d''une ligne est séparée de la suivante
     par une virgule.\
 
-    Les données sont écrites en format texte. Utilisé e.a; par Microsoft Excel et par Outlook, ce dernierpour sauvegarder
+    Les données sont écrites en format texte. Utilisé e.a. par Microsoft Excel et par Outlook, ce dernier pour sauvegarder
     et restaurer ses données.'
   sigle: true
 - id: cyberespace-cyberspace
@@ -458,7 +457,7 @@
   sens: Ensemble des ordinateurs et systèmes connectés dans le monde.
 - id: cybernetique
   terme: Cybernétique
-  sens: Domaine de la science où est étudié la maîtrise des machines. (Cyber vient du grec kubernao = piloter)
+  sens: Domaine de la science où est étudiée la maîtrise des machines. (Cyber vient du grec kubernao = piloter)
 - id: cybersecurite
   terme: Cybersécurité
   sens: '**La cybersécurité** est l''ensemble des méthode**s**, processus, outils et comportements qui protègent
@@ -492,13 +491,13 @@
     Elle est malheureusement aussi utilisée à des fins de divulgation de faux et de malveillances diverses.'
 - id: deeplearning
   terme: Deeplearning
-  sens: En français apprentissage profond. Technique d'IA appliquée aux systèmes algorithmiques qui aprennent par
-    eux-même en se basant sur bases de données fiables et correspondant à l'objectif recherché.
+  sens: En français apprentissage profond. Technique d'IA appliquée aux systèmes algorithmiques qui apprennent par
+    eux-mêmes en se basant sur des bases de données fiables et correspondant à l'objectif recherché.
 - id: dma
   terme: DMA
-  sens: 'Digital Market Act\
+  sens: 'Digital Markets Act\
 
-    Législation européenne actée en mi 2022. Elle veut éviter des pratiques anti-concurrentielles pratiquées par
+    Législation européenne actée en mi-2022. Elle veut éviter des pratiques anti-concurrentielles pratiquées par
     de grands acteurs du numérique'
   sigle: true
 - id: dns
@@ -510,9 +509,9 @@
   sigle: true
 - id: doip
   terme: DOIP
-  sens: '**D**ispay **O**ver **I**nformation **P**rocessing\
+  sens: '**D**isplay **O**ver **I**nformation **P**rocessing\
 
-    Concept défendu par Sun Microsystem : un réseau Internet auquel sont connectés de simples terminaux peu coûteux,
+    Concept défendu par Sun Microsystems : un réseau Internet auquel sont connectés de simples terminaux peu coûteux,
     toutes les fonctionnalités des PC actuels se trouvant reportées au niveau du ou des serveurs.'
   sigle: true
 - id: domotique
@@ -541,14 +540,14 @@
   terme: DRAM
   sens: '**D**ynamic **R**andom **A**ccess **M**emory\
 
-    C''est le type de mémoire principale, à accès direct, utilisée dans les prdinateurs.'
+    C''est le type de mémoire principale, à accès direct, utilisée dans les ordinateurs.'
   sigle: true
 - id: dsa
   terme: DSA
-  sens: 'Digital Service Act\
+  sens: 'Digital Services Act\
 
-    Législation européenne actée en mi 2022. Elle concerne les règlements imposés aux services numériques. Oblige
-    e.a. à contrôler les contenus mis en ligne par les grands opérateurs : Fecebook, Twitter, Amazon, etc'
+    Législation européenne actée en mi-2022. Elle concerne les règlements imposés aux services numériques. Oblige
+    e.a. à contrôler les contenus mis en ligne par les grands opérateurs : Facebook, Twitter, Amazon, etc'
   sigle: true
 - id: dvd
   terme: DVD
@@ -559,10 +558,10 @@
 
     Il y a plusieurs standards aux formats incompatibles : DVD-R et DVD-RW, DVD+RW,\
 
-    et des densités plus élevées avec HD-DVD,.Blue-Ray..'
+    et des densités plus élevées avec HD-DVD, Blu-Ray...'
   sigle: true
 - id: dvd-ou-disque-video
-  terme: DVD ou Disque Video
+  terme: DVD ou Disque Vidéo
   sens: '**D**igital **V**ideo **D**isc (Digital Versatile Disc)\
 
     Issu en 1995 d''une amélioration de la technique du CD, il permet en 2004 d''atteindre une capacité de 4,4 Gb
@@ -570,10 +569,10 @@
 
     Il y a plusieurs standards aux formats incompatibles : DVD-R et DVD-RW, DVD+RW,\
 
-    et des densités plus élevées avec HD-DVD,.Blue-Ray..'
+    et des densités plus élevées avec HD-DVD, Blu-Ray...'
 - id: ecran-a-rayons-cathodiques-crt
   terme: Ecran à rayons cathodiques (CRT)
-  sens: 'Ecrans à rayons cathodiques (faisceau d''électrons). Ont prévalu toute la deuxième moitié du XX ème siècle
+  sens: 'Ecrans à rayons cathodiques (faisceau d''électrons). Ont prévalu toute la deuxième moitié du XXème siècle
     pour l''imagerie électronique :\
 
     oscilloscopes, télévisions, écrans de terminaux et de PC.\
@@ -583,7 +582,7 @@
   terme: EDGE
   sens: '**E**nhanced **D**ata **G**SM **E**nvironment\
 
-    Sandard de transmission en téléphonie mobile, évolution du GPRS. Adopté à partir de 2005.\
+    Standard de transmission en téléphonie mobile, évolution du GPRS. Adopté à partir de 2005.\
 
     Permet un débit jusque 384 kb/s.'
   sigle: true
@@ -593,31 +592,31 @@
 
     "Superportable", ce PC se veut aussi bon marché: à partir de 350 euros.\
 
-    Le concept date des années 2006, mais a été lancé industrillement fin 2007 par Asus.'
+    Le concept date des années 2006, mais a été lancé industriellement fin 2007 par Asus.'
   sigle: true
 - id: emulation
   terme: Emulation
   sens: 'L’émulation est une technique qui permet de reproduire à l’identique le comportement d’un logiciel et son
-    architecture matérielle. Il permet par exemple de copier le fonctionnement d’une machine sur une autre machine.\
+    architecture matérielle. Elle permet par exemple de copier le fonctionnement d’une machine sur une autre machine.\
 
-    Cas vécus en systèmel Bull : émultaion du GE115 sur un système 64 DPS/ GCOS 64, Emulation du GCOS 7 sur des
+    Cas vécus en système Bull : émulation du GE115 sur un système 64 DPS/ GCOS 64, Emulation du GCOS 7 sur des
     systèmes plus récents.'
 - id: enceinte-connectees
-  terme: Enceinte connectées
+  terme: Enceinte connectée
   sens: 'Petit ordinateur qui permet de gérer, avec une assistance I.A., l''écoute de musiques reçues depuis un
     site comme en ont Apple, Amazon, Google.\
 
-    Il peut avoir des fonctionne accessoires, comme le gestion de la domotique. S''est commercialisé à partit de
+    Il peut avoir des fonctions accessoires, comme la gestion de la domotique. S''est commercialisé à partir de
     2015.'
 - id: epc
   terme: EPC
   sens: '**E**lectronic **P**roduct **C**ode\
 
-    Code émis par un "chip" introduit dans un objet, un produit afin qu''il s''auto identifie en utilisant les RFID.'
+    Code émis par un "chip" introduit dans un objet, un produit afin qu''il s''auto-identifie en utilisant les RFID.'
   sigle: true
 - id: erp
   terme: ERP
-  sens: '**E**nterprise **R**essource **P**lanning\
+  sens: '**E**nterprise **R**esource **P**lanning\
 
     voir GPAO'
   sigle: true
@@ -627,7 +626,7 @@
   sigle: true
 - id: exabytes
   terme: EXABYTES
-  sens: 1.000 Petabytes, soit un million dTerabytes
+  sens: 1.000 Petabytes, soit un million de Terabytes
   sigle: true
 - id: exabytes-ou-exaoctets
   terme: Exabytes ou Exaoctets
@@ -650,7 +649,7 @@
   sens: 'Facebook = album photo\
 
     Lancé par Mark Zuckerberg aux USA en 2006, il fut longtemps le premier **Réseau social** d''échange de textes
-    ou de ohotos entre "amis" définis par chacun sur ce réseau.'
+    ou de photos entre "amis" définis par chacun sur ce réseau.'
 - id: facts
   terme: FACTS
   sens: '**F**lexible **A**lternative **C**urrent **T**ransmission **S**ystem\
@@ -670,13 +669,13 @@
   sens: '**F**ield **I**nduced **P**olymer **E**lectro**L**uminescence\
 
     Polymères à électroluminescence. En matrice pour réaliser un écran, un champ magnétique provoque le phénomène
-    de phosphorescence, comme les OLED. Mais dans le matrice se trouvent joints des nonutubes de carbone. Ceux-ci
+    de phosphorescence, comme les OLED. Mais dans la matrice se trouvent joints des nanotubes de carbone. Ceux-ci
     augmentent l''effet de luminescence et permettent de créer une lumière vraie blanche.\
 
     Production en 2013, mais à des prix encore prohibitifs.'
   sigle: true
 - id: fireware
-  terme: FireWare
+  terme: FireWire
   sens: Norme de transfert entre éléments informatiques, rapide, efficace mais plus chère que l'USB
   sigle: true
 - id: ftp
@@ -687,10 +686,9 @@
   sigle: true
 - id: gafa-ou-gafam
   terme: GAFA ou GAFAM
-  sens: 'mot formé avec les premières lettres des géants américains du numérique en ce début du 21 ème siècle. .
-    :\
+  sens: 'mot formé avec les premières lettres des géants américains du numérique en ce début du 21ème siècle :\
 
-    Google, Apple, Facebook, Amazon, Microsoft. Face à eux, il y a les géants Chinois , voir BATX'
+    Google, Apple, Facebook, Amazon, Microsoft. Face à eux, il y a les géants chinois, voir BATX'
   sigle: true
 - id: gb
   terme: Gb
@@ -709,15 +707,15 @@
 - id: gestion-par-lots
   terme: Gestion par lots
   sens: 'L’ordinateur traite en série des lots importants de données en une seule fois. (*Batch processing ou Background
-    processing)*)\
+    processing*)\
 
     C''est la méthode la plus ancienne, déjà appliquée en gestion par machines à cartes perforées.'
 - id: gestion-transactionelle
-  terme: Gestion transactionelle
+  terme: Gestion transactionnelle
   sens: '**Gestion d''application informatique via des transactions**  *(Transaction Processing)*
 
 
-    L’ordinateur, via des transactions (voir définition) dialogue avec les utilisateurs'
+    L’ordinateur, via des transactions (voir définition), dialogue avec les utilisateurs'
 - id: ghz
   terme: Ghz
   sens: '**G**iga**h**ertz\
@@ -739,13 +737,13 @@
   terme: GIU
   sens: 'Graphical User Interface\
 
-    Interface graphique utilisateurs . Voir dans les définitions.'
+    Interface graphique utilisateur. Voir dans les définitions.'
   sigle: true
 - id: googol-gogol-en-francais
   terme: Googol (Gogol en français)
   sens: 'Très grand nombre nommé ainsi par le mathématicien US E. Kasner en 1938.\
 
-    Il vaut 10 puissance 100. Ce terme serait à l''origine du choix "Google" pour la société créée en1990.'
+    Il vaut 10 puissance 100. Ce terme serait à l''origine du choix "Google" pour la société créée en 1990.'
   sigle: true
 - id: gpao
   terme: GPAO
@@ -778,7 +776,7 @@
     **G**raphical **P**rocessor **U**nit\
 
     Processeur graphique, utilisé pour accélérer le traitement des images. On le retrouve de plus en plus, depuis
-    2009, dans des calculateurs haute performance , dont ceux destinés aux simulations.'
+    2009, dans des calculateurs haute performance, dont ceux destinés aux simulations.'
   sigle: true
 - id: grid-computing
   terme: GRID Computing
@@ -794,7 +792,7 @@
 
     Norme adoptée initialement par 13 pays européens le 07/09/87.\
 
-    travaille dans les bandes de fréquence 900 et 1800 Mhz avec un débit max. d''environ 10 Kb/s. Portée de 0,5
+    Travaille dans les bandes de fréquence 900 et 1800 Mhz avec un débit max. d''environ 10 Kb/s. Portée de 0,5
     km en ville à 10 km en terrain plat.\
 
     En Belgique, désigne aussi un téléphone **portable**, ce qu''on appelle aussi "**mobile**" en France ou "**cellulaire**"
@@ -805,7 +803,7 @@
   sens: '**H**igh **D**ensity **D**igital **V**ideo **D**isc\
 
     Méthode d''enregistrement assez proche des DVD simples, elle permet, grâce à un rayon laser bleu plus fin que
-    le rouge d''enregistrer jusqu''à 15 Gb sur chacune des faces d''un disque. Compatible avec les DVD actuels.\
+    le rouge, d''enregistrer jusqu''à 15 Gb sur chacune des faces d''un disque. Compatible avec les DVD actuels.\
 
     Toshiba et NEC en sont propriétaires et la proposèrent depuis 2005. Concurrent : Blu-Ray.\
 
@@ -813,7 +811,7 @@
   sigle: true
 - id: hdfs
   terme: HDFS
-  sens: '**H**adoop **D**istributed **F**iles **S**ystem\
+  sens: '**H**adoop **D**istributed **F**ile **S**ystem\
 
     HDFS est un système de fichiers distribué, extensible et portable développé par Hadoop vers 2004 à partir du
     Google File System. Écrit en Java. Il a été conçu pour stocker de très gros volumes de données sur un grand
@@ -823,20 +821,20 @@
   sigle: true
 - id: hdmi
   terme: HDMI
-  sens: '**H**igh-**D**efinition **M**edia **I**nterface\
+  sens: '**H**igh-**D**efinition **M**ultimedia **I**nterface\
 
     Standard de connexion pour écran plat de TV ou de lecteur DVD. Apparu en 2007, il est destiné à remplacer les
-    volumineux connecteurs Péritel que les écrans plats ont rendu peu pratiques..'
+    volumineux connecteurs Péritel que les écrans plats ont rendu peu pratiques.'
   sigle: true
 - id: hdr
   terme: HDR
-  sens: '**H**igh **D**efinition **R**ange\
+  sens: '**H**igh **D**ynamic **R**ange\
 
     Standard de définition d''image qui présuppose un affichage par points définis en 10 bits au lieu de 8.\
 
-    la fréquence d''image est de 1000 Hz.\
+    La fréquence d''image est de 1000 Hz.\
 
-    N''est pas encore à l''odre du jour en 2016 vu qu''il faut revoir émetteurs et récepteurs.\
+    N''est pas encore à l''ordre du jour en 2016 vu qu''il faut revoir émetteurs et récepteurs.\
 
     But : meilleure définition des couleurs.'
   sigle: true
@@ -867,7 +865,7 @@
   sigle: true
 - id: html
   terme: HTML
-  sens: '**H**yper**T**ext **M**arkup **L**angage\
+  sens: '**H**yper**T**ext **M**arkup **L**anguage\
 
     Un langage de description de documents dont l''usage s''est répandu avec Internet.\
 
@@ -878,7 +876,7 @@
   sens: '**H**yper**T**ext **T**ransfer **P**rotocol\
 
     Protocole, procédure d''échange de textes, d''images, de fichiers utilisé en Internet entre le site hôte et
-    son client. Http précède la demande client pour préciser l'' appel à ce protocole.'
+    son client. Http précède la demande client pour préciser l''appel à ce protocole.'
   sigle: true
 - id: https
   terme: HTTPS
@@ -898,8 +896,8 @@
   terme: I-MODE
   sens: '**I**nternet **M**ode\
 
-    Protocole destiné aux appareils portables et qui permet l''accès à Internet via des interfaces simplifiés par
-    rapport à ceux existants pour les PC. .\
+    Protocole destiné aux appareils portables et qui permet l''accès à Internet via des interfaces simplifiées par
+    rapport à celles existantes pour les PC.\
 
     Gros succès au Japon dès avant 2000.'
   sigle: true
@@ -909,16 +907,16 @@
     des contenus existants au service de leur apprentissage pour **en générer de nouveaux**. Il peut s’agir de la
     **génération de textes, de sons, d’images**, … Ainsi, en se basant sur des modèles stockés dans une base de
     données, la **Generative AI** peut produire son propre modèle similaire, ou, tout simplement, améliorer la qualité
-    d'une image, d'une information recue.
+    d'une image, d'une information reçue.
 - id: ia-intelligence-artificielle
   terme: IA Intelligence Artificielle
   sens: 'Les systèmes d''informatique IA sont ceux qui apprennent, prennent des décisions et les mettent en oeuvre
-    de manière autonome..\
+    de manière autonome.\
 
     ref : Geertrin Mieke De Ketelaere : Homme versus Machine'
 - id: ia-ou-ai
   terme: IA ou AI
-  sens: '**I**ntelligence **A**rtificielle (Artificial Inteligence)\
+  sens: '**I**ntelligence **A**rtificielle (Artificial Intelligence)\
 
     (Voir définition)'
   sigle: true
@@ -948,7 +946,7 @@
   terme: IMAP
   sens: '**I**nternet **M**essage **A**ccess **P**rotocol\
 
-    Protocole qui remplace progressivement POP. Débuta partir de 1995. Son avantage : les courriels restent sur
+    Protocole qui remplace progressivement POP. Débuta à partir de 1995. Son avantage : les courriels restent sur
     les serveurs de messagerie. Ils sont accessibles et peuvent être supprimés ou effacés depuis tous les appareils
     connectés de l''utilisateur : ses PC et portables.\
 
@@ -963,12 +961,12 @@
 - id: informatique-data-computing
   terme: Informatique (data computing)
   sens: 'Traitement, publication et/ou échange d''information numérisée par et au moyen d''ordinateurs et de terminaux
-    (postes de travails, portables de diverses nature, objets communicants )\
+    (postes de travail, portables de diverses natures, objets communicants)\
 
     La période de large utilisation de l''informatique débute vers 1960.'
 - id: instagram
   terme: Instagram
-  sens: 'C''est un gigantesque album photo et video partagé via le "cloud" dans le monde entier. Destiné aux portables.\
+  sens: 'C''est un gigantesque album photo et vidéo partagé via le "cloud" dans le monde entier. Destiné aux portables.\
 
     Cette application fut disponible à partir de 2010. Elle a des millions d''utilisateurs en 2018.'
 - id: instruction-machine
@@ -979,12 +977,12 @@
     Son expression en binaire la rend directement exploitable par les circuits électromécaniques ou électroniques.'
 - id: interface-utilisateur-graphique
   terme: Interface Utilisateur graphique.
-  sens: Cet interface (GIU) implique une interaction entre l'homme et la machine par des actions de l'utilisateur
-    sur des objets graphiques (boutons, icones, menus), et ceci grâce à divers dispositifs de pointage. Ce dispositif,
-    souvent un crayon électronique ou une souris, est actuelement souvent un doigt de la main.
+  sens: Cette interface (GUI) implique une interaction entre l'homme et la machine par des actions de l'utilisateur
+    sur des objets graphiques (boutons, icônes, menus), et ceci grâce à divers dispositifs de pointage. Ce dispositif,
+    souvent un crayon électronique ou une souris, est actuellement souvent un doigt de la main.
 - id: interpreteur
   terme: Interpréteur
-  sens: 'Programme informatique qui prend en charge instruction par instruction, un programme ou un sous programme
+  sens: 'Programme informatique qui prend en charge instruction par instruction, un programme ou un sous-programme
     introduit dans un langage donné, Basic par exemple. Chaque instruction est immédiatement décodée en langage
     machine (binaire) et peut être transmise pour exécution au processeur du système informatique. Ainsi la validité
     de l''instruction fournie est immédiatement contrôlée.\
@@ -1014,28 +1012,27 @@
 
     Réception musicale format MP3 + GSM + agenda + radio + photo + ...\
 
-    Très mode mais appartient au monde "fermé" des utilisateurs de systèmes Apple..'
+    Très mode mais appartient au monde "fermé" des utilisateurs de systèmes Apple.'
   sigle: true
 - id: ipod
   terme: IPod
   sens: 'Appareil portable qui enregistre des morceaux de musique (MP3) depuis un PC Mac ou Windows, les organise
     en albums et permet de les écouter en tous lieux. Produit sorti par Apple le 23/10/2001\
 
-    Grande diffusion depuis 2004 grâce à l''ouverture de sites musicaux, tel que "iTunes" de Apple.
+    Grande diffusion depuis 2004 grâce à l''ouverture de sites musicaux, tels que "iTunes" de Apple.
 
 
     Appareil portable qui enregistre des morceaux de musique (MP3) depuis un PC Mac ou Windows, les organise en
     albums et permet de les écouter en tous lieux. Produit sorti par Apple le 23/10/2001\
 
-    Grande diffusion depuis 2004 grâce à l''ouverture de sites musicaux, tel que "iTunes" de Apple. Dépassé depuis
-    vu les perforamnces des IPhones'
+    Grande diffusion depuis 2004 grâce à l''ouverture de sites musicaux, tels que "iTunes" de Apple. Dépassé depuis
+    vu les performances des IPhones'
   sigle: true
 - id: iptv
   terme: IPTV
   sens: 'Internet Protocol Television\
 
-    Protocole qui permet d''accéder à des émissions de télévision via Internet. (Nécessite un boitier de conversion
-    )'
+    Protocole qui permet d''accéder à des émissions de télévision via Internet. (Nécessite un boitier de conversion)'
   sigle: true
 - id: it
   terme: IT
@@ -1045,7 +1042,7 @@
   sigle: true
 - id: it-b2b
   terme: IT B2B
-  sens: Information Tecnnology Business to Business
+  sens: Information Technology Business to Business
   sigle: true
 - id: it-b2c
   terme: IT B2C
@@ -1073,7 +1070,7 @@
   sigle: true
 - id: khz
   terme: Khz
-  sens: '**K**ilohertzs\
+  sens: '**K**ilohertz\
 
     Pour les ordinateurs, mesure de la vitesse de base du processeur en nombre de cycles par seconde'
   sigle: true
@@ -1084,34 +1081,34 @@
     Ancienne mesure de performance des ordinateurs. Elle servait ainsi de comparaison entre systèmes mais il fallait
     spécifier ensuite si c''était en virgule flottante ou non.\
 
-    Est remplacé par le mesure en "flops" : voir teraflops, petaflops dans ce lexique.'
+    Est remplacé par la mesure en "flops" : voir teraflops, petaflops dans ce lexique.'
   sigle: true
 - id: langage-de-programmation
   terme: 'Langage de programmation :'
   sens: 'C’est une chaîne de symboles, habituellement accompagnée de conventions implicites, comme le format par
-    ex. Cette chaîne prend ainsi un sens qui peut être interprétée par un ordinateur comme une **série d’instructions
-    à exécuter**.(ref Donald Knuth, Standford Univ.)
+    ex. Cette chaîne prend ainsi un sens qui peut être interprété par un ordinateur comme une **série d’instructions
+    à exécuter**. (ref Donald Knuth, Stanford Univ.)
 
 
     Il existe un très grand nombre de langages de programmation, chacun d''eux ayant été développé dans un but spécifique.'
 - id: langage-interprete
   terme: Langage interprété
-  sens: 'Langage pour lequel les instructions sont lues, décodées et vérifiées les unes après les autre.\
+  sens: 'Langage pour lequel les instructions sont lues, décodées et vérifiées les unes après les autres.\
 
     Ceci permet un dialogue immédiat avec le programmeur.\
 
-    exemple : Le Basic.'
+    Exemple : le Basic.'
 - id: langages-de-programmation-les-niveaux-de-langages
   terme: 'Langages de programmation : les niveaux de langages'
   sens: '**Les différents niveaux de langage des ordinateurs** (extrait de «Une Approche anthropologique » de M.
-    d’Udekem Gevers. )
+    d’Udekem Gevers)
 
 
     - Langage machine : langage qui s’adresse directement pour exécution aux circuits de la machine.\
 
     Il est composé d’instructions élémentaires.\
 
-    ce niveau de langage se retrouvait déjà dans les « tableaux de programmation « des machines à cartes perforées.
+    Ce niveau de langage se retrouvait déjà dans les « tableaux de programmation » des machines à cartes perforées.
 
 
     - Langage assembleur : un langage qui est destiné à faciliter la rédaction de programmes en langage machine.
@@ -1130,7 +1127,7 @@
     Le premier de ce type, largement utilisé, fut le Fortran, à partir de 1956.
 
 
-    Lllj Langage compilé : voir "compilateur"'
+    Langage compilé : voir "compilateur"'
 - id: lcd
   terme: LCD
   sens: '**L**iquid **C**ristal **D**isplay\
@@ -1159,7 +1156,7 @@
 
     Signe par lequel un internaute signale qu''il a apprécié une publication.\
 
-    De là les motes francisés liker : mettre un signe "like", et "être liké" recevoir un ou des "like" sur sa publication.'
+    De là les mots francisés liker : mettre un signe "like", et "être liké" recevoir un ou des "like" sur sa publication.'
 - id: logiciel
   terme: Logiciel
   sens: '**Logiciel** (Software)
@@ -1202,13 +1199,13 @@
   sigle: true
 - id: mecanographie
   terme: Mécanographie
-  sens: 'Traitement mécanique ou électro mécanique de l''information numérisée sur un support et la publication
+  sens: 'Traitement mécanique ou électromécanique de l''information numérisée sur un support et la publication
     des résultats.\
 
-    La période d''utilisation de cette technique va de la fin du XIX ème aux années 1970. Donc les supports furent
-    essentiellement en papier ou cartons;\
+    La période d''utilisation de cette technique va de la fin du XIXème aux années 1970. Donc les supports furent
+    essentiellement en papier ou carton.\
 
-    La mécanographie à carte perforée remonte au début du XX ème siècle.'
+    La mécanographie à carte perforée remonte au début du XXème siècle.'
 - id: megabytes-ou-megaoctes
   terme: MegaBytes ou Mégaoctes
   sens: '**M**ega**B**ytes ou **M**ega**o**ctets :\
@@ -1216,8 +1213,7 @@
     1.000.000 octets = 8.000.000 bits'
 - id: memoire-vive
   terme: Mémoire Vive
-  sens: 'Désigne la mémoire interne à un ordinateur, une tablette ou autre, mémoire qui est directement adressable
-    .\
+  sens: 'Désigne la mémoire interne à un ordinateur, une tablette ou autre, mémoire qui est directement adressable.\
 
     Terme technique : RAM ou DRAM.'
 - id: mhz
@@ -1230,25 +1226,24 @@
   terme: 'Microprocesseur :'
   sens: 'L''appellation microprocesseur tient du fait que les composants du processeur ne sont plus distincts mais
     incorporés dans un même circuit intégré. Les principaux microprocesseurs rencontrés dans le monde informatique
-    du début du XXème siècle sont ceux fabriques par Intel et l''Athlon d''AMD.
+    du début du XXème siècle sont ceux fabriqués par Intel et l''Athlon d''AMD.
 
 
-    Les microprocesseurs peuvent eux même être composés de multiples processeurs ou « cœurs ».\
+    Les microprocesseurs peuvent eux-mêmes être composés de multiples processeurs ou « cœurs ».\
 
-    On parle alors de microprocesseur à double, triple, quintuple.cœurs.'
+    On parle alors de microprocesseur à double, triple, quintuple cœurs.'
 - id: mms
   terme: MMS
   sens: '**M**ultimedia **M**essaging **S**ervice\
 
-    Service de messagerie destiné surtout aux échanges de photos ou de vidéos courtes. Extension du service SMS
-    .'
+    Service de messagerie destiné surtout aux échanges de photos ou de vidéos courtes. Extension du service SMS.'
   sigle: true
 - id: moniteur-transactionnel
   terme: 'Moniteur transactionnel:'
   sens: '**Moniteur de transactions** (*transaction processing monitor*)\
 
     Ensemble logiciel qui est prévu pour faciliter l’écriture de programmes transactionnels, en assurer la gestion
-    et la sécurité lors de l’exploitation, et optimiser les temps de réponse des transactions.(ex : CICS chez IBM,
+    et la sécurité lors de l’exploitation, et optimiser les temps de réponse des transactions. (ex : CICS chez IBM,
     TDS-IDS chez Bull)\
 
     (voir définition de transaction).'
@@ -1266,16 +1261,16 @@
   terme: MPEG
   sens: '**M**oving **P**icture **E**xperts **G**roup\
 
-    Méthode de compression mise au point pour la transmission d''images video. (dans la lignée de JPEG).\
+    Méthode de compression mise au point pour la transmission d''images vidéo (dans la lignée de JPEG).\
 
     Il y a des normes "mpg-1 et mpg-2".'
   sigle: true
 - id: multitasking-multiprocessing-multithreading-multitaches
-  terme: Multitasking, multiprocessing multithreading, multitaches
-  sens: Le multithreading (celui des 4 qui fait le plus savan) est la possibilité pour un processeur d’exécuter
+  terme: Multitasking, multiprocessing, multithreading, multitâches
+  sens: Le multithreading (celui des 4 qui fait le plus savant) est la possibilité pour un processeur d’exécuter
     simultanément plusieurs processus ou threads, notamment en multiprogrammation. Il est utilisé par exemple pour
     exécuter simultanément les instructions de plusieurs processus dans les processeurs dits "superscalaires", donc
-    équipés de plusieurs unités de calcul fonctonant en parallèle.
+    équipés de plusieurs unités de calcul fonctionnant en parallèle.
 - id: nand-3d
   terme: NAND 3D
   sens: 'Type de mémoire "flash" obtenue par empilement de mémoires SSD.\
@@ -1284,9 +1279,9 @@
   sigle: true
 - id: nbic
   terme: NBIC
-  sens: '**N**anotechnology, **B**iotechnology, **I**nformation technology, **C**ognitivity science.\
+  sens: '**N**anotechnology, **B**iotechnology, **I**nformation technology, **C**ognitive science.\
 
-    4 sciences vues comme à la base d''une humanité "augmentée" et sur laquelle s''appuie le transhumanisme(voir
+    4 sciences vues comme à la base d''une humanité "augmentée" et sur laquelle s''appuie le transhumanisme (voir
     définitions).'
   sigle: true
 - id: nfc
@@ -1297,20 +1292,20 @@
   sigle: true
 - id: nft
   terme: NFT
-  sens: 'Non Fongible Token (Jeton non fongible, cad qui ne peut pas être remplacé par autre chose d''analogue)\
+  sens: 'Non Fungible Token (Jeton non fongible, cad qui ne peut pas être remplacé par autre chose d''analogue)\
 
     Il s''agit de créations numériques, d''abord artistiques créées au début des années 2020. Elles sont commercialisées
-    via les systèmes de "blockchain". Cela les rends uniques, infalsifiables, sécurisées et tracables. Elles sont
+    via les systèmes de "blockchain". Cela les rend uniques, infalsifiables, sécurisées et traçables. Elles sont
     bien sûr commercialisables par leur détenteur, qui est unique.\
 
-    D''autres objets pouraien rejoindre les oeuvres d''art, tels les tickets de manifestations très courues.'
+    D''autres objets pourraient rejoindre les oeuvres d''art, tels les tickets de manifestations très courues.'
 - id: ntfs
   terme: NTFS
   sens: '**N**ew **T**echnology **F**ile **S**ystem\
 
-    Système d''allocation de fichiers sur disques qui a succédé à FAT 32. Apparu avec Windows NT en 1993..\
+    Système d''allocation de fichiers sur disques qui a succédé à FAT 32. Apparu avec Windows NT en 1993.\
 
-    Il permet de gérer des disques ou clusters de disques jusqu''au Teraoctets'
+    Il permet de gérer des disques ou clusters de disques jusqu''aux Teraoctets'
   sigle: true
 - id: oled
   terme: OLED
@@ -1348,7 +1343,7 @@
 
     Une ou des unités d’entrée et de sortie des données.\
 
-    On admet que les mémoires externes sont ici considérées comme des entrée-sortie de données.
+    On admet que les mémoires externes sont ici considérées comme des entrées-sorties de données.
 
 
     Actuellement, ces unités sont gérées via des processeurs spécialisés en gestion de ces types d’entrées-sorties.
@@ -1361,17 +1356,14 @@
     Il comporte des connecteurs pour des périphériques divers
 - id: ordinateur-quantique
   terme: Ordinateur Quantique
-  sens: 'Voir **Calculateur quantique**
-
-
-    .'
+  sens: 'Voir **Calculateur quantique**'
 - id: otp
   terme: OTP
   sens: '**O**ne **T**ime **P**assword\
 
-    "Mot de passe qui ne sert qu''une seule fois.."\
+    "Mot de passe qui ne sert qu''une seule fois."\
 
-    Cet acronyme s''applique à une des procédures d''identification en haute sécurité. utilisée par exemple en Home-Banking
+    Cet acronyme s''applique à une des procédures d''identification en haute sécurité, utilisée par exemple en Home-Banking
     lors de l''usage de calculette pour donner une clé de codage unique à la session en cours.'
   sigle: true
 - id: paas
@@ -1382,14 +1374,14 @@
   terme: PABX (PBX)
   sens: '**P**rivate **A**utomatic **B**ranch **E**xchange\
 
-    Autocommutateur , central téléphonique privé qui assure le lien entre les communications internes et le réseau
+    Autocommutateur, central téléphonique privé qui assure le lien entre les communications internes et le réseau
     tél. commuté public.'
   sigle: true
 - id: pb
   terme: Pb
   sens: '**P**eta-bytes\
 
-    1.000.000.000.000.000 de bits = 10 exp 16 bits = 1million de milliards de bits\
+    1.000.000.000.000.000 de bits = 10 exp 16 bits = 1 million de milliards de bits\
 
     On parle aussi de Po = Pétaoctets'
   sigle: true
@@ -1406,7 +1398,7 @@
   sens: '**P**ortable **D**ocument **A**ssistant\
 
     Désigne l''ensemble des appareils de poche permettant d''effectuer une ou plusieurs des tâches dévolues à un
-    PC ou un GSM : bloc note, agenda, messagerie électronique, téléphonie,.jeux,..'
+    PC ou un GSM : bloc-notes, agenda, messagerie électronique, téléphonie, jeux...'
   sigle: true
 - id: pdf
   terme: PDF
@@ -1419,11 +1411,11 @@
 - id: peritel-peritel
   terme: Péritel (Peritel)
   sens: Câble et prise destinés à connecter entre eux divers éléments audio-visuels. Ils correspondent à une norme
-    européenne acceptée par les constructeurs. Appelée parfois ( SCART )
+    européenne acceptée par les constructeurs. Appelée parfois (SCART)
   sigle: true
 - id: peta-octets-ou-pb
   terme: Peta-octets ou Pb
-  sens: 1.000.000.000.000.000 de bits = 10 exp 16 bits = 1million de milliards de bits
+  sens: 1.000.000.000.000.000 de bits = 10 exp 16 bits = 1 million de milliards de bits
 - id: petabytes
   terme: PETABYTES
   sens: 1.000 Terabytes, soit un million de Gb
@@ -1432,7 +1424,7 @@
   terme: Petaflops
   sens: '**Peta** **F**loating **P**oint **i**nstructions **p**er **S**econd\
 
-    1 million de milliards d''instructions par seconde. (10 puissance 15) Atteint par supercalculateur concu par
+    1 million de milliards d''instructions par seconde. (10 puissance 15) Atteint par supercalculateur conçu par
     IBM en 2006 et opérationnel en 2008.
 
 
@@ -1446,7 +1438,7 @@
   sens: 1.000 Teraoctets, soit un million de Teraoctet. (10 exp 15 octets)
 - id: phablets
   terme: Phablets
-  sens: Abréviation utilisée pour désigner les objets intermédiares entre les tablettes portables et les téléphones
+  sens: Abréviation utilisée pour désigner les objets intermédiaires entre les tablettes portables et les téléphones
     portables intelligents (Smartphones).
   sigle: true
 - id: phishing-hameconnage
@@ -1458,21 +1450,21 @@
   sens: '**P**re-**H**yperText-**P**rocessor\
 
     Sorte de processeur de macro-instructions, disponible depuis 1995 en "Open Source" et destiné à accélérer la
-    réalisation de pages Internet dynamiques;'
+    réalisation de pages Internet dynamiques.'
   sigle: true
 - id: plasma
   terme: PLASMA
   sens: '*Ceci n''est pas un acronyme, mais introduit pour rapprocher des techniques écrans* CRT, LCD, TFT, OLED\
 
     Les écrans "Plasma" sont constitués d''une grille de fils métalliques à l''intersection desquels sont placés
-    des mini tubes à gaz (néon, hélium,xénon)qui s''éclairent quand le champ magnétique créé est suffisant. On parle
+    des mini tubes à gaz (néon, hélium, xénon) qui s''éclairent quand le champ magnétique créé est suffisant. On parle
     de matrice passive.
 
 
-    Une des techniques des techniques écrans parmi d''autres ; CRT, LCD, TFT, OLED\
+    Une des techniques écrans parmi d''autres : CRT, LCD, TFT, OLED\
 
     Les écrans "Plasma" sont constitués d''une grille de fils métalliques à l''intersection desquels sont placés
-    des mini tubes à gaz (néon, hélium,xénon) qui s''éclairent quand le champ magnétique créé est suffisant. On
+    des mini tubes à gaz (néon, hélium, xénon) qui s''éclairent quand le champ magnétique créé est suffisant. On
     parle de matrice passive.'
   sigle: true
 - id: plc
@@ -1483,17 +1475,17 @@
   sens: '**P**ortable **M**edia **P**layer\
 
     Portables multimédias, ils sont destinés non seulement à écouter de la musique (MP3), mais à visionner des films,
-    des émissions TV, etc...Apparus sur le marché fin 2008, ils auront un succès un peu tempéré par la crise mondiale.'
+    des émissions TV, etc... Apparus sur le marché fin 2008, ils auront un succès un peu tempéré par la crise mondiale.'
   sigle: true
 - id: podcast
   terme: Podcast
   sens: 'Le mot est apparu en 2004, inspiré du baladeur Ipod de Apple, pour écouter de la musique.\
 
     Mais depuis, il a pris une autre signification. Un podcast en 2020 propose un contenu original, créatif et composé
-    généralement d''une série de petits éléme,ts type radiophoniques qui constituent une série. Ils sont abrités
-    sur des hébergeurs spécifiques (Deeze, Spotify, Apple...).\
+    généralement d''une série de petits éléments type radiophoniques qui constituent une série. Ils sont abrités
+    sur des hébergeurs spécifiques (Deezer, Spotify, Apple...).\
 
-    Un exepme français : "Choses à savoir". ref : Philippe Chapot du magaine "Le Pod".'
+    Un exemple français : "Choses à savoir". ref : Philippe Chapot du magazine "Le Pod".'
 - id: pop
   terme: POP
   sens: '**P**ost **O**f **P**resence\
@@ -1510,7 +1502,7 @@
   sens: 'voir SPAM
 
 
-    Les québécois ont proposé la traduction "Pourriel'' pour désigner des *SPAM* s\
+    Les Québécois ont proposé la traduction "Pourriel" pour désigner des *SPAMs*\
 
     Message publicitaire non sollicité qui s''affiche à l''écran lors de la consultation d''un site Internet ou
     qui s''impose dans le courrier électronique.'
@@ -1536,29 +1528,26 @@
 - id: programmation-orientee-objet
   terme: Programmation orientée objet
   sens: 'Un style de programmation dont le codage est une suite de descriptions de classes ou de prototypes, des
-    fonctions, des objets, avec la description de leurs caractéristiques, ou propriétés, et de leur comportements,
+    fonctions, des objets, avec la description de leurs caractéristiques, ou propriétés, et de leurs comportements,
     ou méthodes.\
 
-    Autrement dit, le corps du code source est une manipulation de fonctions ou d'' "objets".\
+    Autrement dit, le corps du code source est une manipulation de fonctions ou d''"objets".\
 
-    On passe à une foction, un objet, des paramètres et des données ou des tableaux, et l''on reçoit des résultats
+    On passe à une fonction, un objet, des paramètres et des données ou des tableaux, et l''on reçoit des résultats
     dans la forme souhaitée.\
 
-    Le premier de ces langages de programmation par objets fut Simula, créé entre 1962 et 1967. Plus récents : Smaltalk,
+    Le premier de ces langages de programmation par objets fut Simula, créé entre 1962 et 1967. Plus récents : Smalltalk,
     Python, Java, C++.'
 - id: programme-dordinateur-ou-de-calculateur-l
-  terme: Programme d’ordinateur (ou de calculateur) :l
-  sens: 'C’est une série d’instructions introduites dans le système en vue de leur exécution.
-
-
-    .'
+  terme: Programme d’ordinateur (ou de calculateur)
+  sens: 'C’est une série d’instructions introduites dans le système en vue de leur exécution.'
 - id: protocoles-de-transmission
   terme: Protocoles de transmission
   sens: 'Un protocole de transmission est une méthode définie pour structurer des messages afin que l’émetteur et
     le récepteur puissent dialoguer sans pertes de données.
 
 
-    Il y a longtemps, avant que les protocoles ne soient standardisé, les constructeurs informatiques avaient proposé
+    Il y a longtemps, avant que les protocoles ne soient standardisés, les constructeurs informatiques avaient proposé
     des protocoles propres à leurs matériels (propriétaires donc). Le défaut majeur de ce type d''architecture "propriétaire"
     est qu''il n''est pas facile de faire communiquer des systèmes d’origine différente, à moins de trouver un accord
     et de rédiger un protocole de communication commun.\
@@ -1571,7 +1560,7 @@
 
 
     Les protocoles sont hiérarchisés en quatre couches dans le modèle TCP/IP (Transmission Control Protocol / Internet
-    Protocol), ou en sept couches dans le modèle OSI (Open Standard Interconnection).
+    Protocol), ou en sept couches dans le modèle OSI (Open Systems Interconnection).
 
 
     (Chaque couche s''occupe d''apporter un « plus » permettant la transmission de données, et de fournir des éléments
@@ -1596,28 +1585,28 @@
     réseau local.
 
 
-    Internet est un ensemble de protocoles regroupés sous le terme "**TCP-IP**" (**T**ransmission **C**ontrol **P**rotocol/**I**nternet**P**rotocol).
-    Voici une liste non exhaustive des différents protocoles qui peuvent êtres utilisés :
+    Internet est un ensemble de protocoles regroupés sous le terme "**TCP-IP**" (**T**ransmission **C**ontrol **P**rotocol/**I**nternet **P**rotocol).
+    Voici une liste non exhaustive des différents protocoles qui peuvent être utilisés :
 
 
-    **HTTP**: (Hyper Texte Transfert Protocol): c''est celui que l''on utilise pour consulter les pages web.
+    **HTTP**: (Hyper Text Transfer Protocol): c''est celui que l''on utilise pour consulter les pages web.
 
 
-    **FTP**: (File Transfert Protocol): C''est un protocole utilisé pour transférer des fichiers.
+    **FTP**: (File Transfer Protocol): C''est un protocole utilisé pour transférer des fichiers.
 
 
-    **SMTP**: (Simple Mail Transfert Protocol): c''est le protocole utilisé pour envoyer des mails.
+    **SMTP**: (Simple Mail Transfer Protocol): c''est le protocole utilisé pour envoyer des mails.
 
 
     **POP**: C''est le protocole utilisé pour recevoir des mails.
 
 
-    **IP** (internet Protocol): L’adresse IP vous attribue une adresse lors de votre connexion à un serveur.'
+    **IP** (Internet Protocol): L’adresse IP vous attribue une adresse lors de votre connexion à un serveur.'
 - id: qbit-ou-qubit
   terme: Qbit ou Qubit
   sens: '**Q**uantum **bit**\
 
-    C''est un élément d''information qui peut prendre non plus les seules valeurs et 0 et 1, mais un plus grand
+    C''est un élément d''information qui peut prendre non plus les seules valeurs 0 et 1, mais un plus grand
     nombre que l''on peut définir comme suit : Pa(0) + Pb(1) où Pa est la probabilité d''avoir 0 et Pb celle d''avoir
     1. Pa + Pb restant inférieur ou égal à 1.\
 
@@ -1630,7 +1619,7 @@
   terme: QR Code
   sens: '**Q**uick **R**esponse **C**odes\
 
-    Ce sont des codes graphiques à deux dimensions au lieu d''une, comme le sont les codes à barre. Ils peuvent
+    Ce sont des codes graphiques à deux dimensions au lieu d''une, comme le sont les codes à barres. Ils peuvent
     représenter jusqu''à 4.300 caractères alpha. ou 7.000 chiffres.\
 
     Inventés par Toyota pour usage interne en 1994, ils ne se répandent qu''en 1999 sous licence libre ISO. L''usage
@@ -1639,14 +1628,14 @@
   sigle: true
 - id: qualias
   terme: Qualias
-  sens: 'Qualifie des entités qui peuvent apparaître "inutiles" :ce sont des perceptions non physiques, des états
+  sens: 'Qualifie des entités qui peuvent apparaître "inutiles" : ce sont des perceptions non physiques, des états
     intérieurs de l''être, indétectables par la science actuelle.\
 
     Exemple : comment sont ressentis une couleur, un parfum, un paysage.'
 - id: quibit
-  terme: Quibit
-  sens: Unité de mémoire physique dans un système d'ordinateur Quantique . Un système peut en comprendre jusque
-    64 en 2020. Voitr aussi volume quantique.
+  terme: Qubit
+  sens: Unité de mémoire physique dans un système d'ordinateur quantique. Un système peut en comprendre jusque
+    64 en 2020. Voir aussi volume quantique.
 - id: r
   terme: R
   sens: '**R** language : R est le nom d''un langage de programmation très utilisé dans la programmation dite "statistique",
@@ -1668,7 +1657,7 @@
     1\) de les entrelacer, de ne pas les stocker à la suite l''une de l''autre, afin d''améliorer les performances
     et la sécurité (RAID 0)\
 
-    2\) d''appliquer éventuellement la technique du "miroir" , où chaque donnée est duplicée (RAID 1)\
+    2\) d''appliquer éventuellement la technique du "miroir", où chaque donnée est dupliquée (RAID 1)\
 
     La technique RAID est apparue en 1980, surtout dans un but économique, plusieurs petits disques revenant moins
     cher qu''un gros.'
@@ -1680,11 +1669,11 @@
     voir DRAM'
   sigle: true
 - id: ransonlogiciels-ramsonwares
-  terme: Ransonlogiciels Ramsonwares
+  terme: Rançongiciels Ransomwares
   sens: 'Logiciels malfaisants diffusés via des messages sur Internet. Leur but est de crypter la totalité des données
     d''un système, en ce compris les sauvetages sur le "cloud".\
 
-    La rançon réclamée est censée donner la clé de cryptage...mais ce n''est pas toujours le cas.\
+    La rançon réclamée est censée donner la clé de cryptage... mais ce n''est pas toujours le cas.\
 
     Ce type de piratage rapporte gros et sévit surtout depuis 2015. Il devient en 2017 un problème pris en main
     au niveau mondial.'
@@ -1692,8 +1681,8 @@
   terme: RCA
   sens: '**R**adio **C**o**A**xial connector cable\
 
-    Un cable coaxial pévu pour une très large gamme de fréquence (radio, tv) est connecté avec des prises "RCA".
-    RCA 5.1 est une variante à 5 canaux, très haute vitesse (blue ray par ex.)'
+    Un cable coaxial prévu pour une très large gamme de fréquence (radio, tv) est connecté avec des prises "RCA".
+    RCA 5.1 est une variante à 5 canaux, très haute vitesse (Blu-ray par ex.)'
   sigle: true
 - id: realite-augmentee
   terme: Réalité Augmentée
@@ -1708,16 +1697,16 @@
   sigle: true
 - id: rsa
   terme: RSA
-  sens: "**R**ivest, **S**hamir et **A**lderman inventèrent cet  **algorithme de cryptage** en 1977.\\\nTrès utilisé\
+  sens: "**R**ivest, **S**hamir et **A**dleman inventèrent cet  **algorithme de cryptage** en 1977.\\\nTrès utilisé\
     \ dans les applications de cryptage \"symétrique\" en informatique, il est basé sur la théorie des nombres premiers.\
     \ Pour en savoir plus :\\\n [http://interstices.info/jcms/c\\_30225/nombres-premiers-et-cryptologie-lalgorithme-rsa](http://interstices.info/jcms/c_30225/nombres-premiers-et-cryptologie-lalgorithme-rsa)\\\
-    \nA noter : l'entièreté du message est transformé en chiffres, espaces et lettres ont un code chiffré standardisé."
+    \nA noter : l'entièreté du message est transformée en chiffres, espaces et lettres ont un code chiffré standardisé."
   sigle: true
 - id: rtf
   terme: RTF
   sens: '**R**ich **T**ext **F**ormat\
 
-    Format de texte enrichi est un format de fichier développé par la société Microsoft. Ce format descriptif est
+    Le format de texte enrichi est un format de fichier développé par la société Microsoft. Ce format descriptif est
     reconnu par la plupart des logiciels de traitement de texte comme Word, OpenOffice.org Writer, et est gérable
     par Microsoft Outlook. Sa vocation initiale est d''être un format pivot entre logiciels et plates-formes hétérogènes.\
 
@@ -1725,7 +1714,7 @@
     de texte Ted, courant sous les systèmes de type Unix.'
   sigle: true
 - id: s-erveur
-  terme: S erveur
+  terme: Serveur
   sens: Système informatique composé de matériel et de logiciel qui permet le stockage de données, l'accès aux informations
     du web, l'envoi d'informations vers le web, le partage d'informations dans un réseau domestique ou externe.
     Le serveur gère les adresses des messages afin de les orienter vers les destinataires.
@@ -1742,7 +1731,7 @@
     Permet de connecter plusieurs périphériques à un connecteur.\
 
     En 2005 il existe au moins 8 variantes de cette norme, plus ou moins rapides et autorisant de 7 à 15 périphériques
-    sur le même cable.'
+    sur le même câble.'
   sigle: true
 - id: sed
   terme: SED
@@ -1761,14 +1750,14 @@
   sens: '**S**elf **F**oto **I**nternet **E**mission (origine acronyme pas certaine)\
 
     Mot apparu en Europe en 2013. Il désigne des photos prises de soi-même, en principe avec un appareil genre téléphone
-    intelligent. Cet appareil , connecté à Internet, permet de transmettre immédiatement l''image sur les réseau
+    intelligent. Cet appareil, connecté à Internet, permet de transmettre immédiatement l''image sur les réseaux
     sociaux.'
   sigle: true
 - id: sepa
   terme: SEPA
   sens: '**S**ingle **E**uro **P**ayments **A**rea\
 
-    Ensemble de pays où il y a accord sur une méthode de paiement électronique. Organisme géré par l''ECB ( European
+    Ensemble de pays où il y a accord sur une méthode de paiement électronique. Organisme géré par l''ECB (European
     Central Bank).\
 
     Il y a divers prestataires de services informatiques actifs dans EcbSepa.\
@@ -1786,10 +1775,10 @@
   sigle: true
 - id: simulation-numerique
   terme: Simulation Numérique
-  sens: 'Imitation d’une réalité sur des systèmes informatiques ou autres. En général, il s’agit de reproduire parr
+  sens: 'Imitation d’une réalité sur des systèmes informatiques ou autres. En général, il s’agit de reproduire par
     calculs des phénomènes physiques.\
 
-    Assez connus: les simulateur de phénomènes météorologiques, de comportement mécanique ou électriques\
+    Assez connus: les simulateurs de phénomènes météorologiques, de comportement mécanique ou électrique\
 
     Les simulateurs visent généralement à permettre de prévoir le comportement de systèmes complexes.'
 - id: smishing
@@ -1800,31 +1789,31 @@
   terme: SMS
   sens: '**S**hort **M**essage **S**ervice\
 
-    "Messagerie électronique" ou "Texto" au Quebec. Ce service de messages courts s''est généralisé en Europe à
+    "Messagerie électronique" ou "Texto" au Québec. Ce service de messages courts s''est généralisé en Europe à
     partir de l''an 2000 environ.'
   sigle: true
 - id: solid
   terme: SOLID
   sens: 'Solid est un projet de web décentralisé, initialisé en 2015 par Tim Berners-Lee. Il consiste en une série
-    de normes relatives à l''échange de donnéess stockées en divers endroits.\
+    de normes relatives à l''échange de données stockées en divers endroits.\
 
-    Le but est d''ôter des bases de données centralisées les données personelles des utilisateurs. Les mettre dans
+    Le but est d''ôter des bases de données centralisées les données personnelles des utilisateurs. Les mettre dans
     des "coffres-forts" personnels dont les données sont contrôlées par ces utilisateurs.'
 - id: spam
   terme: SPAM
-  sens: '*Ceci n''est **pas un acronyme*** :SPAM est en fait une marque de pâté de viande US dont les messages publicitaires
+  sens: '*Ceci n''est **pas un acronyme*** : SPAM est en fait une marque de pâté de viande US dont les messages publicitaires
     lassaient les auditeurs.\
 
     Message publicitaire non sollicité qui s''affiche à l''écran lors de la consultation d''un site Internet ou
     qui s''impose dans le courrier électronique.\
 
-    Les québécois ont proposé la traduction "Pourriel''.'
+    Les Québécois ont proposé la traduction "Pourriel".'
   sigle: true
 - id: spit
   terme: SPIT
   sens: '(*N''ai pas trouvé l''explication étymologique du sigle)*\
 
-    Message publicitaire non sollicité qui arrivent sous forme d''appel téléphonique. Ceci surtout pour la téléphonie
+    Message publicitaire non sollicité qui arrive sous forme d''appel téléphonique. Ceci surtout pour la téléphonie
     par Internet.'
   sigle: true
 - id: sql
@@ -1832,9 +1821,9 @@
   sens: '**S**tructured **Q**uery **L**anguage\
 
     Langage standardisé en 1986 et destiné à l''interrogation et la manipulation des données stockées dans une base
-    de donnée de type relationnelle.\
+    de données de type relationnel.\
 
-    Ce langage permet de créer des sous-schémas donnant aux utilisateurs une vue limitée de la base de donnée.'
+    Ce langage permet de créer des sous-schémas donnant aux utilisateurs une vue limitée de la base de données.'
   sigle: true
 - id: ssd
   terme: SSD
@@ -1844,13 +1833,13 @@
 
     Le concept date des premières mémoires de PC: les RAM.\
 
-    La commercialisation de modules date de 1996 par SanDisc.\
+    La commercialisation de modules date de 1996 par SanDisk.\
 
     Une unité de SSD simule le fonctionnement d''un disque afin d''en être parfaitement compatible.\
 
     Capacité en forte augmentation, elle atteignait déjà les 38 Gb début 2008, le Tb en 2010 !\
 
-    Idéales pour les portables de tous type. car leur prix ne fait que diminuer.'
+    Idéales pour les portables de tous types, car leur prix ne fait que diminuer.'
   sigle: true
 - id: ssii
   terme: SSII
@@ -1870,7 +1859,7 @@
   sigle: true
 - id: stalkerware-logiciel-harceleur
   terme: Stalkerware Logiciel harceleur
-  sens: 'Type d’applications intallée discrètement sur téléphones portables et qui permetent de suivre l’emplacement
+  sens: 'Type d’applications installées discrètement sur téléphones portables et qui permettent de suivre l’emplacement
     des victimes, de lire leurs SMS, de surveiller leurs appels téléphoniques, de voir leurs photos, vidéos…\
 
     Pire, il peut être utilisé pour intimider et harceler, ce qui en fait un outil de prédilection pour les harceleurs
@@ -1900,7 +1889,7 @@
   sens: 'Tout moyen de conserver et transporter de l''information numérisée : bande perforée (télex par ex), carte
     perforée, supports magnétiques (bandes, disques, mémoires fixes de diverses technologies).'
 - id: systeme-de-traitement-de-information
-  terme: Système de traitement de 'Information
+  terme: Système de traitement de l'Information
   sens: Un système de traitement de l'information est un système constitué d'un ensemble de composants (mécaniques,
     électroniques, chimiques, photoniques ou biologiques) permettant de traiter automatiquement des informations.
     (définition non officielement reconnue)
@@ -1908,20 +1897,20 @@
   terme: Tb
   sens: '**T**era**b**its\
 
-    1.000.milliards de bits = 10 exp 16 bits\
+    1.000 milliards de bits = 10 exp 16 bits\
 
     On parle aussi de To = Teraoctets = Terabytes'
   sigle: true
 - id: technologies-de-l-information-et-de-la-communication-tic
-  terme: Technologies de l'Information et de la Communication; (TIC)
-  sens: '.Ce terme recouvre l''ensemble des techniques qui interviennent pour réaliser ces objectifs : informatique,
+  terme: Technologies de l'Information et de la Communication (TIC)
+  sens: 'Ce terme recouvre l''ensemble des techniques qui interviennent pour réaliser ces objectifs : informatique,
     télécommunications, gestion, stockage et distribution de l''information numérisée, Internet, réseaux de communication
     sans ou avec fil, informatique dans les nuages, protections des données, etc.'
 - id: telegram
   terme: Telegram
-  sens: 'Lancée en 2013, Telegram est une application de messagerie originaire de Russie.( Rivale de WhatsApp et
-    de Messenger), elle a fait de la sécurité des communications son principal argument de vente. Les messages envoyés
-    sur Telegram sont cryptés. Personne d''autre ne peut les lire autre que leur expéditeur et leur destinataire.
+  sens: 'Lancée en 2013, Telegram est une application de messagerie originaire de Russie. Rivale de WhatsApp et
+    de Messenger, elle a fait de la sécurité des communications son principal argument de vente. Les messages envoyés
+    sur Telegram sont cryptés. Personne d''autre ne peut les lire que leur expéditeur et leur destinataire.
     Le cofondateur de la société, Pavel Durov, affirme avoir créé l''application afin d''échapper à la surveillance
     du gouvernement russe.\
 
@@ -1958,14 +1947,14 @@
   sigle: true
 - id: text-mining
   terme: Text mining
-  sens: 'ou Text Data Mining :c''est un ensemble de méthodes, de techniques et d''outils pour exploiter les documents
+  sens: 'ou Text Data Mining : c''est un ensemble de méthodes, de techniques et d''outils pour exploiter les documents
     non structurés que sont les textes écrits, comme les fichiers bureautiques de type word ®, les emails, les documents
-    de présentation de type powerpoint ®, etc..\
+    de présentation de type powerpoint ®, etc.\
 
-    Pas de traduction exacte en français..'
+    Pas de traduction exacte en français.'
 - id: tft
   terme: TFT
-  sens: '**T**hin **F**ilm **T**ransistor (active matrix )\
+  sens: '**T**hin **F**ilm **T**ransistor (active matrix)\
 
     Technologie de matrice de transistors en film mince utilisée dans les écrans plats de TV ou de PC, surtout depuis
     2000. On parle d''écrans TFT.\
@@ -1975,7 +1964,7 @@
   sigle: true
 - id: tic
   terme: TIC
-  sens: '**T**echnologies de l'' **I**nformation et de la  **C**ommunication.\
+  sens: '**T**echnologies de l''**I**nformation et de la  **C**ommunication.\
 
     Ce terme recouvre l''ensemble des techniques qui interviennent pour réaliser ces objectifs : informatique, télécommunications,
     gestion, stockage et distribution de l''information numérisée, Internet, réseaux de communication sans ou avec
@@ -1991,15 +1980,15 @@
   sigle: true
 - id: tmc
   terme: TMC
-  sens: '**T**raffic **M**essage **C**hanel (in RDS)\
+  sens: '**T**raffic **M**essage **C**hannel (in RDS)\
 
-    Codage des messages en transmission par signal radio. Utilisé entre autre pour le GPS.'
+    Codage des messages en transmission par signal radio. Utilisé entre autres pour le GPS.'
   sigle: true
 - id: tnt
   terme: TNT
   sens: '**T**élévision **N**umérique **T**errestre\
 
-    C'' est un système de diffusion numérique employant les bandes VHF-III / UHF que la télévision analogique utilise
+    C''est un système de diffusion numérique employant les bandes VHF-III / UHF que la télévision analogique utilise
     depuis longtemps pour la transmission de ses émissions. La TNT peut employer le réseau des émetteurs de télévision.
     Le double avantage de la codification numérique est la qualité de l''image et les possibilités de multiplexage,
     donc de multiplication des chaînes sur un même "canal".\
@@ -2008,19 +1997,19 @@
   sigle: true
 - id: tor
   terme: TOR
-  sens: 'TOR (du nom d un dieu scandinave)\
+  sens: 'TOR (du nom d’un dieu scandinave)\
 
-    Réseau informatique mondial decentralise. Le reseau s appuie sur des serveurs et permet de rendre l adresse
-    IP anonyme..Premiere version 2002.\
+    Réseau informatique mondial décentralisé. Le réseau s’appuie sur des serveurs et permet de rendre l’adresse IP
+    anonyme. Première version 2002.\
 
-    Utilise par les pyrates du "dark web" pour vendre des produits interdits.'
+    Utilisé par les pirates du "dark web" pour vendre des produits interdits.'
   sigle: true
 - id: traducteur-de-programmes
   terme: Traducteur de programmes
   sens: 'C''est un programme du système informatique qui lit un programme "source" introduit dans un langage, et
     en assure la traduction en code binaire exécutable par l''ordinateur.\
 
-    Synonime de Interpréteur. (Voir interpréteur)'
+    Synonyme d’interpréteur. (Voir interpréteur)'
 - id: traitement-de-l-information
   terme: Traitement de l'information
   sens: Toute modification apportée à des informations ou à leur support
@@ -2054,7 +2043,7 @@
 
     Le nom de la société évoque le gazouillis des oiseaux\
 
-    Le Président Donald Trump l''a rendu célèbre car il est le premier homme politique de ce niveau a en avoir fait
+    Le Président Donald Trump l''a rendu célèbre car il est le premier homme politique de ce niveau à en avoir fait
     à partir de 2017 un usage intensif.'
 - id: uhd-ou-4k
   terme: UHD ou 4K
@@ -2063,13 +2052,13 @@
     Norme TV lancée en janvier 2013. Elle permet une densité d''image de 3.840 X 2.160 pixels. C''est 4 fois plus
     que la High Definition ( HD ou 3K ) qui la précède.\
 
-    mais en Europe, en 2014, peu d''émissions prévues dans cette norme avant 2016 ?'
+    Mais en Europe, en 2014, peu d''émissions prévues dans cette norme avant 2016 ?'
   sigle: true
 - id: ui
   terme: UI
   sens: 'User Interface\
 
-    Intègre tous les aspects techniques du dialogue entre un un utilisateur et une application.'
+    Intègre tous les aspects techniques du dialogue entre un utilisateur et une application.'
   sigle: true
 - id: umpc
   terme: UMPC
@@ -2083,11 +2072,11 @@
   sens: '**U**niversal **M**obile **T**elecommunications **S**ystems (dite de 3G)\
 
     Travaille dans la bande de fréquence des 2.000 Mhz et en large bande. Permet en 2004 un débit de 384 Kb, et
-    bientôt 2Mb/s. Lancée peu après l''an 2002, cette technologie n''a pas eu en téléphonie le succès escompté.'
+    bientôt 2 Mb/s. Lancée peu après l''an 2002, cette technologie n''a pas eu en téléphonie le succès escompté.'
   sigle: true
 - id: unicode
   terme: UNICODE
-  sens: 'Le code ASCII étendu de 7 à 8 bits afin d’y intégrer toutes sortes de caractères, de toutes langes. Ce
+  sens: 'Le code ASCII étendu de 7 à 8 bits afin d’y intégrer toutes sortes de caractères, de toutes langues. Ce
     travail énorme mené par l’organisme ASCII a mené **à l’Unicode**. Il permet d’intégrer le graphisme des caractères,
     leur sens de lecture, et d’autres contraintes propres à une écriture.
 
@@ -2118,7 +2107,7 @@
   sens: 'User Experience\
 
     Vue englobant toute l''expérience utilisateur d''une application. Complète l''UI, qui se préoccupe de l''Interface
-    Utilisateur. Sans ce cocept, il n''y a pas de vrai "Easy Use".'
+    Utilisateur. Sans ce concept, il n''y a pas de vrai "Easy Use".'
   sigle: true
 - id: vdsl
   terme: VDSL
@@ -2130,7 +2119,7 @@
 
     Depuis 2005, elle permet d''aller jusqu''à 52 Mb en réception et 16 Mb en émission.\
 
-    Sur fil téléphonique elle permet des distances.de 300 à 1.500 m,\
+    Sur fil téléphonique elle permet des distances de 300 à 1.500 m.\
 
     Déployé en Belgique par Belgacom, pour les particuliers, à partir de 2017.'
   sigle: true
@@ -2140,14 +2129,14 @@
 
     Format standard d''enregistrement analogique sur bandes magnétiques 1/2 pouce.\
 
-    Concu au Japon en 1976 et mis au point par JVC en 1977.'
+    Conçu au Japon en 1976 et mis au point par JVC en 1977.'
   sigle: true
 - id: vod
   terme: VOD
   sens: '**V**ideo **O**n **D**emand\
 
     Avec la numérisation des informations circulant sur les câbles TV, ou par ADSL, cette technique est commercialisée
-    en Belgique en 2006, d''abord par Telenet et Belgacom. Permet de recevoir des films et des videos sur sa TV
+    en Belgique en 2006, d''abord par Telenet et Belgacom. Permet de recevoir des films et des vidéos sur sa TV
     ou son PC.'
   sigle: true
 - id: voip
@@ -2165,7 +2154,7 @@
 - id: volume-quantique
   terme: Volume quantique
   sens: Unité de mesure qui se veut fonction du nombre de qubits, du degré de connexion et de la tendance à l'erreur
-    dans les systèlmes quantiques.
+    dans les systèmes quantiques.
 - id: wap
   terme: WAP
   sens: '**W**ireless **A**pplication **P**rotocol\
@@ -2195,8 +2184,8 @@
   terme: WEBCAM
   sens: 'Web **C**amera\
 
-    Camera video reliée au réseau Internet afin de permettre de visionner ce qui se passe en un lieu déterminé.
-    Par exemple, un carrefour régulièrement encombré. L''usage s''en est répendu pour dialoguer entre utilisateurs
+    Caméra vidéo reliée au réseau Internet afin de permettre de visionner ce qui se passe en un lieu déterminé.
+    Par exemple, un carrefour régulièrement encombré. L''usage s''en est répandu pour dialoguer entre utilisateurs
     de PC. La première date de 1993.'
   sigle: true
 - id: what3words
@@ -2222,12 +2211,12 @@
     C''est un ensemble de protocoles de communication appliqué aux réseaux locaux sans fil. Peut être reliée à Internet
     pour en permettre l''accès aux utilisateurs. Fort répandue depuis 2005 en usage public et privé.\
 
-    débit max en 2005 : 54 Mb/s, mais distance max. couverte de 200 à 300 m. Utlise la bande de radiofréquence de
+    Débit max en 2005 : 54 Mb/s, mais distance max. couverte de 200 à 300 m. Utilise la bande de radiofréquence de
     2,4 à 2,5 Khz.\
 
     En 2010, le débit possible a été quadruplé : 100 Mbits/sec effectifs dans un rayon de 100 m.\
 
-    2013 voit le début du Wi-Fi dans la bande de fréquence 60 Ghz. débit attendu : 500 Mbits/sec par canal. Norme
+    2013 voit le début du Wi-Fi dans la bande de fréquence 60 Ghz. Débit attendu : 500 Mbits/sec par canal. Norme
     : Wi-Fi ad. Distance assez courte : 10 m. Pour usages réalité virtuelle.
 
 
@@ -2236,12 +2225,12 @@
   sigle: true
 - id: widget
   terme: Widget
-  sens: 'Windows gadget : Application interractive qui peut s''intégrer dans un système d''exploitation ou une page
+  sens: 'Windows gadget : Application interactive qui peut s''intégrer dans un système d''exploitation ou une page
     WEB. Souvent dans les pages recherchées par les moteurs de recherche. Se présente souvent sous forme de vignette
     interactive. Ils sont des interfaces graphiques.'
 - id: wiki
   terme: WIKI
-  sens: 'Wiki , acronyme venu de l''Hawaien et qui veut dire rapide.\
+  sens: 'Wiki, acronyme venu de l''hawaïen et qui veut dire rapide.\
 
     Wiki est un site web dynamique dont les pages peuvent être modifiées par tout visiteur. Mais, pour être optimal,
     un **wiki** doit être structuré, organisé.\
@@ -2264,24 +2253,24 @@
 
     Langage dont les standards ont été diffusés en 2003.\
 
-    Basé sur XML, ll offre un outil de développement standard pour les programmes et modules relatifs à la sécurité
+    Basé sur XML, il offre un outil de développement standard pour les programmes et modules relatifs à la sécurité
     d''accès.'
   sigle: true
 - id: xenobots
   terme: Xénobots
-  sens: Robots biologiques composés de cellules souches d'embrions d'animaux, tels les grenouilles. Ces cellules
+  sens: Robots biologiques composés de cellules souches d'embryons d'animaux, tels les grenouilles. Ces cellules
     sont assemblées par un algorithme pour générer des formes de vie entièrement nouvelles. (ref L. de Diesbach
     LLA 13/2/2022)
 - id: xml
   terme: XML
   sens: '**E**xtensible **M**arkup **L**anguage\
 
-    Ensemble de règles standard relatives à l''encodage de documents, utlisés aussi pour des documents en Internet.
+    Ensemble de règles standard relatives à l''encodage de documents, utilisées aussi pour des documents en Internet.
     Ces règles ont été fixées pour une première diffusion en 1998.'
   sigle: true
 - id: xr
   terme: XR
-  sens: eXtended Reality ou Réalité étendue , concept né des de jeux vidéos et utilisé dans divers domaines depuis
+  sens: eXtended Reality ou Réalité étendue, concept né des jeux vidéo et utilisé dans divers domaines depuis
     2020
   sigle: true
 - id: zettabytes
@@ -2304,8 +2293,8 @@
 
     **T**hird **G**eneration\
 
-    Désigne les nouvelles technologies de transmission de données (au delà de 2005) qui utilisent les échanges via
-    ondes radio à très haut débit : jusqu''à 2 Mb/s pour des postes fixes !On parle ainsi d''appareils conçus aux
+    Désigne les nouvelles technologies de transmission de données (au-delà de 2005) qui utilisent les échanges via
+    ondes radio à très haut débit : jusqu''à 2 Mb/s pour des postes fixes ! On parle ainsi d''appareils conçus aux
     normes 3G. (parfois de UMTS)'
   sigle: true
 - id: 3d-secure
@@ -2322,12 +2311,12 @@
   terme: 4G ou LTE
   sens: '**F**ourth **G**eneration or Long Term Evolution\
 
-    La ,multiplication des "ASP", services en ligne, nécessite la mise en place de nouveaux réseaux de capacité
-    bien plus importantes, ceci d''autant que les téléphones intelligents et les diverses formes de tablettes connectables
+    La multiplication des "ASP", services en ligne, nécessite la mise en place de nouveaux réseaux de capacité
+    bien plus importante, ceci d''autant que les téléphones intelligents et les diverses formes de tablettes connectables
     Internet se multiplient.\
 
     La technique utilisée est celle de "VoIP" : Il y a donc partage de la porteuse, et le débit pratique est évalué
-    à de quelques dizaines à une centaine Mb par utilisateur.\
+    de quelques dizaines à une centaine de Mb par utilisateur.\
 
     En Europe, des réseaux expérimentaux fonctionnent depuis 2010, mais le coût de déploiement de nouvelles infrastructures
     est tel que les opérateurs hésitent à se lancer. Il faut noter que la couverture en 3G est, elle, était encore
@@ -2338,39 +2327,39 @@
   sens: 'Les TV HD de 2010 ont une définition de 1.920 \* 1080 = 2 Mpixels. Avec la technologie OLED apparaissent
     en 2013 des TV "**Ultra HD**" dites **4K** car 4 fois plus de pixels.\
 
-    Mais il n''existe pas en 2013 un accord sur la norme définitive de ces TV haut de gamme, ni d''émission. réservé
-    au "Home cinéma" et aux jeux;'
+    Mais il n''existe pas en 2013 un accord sur la norme définitive de ces TV haut de gamme, ni d''émission. Réservé
+    au "Home cinéma" et aux jeux.'
   sigle: true
 - id: 5g
   terme: 5G
   sens: '*Les futurs réseaux mobiles 5G permettront aux utilisateurs de télécharger des films haute définition en
     une seconde à travers une expérience exceptionnelle de communications vidéo, grâce aux futurs débits de pointe
-    de plus de 10 Gbps. Pour cela dfe nouvelles normes et technologies sont définies et mises au point depuis 2018.\
+    de plus de 10 Gbps. Pour cela de nouvelles normes et technologies sont définies et mises au point depuis 2018.\
 
-    L''installation nécessite de multiples nouvelles antennes très haute fréquence..De ce fait, son installation
+    L''installation nécessite de multiples nouvelles antennes très haute fréquence. De ce fait, son installation
     en Europe est encore lente dans certains pays européens, dont la B. et la F*.
 
 
-    5 th Generation of Mobile Network\
+    5th Generation of Mobile Network\
 
-    Ensemble des technologies correspondantes aux standard s pour la téléphonie mobile. Validé au niveau International
+    Ensemble des technologies correspondant aux standards pour la téléphonie mobile. Validé au niveau International
     Telecommunication Union à partir de 2020.\
 
     Elle est cependant en phase de test depuis 2016.\
 
     Ses caractéristiques distinctives par rapport à la 4G :\
 
-    Connexion mobiles au moins 10 fois plus rapides, avec un délai d''attente (Latency time) de l''ordre de la milliseconde.\
+    Connexions mobiles au moins 10 fois plus rapides, avec un délai d''attente (Latency time) de l''ordre de la milliseconde.\
 
-    Densité de connexions permetant de connecter 1 million d''objets par km² !\
+    Densité de connexions permettant de connecter 1 million d''objets par km² !\
 
-    Se veut plus sécurisée que la 4Gagpym\
+    Se veut plus sécurisée que la 4G\
 
-    (informations : futura-sciences.com ).'
+    (informations : futura-sciences.com).'
   sigle: true
 - id: 5g-light
   terme: 5G Light
   sens: C'est une technologie "d'attente", proposée par Proximus en Belgique depuis avril 2020. Elle utilise encore
     les mêmes antennes et la même fréquence que la 4G. Le gain pour l'utilisateur est donc faible (+ 30% ?), mais
-    permet aux entreprises de se préparer à lla vraie 5G.
+    permet aux entreprises de se préparer à la vraie 5G.
   sigle: true
