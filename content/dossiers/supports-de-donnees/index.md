@@ -38,7 +38,7 @@ Cette page est en cours de travail. Elle comporte deux volets : A et B
 | 1980 | Disques fixes pour PC |  | 5 Mb | ST-506 | 5,25 " |
 | 1980 | Disques fixes | IBM | 2,52 Gb | 3380 |  |
 | 1980 | Bande magnétique standard 9 pistes |  | 50 Mb |  | 6.250 car/pouce, long. 2.400 pieds évaluation en mode lect/écriture par bloc |
-| 1982 | Disquettes "dure" 3 1/2 " |  | 2 Mb |  | en 2 faces double densité |
+| 1982 | Disquettes "dures" 3 1/2 " |  | 2 Mb |  | en 2 faces double densité |
 | 1984 | Mémoires EEPROM à lecture seule |  |  |  | reprogrammable électriquement sans devoir manipuler le chip. |
 | 1987 | Cassette DAT | DAT | 1,3 Gb |  | cassette de ruban magnétique |
 | 1990 | CD-R et RW |  | 700 Mb |  |  |
@@ -62,9 +62,9 @@ Cette page est en cours de travail. Elle comporte deux volets : A et B
 | --- | --- | --- | --- | --- | --- |
 | -700 ? | Boulier compteur | Chine | 10 chiffres | varie suivant continents et adaptations | Chine : 10 barrettes de 5 et 2 boules |
 | 1645 | Calculatrice mécanique | Pascal | 6 chiffres | Pascaline | mouvement de rotation manuel |
-| 1870 | Sélecteur téléphonique | Rotary | 6 car |  | chiffres, les sélecteurs seront positionnés en cascades |
+| 1870 | Sélecteur téléphonique | Rotary | 6 car |  | chiffres, les sélecteurs seront positionnés en cascade |
 | 1929 | Mémoire de trieuse horizontale | Bull | 12 bits | à contacts rotatifs | tient la position de la perforation jusqu'à la case correspondante. |
-| 1945 | Mémoires à tubes électroniques | Zuze | 6 à 24 chiffres |  |  |
+| 1945 | Mémoires à tubes électroniques | Zuse | 6 à 24 chiffres |  |  |
 | 1949 | Mémoires à condensateurs | Bull | 0,120 Kb |  | forme cylindrique |
 | 1951 | Mémoires à petits relais électromagnétiques enfichables | Bull | 0,124 Kb |  | par panneau de 124 relais. |
 | 1952 | Mémoires à tores de ferrite | RCA | 1.024 car |  |  |
@@ -72,7 +72,7 @@ Cette page est en cours de travail. Elle comporte deux volets : A et B
 | 1972 | Mémoires à support en silicium DRAM | Intel | 1 K |  | regroupées en supports SIMM |
 | 1993 | Mémoires à support en silicium DRAM | Samsung | 64 Mb |  | regroupées en supports SIMM |
 | 2008 | Mémoires SSD |  | 64 Gb |  |  |
-| 2015 ? | Mémoires à nanotubes de carbone |  | ? |  | Quand on pourra en faire industriellement des micros-transistors |
+| 2015 ? | Mémoires à nanotubes de carbone |  | ? |  | Quand on pourra en faire industriellement des micro-transistors |
 | 2022 ? | Mémoires à particules anti-ferromagnétiques | IBM | 100 X SSD |  | Un bit ne nécessiterait plus que 100 atomes dans des structures modifiables. |
 | ? | Mémoires moléculaires |  | 1 Gb/cm² ? |  |  |
 

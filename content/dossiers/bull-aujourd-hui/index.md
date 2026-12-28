@@ -21,14 +21,14 @@ Deux réalisations type : **Globull**, une mémoire portable hautement sécuris�
 
 **Business Integration Solutions** : intégration de logiciels dans les organisations clientes.
 
-**Computing Solutions** : solutions pour l' exploitation de systèmes d'information complexes.\
+**Computing Solutions** : solutions pour l'exploitation de systèmes d'information complexes.\
 Comprend aussi le stockage de données pour les entreprises.
 
-**Innovative Products** , dont de très puissants **serveurs** « Bullions » et les  **supercalculateurs** « Tera » . Dans ce domaine, Bull est le seul compétiteur européen de taille internationale.\
-Collaborant étroitement avec CEA (*Commissariat à l’Enérgie Atomique français*) son dernier né opérationnel atteint le petaflops.\
+**Innovative Products**, dont de très puissants **serveurs** « Bullions » et les  **supercalculateurs** « Tera ». Dans ce domaine, Bull est le seul compétiteur européen de taille internationale.\
+Collaborant étroitement avec CEA (*Commissariat à l’Énergie Atomique français*), son dernier-né opérationnel atteint le petaflops.\
 Citons aussi le **Mobull** : une solution de serveur informatique préinstallé dans un container standard de format ISO 45. Une solution pour mettre à disposition 227 teraflops en 8 semaines !
 
-**Le "Cloud"** : déjà présent dans ce créneaux, cette activité sera développée suite au rachat par ATOS : voir ci-après
+**Le "Cloud"** : déjà présent dans ce créneau, cette activité sera développée suite au rachat par ATOS : voir ci-après
 
 ## Quels sont les actionnaires du groupe Bull ?
 
@@ -41,11 +41,11 @@ Ce groupe de service informatique français proposait 49 € par action Bull.
 | Divers | 5,00 |
 | **TOTAL** | **100,00**  |
 
-## Quel seront les principaux axes du nouveau groupe intégrant Bull dans ATOS ?
+## Quels seront les principaux axes du nouveau groupe intégrant Bull dans ATOS ?
 
-**ATOS et Bull** représentaient à la mi 2014 le numéro un européen en matière de service "CLOUD".
+**ATOS et Bull** représentaient à la mi-2014 le numéro un européen en matière de service "CLOUD".
 
-Le Groupe mettra aussi l'accent sur la Cyber sécurité.
+Le Groupe mettra aussi l'accent sur la Cybersécurité.
 
 ATOS compte aussi accélérer le plan de développement de Bull présenté ci-après :
 
@@ -57,14 +57,14 @@ ATOS a repris ces objectifs dans le cadre du renforcement de son image *« d’o
 
 Trois leviers seront utilisés pour atteindre ces objectifs :
 
-- Le recentrage de la société sur des activités à forte croissance ; le cloud et le big data (High Performace Computing). Bull fera de son cœur de métier l’intégration de systèmes de hautes performances (Data infrastructure), alliés à des solutions sécurisées de traitement des données informatiques (Data management). Côté R&D, un programme d’innovation ouvert.
+- Le recentrage de la société sur des activités à forte croissance : le cloud et le big data (High Performance Computing). Bull fera de son cœur de métier l’intégration de systèmes de hautes performances (Data infrastructure), alliés à des solutions sécurisées de traitement des données informatiques (Data management). Côté R&D, un programme d’innovation ouvert.
 
 - La mise en place d’un plan d’économies qui permettra, d’ici 30 mois, de réduire les coûts de fonctionnement de 30 millions d’euros par an. Ceci passera par la mise en place d’une branche commerciale unique, une diminution du nombre des unités opérationnelles et la concentration autour de cinq sites régionaux.
 
 - Une refonte du management des collaborateurs.
 
 **Quelques chiffres** Groupe Bull à fin 2011 :\
-Chiffre d'affaire : 1,3 milliards d'euros. Eearnings Before Interest and taxes : 43,7 millions d'euros\
+Chiffre d'affaires : 1,3 milliard d'euros. Earnings Before Interest and Taxes : 43,7 millions d'euros\
 9.000 collaborateurs dans le monde, 5.000 en France.\
 Présent dans 50 pays.
 

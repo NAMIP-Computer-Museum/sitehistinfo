@@ -10,9 +10,9 @@ aliases:
 intitule_original: "Origine d'Internet"
 ---
 
-En 1989, au CERN, Tim Berners Lee (UK) et Robert Caillau (B) proposent un système d'information décentralisé sur divers sytèmes. Ce sera la base d'Internet.
+En 1989, au CERN, Tim Berners-Lee (UK) et Robert Cailliau (B) proposent un système d'information décentralisé sur divers systèmes. Ce sera la base d'Internet.
 
-Les outils mis au point par T. Lee :\
+Les outils mis au point par T. Berners-Lee :\
 Les **hypertextes**, déjà inventés précédemment.\
 Les réseaux de PC, avec un protocole d'échange des hypertextes : **http**.\
 Un langage : **html**.

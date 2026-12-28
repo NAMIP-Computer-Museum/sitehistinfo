@@ -14,7 +14,7 @@ Jacques Thibault est un compositeur contemporain de musique électronique. Il no
 **Quelques définitions** :
 
 **Une cadence** est une formule mélodique et harmonique qui a pour fonction de conclure un morceau ou une phrase musicale. Elle est constituée d'une progression harmonique d'un accord de dominante vers un accord de tonique.\
-Cette définition propre à la musique classique, est aussi valable, avec des nuances, dans d'autres types de musique.\
+Cette définition, propre à la musique classique, est aussi valable, avec des nuances, dans d'autres types de musique.\
 En savoir plus :\
  [http://fr.wikipedia.org/wiki/Cadence\_(musique)#Types\_de\_cadence](https://fr.wikipedia.org/wiki/Cadence_%28musique%29#Types_de_cadence)
 
@@ -22,8 +22,8 @@ En savoir plus :\
 un ensemble de symboles terminaux (Et)\
 un ensemble de règles de production (P)\
 et un "axiome" (généralement noté S).\
-La forme des règles de production diffère suivant le type de grammaire. Selon la classification de Chomsky, il existe 4 type de grammaires (types 3 à 0 , de la plus simple à la plus complexe).\
-Je renvoie à Wikipedia ([http://fr.wikipedia.org/wiki/Grammaire\_formelle#Hi.C3.A9rarchie\_de\_Chomsky](http://fr.wikipedia.org/wiki/Grammaire_formelle#Hi.C3.A9rarchie_de_Chomsky) ) pour de plus amples informations, bien que cet article soit assez sommaire...
+La forme des règles de production diffère suivant le type de grammaire. Selon la classification de Chomsky, il existe 4 types de grammaires (types 3 à 0, de la plus simple à la plus complexe).\
+Je renvoie à Wikipedia ([http://fr.wikipedia.org/wiki/Grammaire\_formelle#Hi.C3.A9rarchie\_de\_Chomsky](http://fr.wikipedia.org/wiki/Grammaire_formelle#Hi.C3.A9rarchie_de_Chomsky)) pour de plus amples informations, bien que cet article soit assez sommaire...
 
 **Une grammaire floue** est simplement une grammaire formelle où les règles de production sont pondérées par un degré d'appartenance (compris entre 0 et 1) à l'ensemble des règles de production (P).\
 Les grammaires floues sont décrites dans le tome 2 (pages 51 à 60) de A.Kaufmann, sur les sous-ensembles flous (je possède les 2 premiers tomes).
@@ -44,10 +44,8 @@ En paramétrant les degrés d'appartenance des règles de production d'enchaîne
 
 Par contre, j'ai automatisé, en 1975, le chapitre 2 (Musique stochastique markovienne :  [http://www.iannis-xenakis.org/MF/Chapitre%20II.pdf](http://www.iannis-xenakis.org/MF/Chapitre%20II.pdf)) du livre de Xenakis (Musiques formelles) en utilisant le fameux\
 convertisseur. Un résultat de l'époque figure sur mon site à l'adresse\
-[http://pagesperso-orange.fr/jacti/jacti/Biographie\_files/3min20sec.mp3](http://pagesperso-orange.fr/jacti/jacti/Biographie_files/3min20sec.mp3)\
-.\
-Outre que le résultat est en mp3 pour des raisons de place, la qualité est moyenne car la bande à partir de laquelle vient cet échantillon date de plus de 30 ans ! (pour la petite histoire, ces 3'20" ont demandé plus de 3 heures de CPU sur l'IBM 360 du CIRCE de l'époque).\
-Mon programme est strictement conforme à ce que décrit Xenakis dans son livre (les grains élémentaires du programme sont des "**grains de Gabor**"). Ce qui m'a incité a réaliser ce travail (et c'était beaucoup de travail...) ce sont les remarques qui figurent dans les 2 derniers paragraphes de la page 122 du chapitre II du livre de Xenakis mentionné ci-dessus..
+[http://pagesperso-orange.fr/jacti/jacti/Biographie\_files/3min20sec.mp3](http://pagesperso-orange.fr/jacti/jacti/Biographie_files/3min20sec.mp3).\ Outre que le résultat est en mp3 pour des raisons de place, la qualité est moyenne car la bande à partir de laquelle vient cet échantillon date de plus de 30 ans ! (pour la petite histoire, ces 3'20" ont demandé plus de 3 heures de CPU sur l'IBM 360 du CIRCE de l'époque).\
+Mon programme est strictement conforme à ce que décrit Xenakis dans son livre (les grains élémentaires du programme sont des "**grains de Gabor**"). Ce qui m'a incité à réaliser ce travail (et c'était beaucoup de travail...) ce sont les remarques qui figurent dans les 2 derniers paragraphes de la page 122 du chapitre II du livre de Xenakis mentionné ci-dessus.
 
 J'ai fait ce que j'ai pu en jouant avec les traitements numériques de Logic Studio (égaliseurs et filtres paramétriques...) pour obtenir ce résultat.
 
@@ -58,7 +56,7 @@ Site : [www.jacti.fr](http://www.jacti.fr) avec extraits musicaux.
 *note : .................\
 J'ai utilisé des automates basés sur des grammaires formelles floues pour produire de la musique dans les années 70 lorsque je côtoyais Iannis Xenakis*.
 
-## Un Créateur important du XX ème siècle
+## Un Créateur important du XXème siècle
 
 ![](i-xannakis.gif)
 
@@ -70,6 +68,6 @@ Inventeur des concepts de masses musicales, de musique stochastique, de musique 
 
 Architecte du Pavillon Philips à l'Exposition Universelle de Bruxelles en 1958 ainsi que d'autres réalisations architecturales telles que le Couvent de La Tourette (1955), il a composé Polytopes - spectacles, sons et lumières - pour le Pavillon français de l'Exposition de Montréal (1967), pour le spectacle Persepolis, montagne et ruines de Persepolis, Iran (1971), pour le Polytope de Cluny, Paris (1972), pour le Polytope de Mycènes, ruines de Mycènes, Grèce (1978), pour le Diatope à l'inauguration du Centre Georges-Pompidou, Paris (1978).
 
-Il est fondateur et président (1965) du Centre de Mathématique et Automatique Musicales (CEMAMU) de Paris ; Associate Music Professor de l'Indiana University, Bloomington (1967-1972) et fondateur du Center for Mathematical and Automated Music (CMAM), Indiana University, Bloomington (1967-1972) ; Il est aussi chercheur du Centre National de la Recherche Scientifique (CNRS), Paris (1970) ; Gresham Professor of Music, City University London (1975) et professeur à l'Université de Paris - Sorbonne (1972-1989).
+Il est fondateur et président (1965) du Centre de Mathématique et Automatique Musicales (CEMAMU) de Paris ; Associate Music Professor de l'Indiana University, Bloomington (1967-1972) et fondateur du Center for Mathematical and Automated Music (CMAM), Indiana University, Bloomington (1967-1972) ; il est aussi chercheur du Centre National de la Recherche Scientifique (CNRS), Paris (1970) ; Gresham Professor of Music, City University London (1975) et professeur à l'Université de Paris - Sorbonne (1972-1989).
 
 *Extrait du catalogue des éditions Salabert*

@@ -11,9 +11,9 @@ aliases:
 intitule_original: 'Le système IBM 3000'
 ---
 
-Voici l'annonce parue dans le journal "Le Soir" du 24 juin 1960 ,\
+Voici l'annonce parue dans le journal "Le Soir" du 24 juin 1960,\
 retrouvée par notre collègue René Mathieu.\
 Pourquoi ce système n'eut-il aucun succès ?\
-Peut-être qu'il était un peu tôt pour lancer un nouveau standard de cartes perforée ?
+Peut-être qu'il était un peu tôt pour lancer un nouveau standard de cartes perforées ?
 
 ![](ibm-3000.jpg)

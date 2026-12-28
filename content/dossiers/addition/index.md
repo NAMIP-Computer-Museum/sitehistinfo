@@ -15,8 +15,8 @@ aliases:
 
 **Eléments historiques** :
 
-La machine à statistique d'Herman Hollerith (1887) , basée sur l'utilisation de cartes perforées, fut la première à additionner des zones trouées dans une carte.\
-les compteurs se présentaient alors à la manière de ceux des machines à calculer de l'époque.\
+La machine à statistique d'Herman Hollerith (1887), basée sur l'utilisation de cartes perforées, fut la première à additionner des zones trouées dans une carte.\
+Les compteurs se présentaient alors à la manière de ceux des machines à calculer de l'époque.\
 Le total était affiché sur des roues et l'opérateur notait les résultats.\
 Le même principe fut repris, légèrement modifié, par Bull sur sa machine à statistique.\
 La grande évolution des compteurs de tabulatrice fut la possibilité d'exploiter les résultats via des circuits électriques.
@@ -29,7 +29,7 @@ La photo : Un des **totalisateurs** (compteur) d'une tabulatrice Bull de 1955.
 **Note technique** :
 
 Les éléments d'une tabulatrice ne peuvent tourner que dans un seul sens.\
-Seuls l'incrémentation des roues du totalisateur est possible, et donc les additions.\
+Seule l'incrémentation des roues du totalisateur est possible, et donc les additions.\
 Les reports se font automatiquement par groupe de trois roues.\
 Ensuite, pour passer au groupe suivant, le programmeur est maître de la gestion du report.
 
@@ -48,7 +48,7 @@ L'ensemble de ces traitements est réalisé en **0,4 seconde"**
 
 ## Schéma de fonctionnement
 
-Le schéma , avec les annotations originales de René Mathieu, représente une coupe du totalisateur dont photo ci-dessus,\
+Le schéma, avec les annotations originales de René Mathieu, représente une coupe du totalisateur dont photo ci-dessus,\
 coupe réalisée au niveau d'une roue.\
 Le dessin reste suffisamment clair pour un électromécanicien d'aujourd'hui, du moins dans son principe de base.\
-la mécanique était certes du niveau des machines à calculer électromécaniques de l'époque, mais la contrainte de vitesse nécessitait une fameuse robustesse de construction.
+La mécanique était certes du niveau des machines à calculer électromécaniques de l'époque, mais la contrainte de vitesse nécessitait une fameuse robustesse de construction.

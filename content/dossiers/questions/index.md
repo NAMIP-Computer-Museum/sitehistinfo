@@ -23,7 +23,7 @@ Qu'est devenu le Groupe Bull depuis 2014 ?
 
 ### Avant 1960
 
-- **de 1922 à 1927** : Il y a une petite société "Bull", c'est une association entre inventeurs (F.R.Bull, A. Knutzen) , fabricant et utilisateurs.
+- **de 1922 à 1927** : Il y a une petite société "Bull", c'est une association entre inventeurs (F.R.Bull, A. Knutzen), fabricant et utilisateurs.
 - **1927** : Emile Genon Président fondateur de Bull AG (Zürich)
 - **1931 (fev)** : Emile Genon Président de EGLI Bull à Paris
 - **1932** : Lt Colonel Emile Rimailho Président de EGLI Bull à Paris
@@ -33,12 +33,12 @@ Qu'est devenu le Groupe Bull depuis 2014 ?
 - **1939** : Jean Cailles PDG de CMB
 - **1940** : Jacques Cailles (car Jean doit démissionner pour raisons législatives)
 - **1948** : Joseph Cailles (décès de son frère Jacques)
-- **1959** : Georges Vieillard est nomme Directeur Général et le restera jusqu'en 1962)
+- **1959** : Georges Vieillard est nommé Directeur Général et le restera jusqu'en 1962
 
 ### Après 1960
 
-- **1962 (juilletl)** : Jean Perriquet DG Cie des Mach. Bull
-- **1963 (aout)** : Henri Desbruyères PDG de Bull-GE ; Brainard Fancher Directeur Général (représent les intérêts majoritaires de GE.)
+- **1962 (juillet)** : Jean Perriquet DG Cie des Mach. Bull
+- **1963 (aout)** : Henri Desbruyères PDG de Bull-GE ; Brainard Fancher Directeur Général (représente les intérêts majoritaires de GE)
 - **1970 (mai)** : Henri Desbruyères PDG de Bull-GE ; Jean-Pierre Brulé Directeur général
 - **1970 (octobre)** : Henri Desbruyères PDG de Honeywell-Bull ; Jean-Pierre Brulé Directeur général
 - **1973 (novembre)** : Jean-Pierre Brulé PDG de CII-Honeywell-Bull
@@ -63,7 +63,7 @@ Qu'est devenu le Groupe Bull depuis 2014 ?
 - **1963 à 1970** : Henry Desbruyères, la gestion intelligente du passage de CMB à Bull-GE
 - **1973 à 1981** : Jean-Pierre Brulé, le polytechnicien compétent et exigeant.
 - **1981** : Maxime Bonnet, le fidèle, qui assure la transition mais reste très efficace "dans l'ombre".
-- **1982 à 1989** : Jacques Stern, le visionnaire. mais parfois aux visions erronées...
+- **1982 à 1989** : Jacques Stern, le visionnaire, mais parfois aux visions erronées...
 - **1989 à 1982** : Francis Lorentz, brillant second, piètre premier.
 - **1982** : Bernard Pache : l'homme de la SNCF qui fait le constat de faillite
 - **1993 à 1996** : Jean-Marie Descarpentries, le belge impitoyable redresseur d'entreprises
@@ -81,23 +81,23 @@ Qu'est devenu le Groupe Bull depuis 2014 ?
 - **sept 1987** : Hervé Mouren (cluster avec NL sur la fin)
 - **jul 1993** : Christian Requillard (cluster avec NL)
 - **1994** : Han Witvoet (cluster avec NL)
-- **1996** : Bryan Gunn (fin du cluster )
+- **1996** : Bryan Gunn (fin du cluster)
 - **mars 1998** : Eric Pradier
 - **sept 2000** : William Van Malderen
 - **nov 2008** : Saskia van Uffelen
 - **janv 2014** : Antoine Kerrinckx
 
-## Quelles sont les domaines d'activité de Bull ?
+## Quels sont les domaines d'activité de Bull ?
 
 2014 : Ils s'intègrent dans le département technologie de ATOS :
 
 **Security Solutions** : stockage sécurisé de données, cryptage et systèmes critiques sur le plan de la protection. Aussi transmissions sécurisées.
 
-**Business Intergration Solutions** : intégration de logiciels.
+**Business Integration Solutions** : intégration de logiciels.
 
-**Computing Solutions** : solutions pour l' exploitation de systèmes d'information complexes.
+**Computing Solutions** : solutions pour l'exploitation de systèmes d'information complexes.
 
-**Innovative Products** , dont surtout les supercalculateurs Tera.
+**Innovative Products**, dont surtout les supercalculateurs Tera.
 
 **En mai 2014, Bull est absorbé par ATOS via OPA amicale**.
 

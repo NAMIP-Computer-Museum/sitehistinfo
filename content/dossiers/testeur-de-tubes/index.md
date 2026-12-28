@@ -13,7 +13,7 @@ AVO MKIII Testeur de tubes électroniques (1966)
 
 ![](avo-tester.jpg)
 
-Avec l'apparition de l'électronique dans les machines mécanographiques : calculatrices connectables, trieuses dans les années 1950 est née aussi une nouvelle forme de dépannage.\
+Avec l'apparition de l'électronique dans les machines mécanographiques : calculatrices connectables, trieuses, dans les années 1950, est née aussi une nouvelle forme de dépannage.\
 Certains ordinateurs prototypes avaient aussi été construits avec une électronique à tubes (voir la chronologie).
 
 L'appareil de marque AVO (AVO International Instruments, UK) photographié appartenait au laboratoire du Service Technique de Bull à Bruxelles.\
@@ -25,7 +25,7 @@ A côté de l'appareil on a placé le manuel qui contient tous les tubes connus 
 
 ![](avo-tester-up.jpg)
 
-Le dessus de l'appareil est conçu pour permettre l'introduction d'une quinzaine de tubes à culots différents. Une seule est évidemment testée à la fois.
+Le dessus de l'appareil est conçu pour permettre l'introduction d'une quinzaine de tubes à culots différents. Un seul est évidemment testé à la fois.
 
 A l'avant, au milieu, on remarque une série de crans numérotés.\
 Le livre AVO donne pour chaque modèle de lampe un numéro à former sur ce mini clavier.\
@@ -35,7 +35,7 @@ Prix : Le prix catalogue était de 26.000 fr. belges (le 1/10 d'une bonne voitur
 
 Copie de la note descriptive de l’appareil.
 
-THE **A V 0** VALVE CHARACTERISTIC
+THE **A V O** VALVE CHARACTERISTIC
 
 METER MK III
 
@@ -45,9 +45,9 @@ METER MK III
 
 (Brevets Nos. 480752-510098-606707)
 
-C’est réellement un lampemètre très complet, construit dans un coffret compact et de belle présentation, qui mesure tout tube de réception standard de même que les petites lampes d'émission en analysant leurs caractéristiques dans des conditions de fonctionnement normales, les différentes tensions étant appliquées a leurs- électrodes. Un procédé breveté permet l'emploi exclusif du courant alternatif aux tensions appropriées partout dans l'instrument, éliminant ainsi les inconvénients habituels lors de l'emploi, à cet effet, du C.C.
+C’est réellement un lampemètre très complet, construit dans un coffret compact et de belle présentation, qui mesure tout tube de réception standard de même que les petites lampes d'émission en analysant leurs caractéristiques dans des conditions de fonctionnement normales, les différentes tensions étant appliquées à leurs électrodes. Un procédé breveté permet l'emploi exclusif du courant alternatif aux tensions appropriées partout dans l'instrument, éliminant ainsi les inconvénients habituels lors de l'emploi, à cet effet, du C.C.
 
-Le panneau porte-sockets, muni d'un grand nombre de supports modernes et autres, peut constamment être maintenu " a jour " a l'aide d'adaptateurs séparés. Des tensions filament jusqu'à 126 V. sont disponibles couvrant ainsi tous les cas. Un autotransformateur, commandé à partir du panneau, permet de retoucher finement les tensions vis-à-vis d'un point de repère sur le cadran.
+Le panneau porte-sockets, muni d'un grand nombre de supports modernes et autres, peut constamment être maintenu " à jour " à l'aide d'adaptateurs séparés. Des tensions filament jusqu'à 126 V. sont disponibles couvrant ainsi tous les cas. Un autotransformateur, commandé à partir du panneau, permet de retoucher finement les tensions vis-à-vis d'un point de repère sur le cadran.
 
 Un relais polarisé est incorporé. Il prévient l'endommagement de l'instrument lors d'une surcharge des circuits H.T. Il protégera dans la plupart des cas le filament de la lampe auquel des tensions H.T. ou d'écran auront été appliquées par mégarde.
 
@@ -59,7 +59,7 @@ Le filament étant froid, l'isolement défectueux entre électrodes est indiqué
 
 ## Rupture de la Cathode ou du Filament par rapport à d'autres Electrodes
 
-L'isolement défectueux causé par la distorsion cathode-filament du a l'échauffement du tube peut être lu directement en valeur.
+L'isolement défectueux causé par la distorsion cathode-filament dû à l'échauffement du tube peut être lu directement en valeur.
 
 ## Isolement Cathode-Filament
 
@@ -67,11 +67,11 @@ Se lit directement en Mégohms.
 
 ## Caractéristiques Electriques (Courbes)
 
-Le courant d'anode d'un tube peut être mesuré jusqu'aux tensions de 400 V. avec des tensions écran jusqu'a 300 V. et avec une quelconque tension de grille négative jusqu'a -100 V. Par conséquent, la courbe complète la/Va, Ia/Vg, Ia/Vs peut en être tracée. Des caractéristiques similaires peuvent être obtenues pour le courant d'écran. Le facteur d'amplification et la résistance C.A. de plaque en peuvent être déduits. Ensuite possibilité de mesures directes de conductance mutuelle en mA/V avec toute tension d'électrode disponible, essai de comparaison de conductance mutuelle avec les chiffres atteints sur une échelle colorée " Good-Bad ".
+Le courant d'anode d'un tube peut être mesuré jusqu'aux tensions de 400 V. avec des tensions écran jusqu'à 300 V. et avec une quelconque tension de grille négative jusqu'à -100 V. Par conséquent, la courbe complète Ia/Va, Ia/Vg, Ia/Vs peut en être tracée. Des caractéristiques similaires peuvent être obtenues pour le courant d'écran. Le facteur d'amplification et la résistance C.A. de plaque en peuvent être déduits. Ensuite possibilité de mesures directes de conductance mutuelle en mA/V avec toute tension d'électrode disponible, essai de comparaison de conductance mutuelle avec les chiffres atteints sur une échelle colorée " Good-Bad ".
 
 Le bouton-pressoir " gas " commande l'essai qui décèle la présence de courant de grille, la valeur en microamps étant calculée en valeurs de changement de courant anodique.
 
-Quatre portées de 2-5 mA, 10 mA, 25 mA et 100 mA respectivement sont a disposition de même que 4 portées similaires de conductance mutuelle en mA/V.
+Quatre portées de 2-5 mA, 10 mA, 25 mA et 100 mA respectivement sont à disposition de même que 4 portées similaires de conductance mutuelle en mA/V.
 
 ## Valves Redresseuses
 
@@ -81,10 +81,10 @@ Elles sont essayées dans des conditions de pleine charge avec un condensateur d
 
 Elles peuvent être essayées dans leurs conditions normales de charge de la même manière que ci-dessus avec 1 mA.
 
-L'instrument fonctionne sur C.A. 50 a 60 c/s 100 a 260 V.
+L'instrument fonctionne sur C.A. 50 à 60 c/s 100 à 260 V.
 
 Dimensions: 46 x 33 X 32 cm Poids: 15,4 Kg.
 
-**Représentant : COMPTOIR MIRAVOX** 81 A, RUE DE LA LO!, BRUXELLES
+**Représentant : COMPTOIR MIRAVOX** 81 A, RUE DE LA LOI, BRUXELLES
 
 Agences et Représentations d'Usines Etrangères

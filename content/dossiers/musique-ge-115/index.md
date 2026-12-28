@@ -14,16 +14,16 @@ d'un GE 115**
 
 Musique de fond : "permutation of five sounds"
 
-Le 25 décembre 1967, Olivetti-General Electric, alors associé au groupe Bull-GE en Europe, fait accompagner sa revue "Panorama" d'un 45 tour\
-qui illustre quelques réalisations de musique progrmmée par ordinateur. Des récepteurs électro accoustiques étaient branchés sur certains circuits.
+Le 25 décembre 1967, Olivetti-General Electric, alors associé au groupe Bull-GE en Europe, fait accompagner sa revue "Panorama" d'un 45 tours\
+qui illustre quelques réalisations de musique programmée par ordinateur. Des récepteurs électro-acoustiques étaient branchés sur certains circuits.
 
 On y trouvait de courts extraits d'oeuvres originales :\
 Mixed Paganini, où le son du violon était imité.\
 Permutations of five sounds.\
 Continuous.
 
-Trois canons extraits de l'Offre Musicale" de J. S. Bach.
+Trois canons extraits de l'"Offrande Musicale" de J. S. Bach.
 
 Ce travail fut réalisé avec la collaboration de spécialistes du "Studio di Fonologia Musicale" de Florence.
 
-Repris ultérieurement dans l' « ENCART BULL VII 1963 »
+Repris ultérieurement dans l'« ENCART BULL VII 1963 »
