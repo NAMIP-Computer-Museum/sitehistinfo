@@ -11,7 +11,7 @@
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
 <header><div class="cadre">
-<a class="marque" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+<a class="marque" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
 <nav aria-label="Principale">{{ $p := . }}{{ range site.Menus.main }}<a href="{{ .URL }}"{{ if or ($p.IsMenuCurrent "main" .) (eq $p.RelPermalink .URL) (and .Page (.Page.IsAncestor $p)) }} aria-current="true"{{ end }}>{{ .Name }}</a>{{ end }}</nav>
 {{ if ne .Layout "recherche" }}<form class="loupe" role="search" action="{{ "recherche/" | relURL }}"><input type="search" name="q" aria-label="Rechercher sur tout le site" placeholder="Rechercher"><button>OK</button></form>{{ end }}
 </div></header>
