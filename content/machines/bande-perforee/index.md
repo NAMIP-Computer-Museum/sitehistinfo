@@ -17,17 +17,17 @@ Les Bandes Perforées (Rubans perforés)
 ![](bande-perf-5-canaux-calibre.jpg)
 
 La bande papier support d'information apparaît quand la télégraphie prend son essor.\
-Elle sert alors à imprimer les codes reçus. Un des premiers ainsi équipé : le télégraphe Morse de 1844. Les codes reçus sont imprimés sous forme de points et lignes.
+Elle sert alors à imprimer les codes reçus. Un des premiers ainsi équipés : le télégraphe Morse de 1844. Les codes reçus sont imprimés sous forme de points et lignes.
 
-En 1870, le télégraphe Wheatstone utilise une bande de papier pré perforée afin d'atteindre la vitesse de transmission de 80 signes par sec. Un signe est constitué par colonne d'un trou pour un "point" et deux pour un "trait". Cette possibilité de préparer le travail de transmission sera précieuse.
+En 1870, le télégraphe Wheatstone utilise une bande de papier préperforée afin d'atteindre la vitesse de transmission de 80 signes par sec. Un signe est constitué par colonne d'un trou pour un "point" et deux pour un "trait". Cette possibilité de préparer le travail de transmission sera précieuse.
 
-La **monotype** est une machine de composition d'imprimerie inventée en 1887 par l'ingénieur américain Tolbert Lanston. Dans l'histoire de l'imprimerie, elle constitue un chaînon entre la typographie manuelle et la photocomposition. La composition du texte sur un clavier produisait un ruban perforé suivant un code définit. La machine fondeuse de caractères lisait cette bande papier, base de la commande des fontes.
+La **monotype** est une machine de composition d'imprimerie inventée en 1887 par l'ingénieur américain Tolbert Lanston. Dans l'histoire de l'imprimerie, elle constitue un chaînon entre la typographie manuelle et la photocomposition. La composition du texte sur un clavier produisait un ruban perforé suivant un code défini. La machine fondeuse de caractères lisait cette bande papier, base de la commande des fontes.
 
 C'est surtout après la guerre 1940-1945 que l'on retrouve l'usage répandu des téléscripteurs, machines à clavier munies de lecteur et de perforateur de bande à 5 canaux.\
 Le codage de la bande perforée permet désormais de lire un caractère par colonne.\
-Les téléscripteurs impriment les messages reçus, la perforation des même messages servant d'archive ou utiles pour la retransmission.
+Les téléscripteurs impriment les messages reçus, la perforation des mêmes messages servant d'archive ou utile pour la retransmission.
 
-Le code 5 canaux utilisé ne permettait pas la représentation de tous les caractères. Comme le montre la photo, une même combinaison de perforation pouvait désigner deux caractères différents suivant le fait qu'il y avait eu avant un caractère de service "lever" ou "baisser" le chariot. La bande perforée fut néanmoins conservée en télégraphie, ainsi les télégrammes étaient-ils toujours imprimés en majuscules sur des "bandes telex".
+Le code 5 canaux utilisé ne permettait pas la représentation de tous les caractères. Comme le montre la photo, une même combinaison de perforation pouvait désigner deux caractères différents suivant le fait qu'il y avait eu avant un caractère de service "lever" ou "baisser" le chariot. La bande perforée fut néanmoins conservée en télégraphie, ainsi les télégrammes étaient-ils toujours imprimés en majuscules sur des "bandes télex".
 
 Diverses machines comptables ou de caisse furent conçues dans les années 1950 à 1970 avec comme support d'information en entrée ou en sortie des bandes perforées. Les machines d'imprimerie et les outils à commande numérique l'utilisèrent aussi comme support de données ou de programmes entrés.\
 La standardisation ne fut pas au rendez-vous : il y eut des bandes à 6, 7 et surtout 8 canaux. Les trous étaient toujours ronds, sauf chez certains appareils d'Olivetti, où ils étaient carrés !
@@ -36,12 +36,12 @@ La standardisation ne fut pas au rendez-vous : il y eut des bandes à 6, 7 et su
 
 ![](bande-perfor-8-canaux.jpg)
 
-Le traitement de l'information par cartes perforées du tenir compte de ces supports papiers existants.\
+Le traitement de l'information par cartes perforées dut tenir compte de ces supports papiers existants.\
 On vit alors apparaître des convertisseurs de données bande vers carte perforée.\
 Cela était uniquement possible si l'information sur bande était bien structurée. (Voir photo ci-dessous).
 
-Avec les premiers ordinateurs, le décodage et l'analyse par programme des codes bande perforée rendit possible une utilisation plus large de ces supports d'information.\
-Mais un inconvénient majeur en limita l'utilisation : plus la lecture était rapide, plus le danger de rupture de la bande papier était grande !
+Avec les premiers ordinateurs, le décodage et l'analyse par programme des codes bande perforée rendirent possible une utilisation plus large de ces supports d'information.\
+Mais un inconvénient majeur en limita l'utilisation : plus la lecture était rapide, plus le danger de rupture de la bande papier était grand !
 
 La première génération d'imprimantes rapides pour ordinateurs faisait appel à des bandes perforées en matière plus résistante que le papier pour la commande des sauts de lignes et de feuilles.
 

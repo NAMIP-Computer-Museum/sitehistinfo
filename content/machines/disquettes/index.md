@@ -23,9 +23,9 @@ Avec les bandes magnétiques, elle devint alors un des supports physiques d'éch
 Les postes de lecture/écriture des premiers PC furent ceux de disquettes, moins encombrants et onéreux que ceux des disques.\
 ---------------------
 
-En 1976 apparaissait la disquette 5"1/4 , 80 Kb en simple face dont le lecteur équipera la jeune génération des P.C. : Apple, le premier et puis quasi tous les autres. La capacité formatée en double face passa à 1,2 Mb\
+En 1976 apparaissait la disquette 5"1/4, 80 Kb en simple face dont le lecteur équipera la jeune génération des P.C. : Apple, le premier et puis quasi tous les autres. La capacité formatée en double face passa à 1,2 Mb\
 En 1982 Sony introduisit la disquette 3"1/2. 720 Kb en simple densité. Le marché retiendra vite celle-ci, comme standard, face à un certain nombre d'autres petites disquettes proposées par d'autres constructeurs. Son enveloppe était rigide, son format très pratique.\
-Passée à 1,44 Mb grâce à la double face, double densité, ce type de disquette devint standard universel à partir de 1992..
+Passée à 1,44 Mb grâce à la double face, double densité, ce type de disquette devint standard universel à partir de 1992.
 
 En 2003, on vit disparaître l'usage de la disquette : après Apple qui ne la proposait plus qu'en option externe dès 1998, c'est DELL qui n'en propose plus sur ses nouvelles machines en 2003.
 

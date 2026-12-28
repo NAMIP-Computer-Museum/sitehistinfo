@@ -24,16 +24,16 @@ aliases:
 
 Ordinateur de la gamme moyenne, équipé de disques et de bandes magnétiques.
 
-Il est le premier de la série DPS7 a bénéficier de la technologie de création des microcircuits en "Tape Automated Bonding" : des microcircuits portés en fabrication sur bande, technologie qui sera connue chez Bull comme "Micropackaging".\
+Il est le premier de la série DPS7 à bénéficier de la technologie de création des microcircuits en "Tape Automated Bonding" : des microcircuits portés en fabrication sur bande, technologie qui sera connue chez Bull comme "Micropackaging".\
 (Le processeur du DPS7/65 a pour nom de code "Taurus")
 
 Le DPS7/65 arriva juste à temps pour permettre à la Compagnie CII-HB de répondre aux IBM 43XX.
 
-Il fonctionnait sous GCOS 7, une évolution du GCOS64 1E.(voir Bull niveau 64).\
-.*('ref "15 ans de Bull DPS7" p24)*
+Il fonctionnait sous GCOS 7, une évolution du GCOS64 1E (voir Bull niveau 64).\
+*(réf "15 ans de Bull DPS7" p24)*
 
-Une abondante documentation sur GCOS7 est disponible sur le site de nos collègue FEB France.\
-voir entre autre l'intéressant article écrit par un utilisateur :
+Une abondante documentation sur GCOS7 est disponible sur le site de nos collègues FEB France.\
+voir entre autres l'intéressant article écrit par un utilisateur :
 
 Pour ceux qui ne connaissent pas l'histoire du DPS7000
 
@@ -41,21 +41,21 @@ Pour ceux qui ne connaissent pas l'histoire du DPS7000
 
 *Le système ci-dessus se compose de* :
 
-Une unité centrale , mémoire technologie MOS, de capacité 4096 Kb.\
+Une unité centrale, mémoire technologie MOS, de capacité 4096 Kb.\
 Une console imprimante 30 c/s.\
 Trois unités de disques amovibles de 200 Mb chacune.\
 Dix unités de disques fixes\
 Huit dérouleurs de bande magnétique 120 Kc.\
-Deux imprimante 1.000 lignes par minute\
-Un co-processeur (URP) inclu la gestion des périphériques lents et des télécommunication (de 2.400 à 19.200 bauds.
+Deux imprimantes 1.000 lignes par minute\
+Un co-processeur (URP) inclut la gestion des périphériques lents et des télécommunications (de 2.400 à 19.200 bauds).
 
 ![](bull-dps7000.jpg)
 
 **Bull DPS 7000 /780 1991**
 
 Le modèle ci-dessus s'approche de la catégorie "Grands Systèmes". Il se compose de :\
-Une unité centrale , visible en avant plan à gauche. Elle est composé de trois processeurs de 512 Mb chacun..\
-Un peu en avant plan des autres unités de disque, à droite, on reconnaît 3 armoires pour disques fixes : Elles contiennent chacune un contrôleur de disque (logé en bas) et 2 ou 4 unités de disque de 0,5 Gb. (MSU 4102).\
+Une unité centrale, visible en avant-plan à gauche. Elle est composée de trois processeurs de 512 Mb chacun.\
+Un peu en avant-plan des autres unités de disque, à droite, on reconnaît 3 armoires pour disques fixes : Elles contiennent chacune un contrôleur de disque (logé en bas) et 2 ou 4 unités de disque de 0,5 Gb. (MSU 4102).\
 Deux unités à cartouche de bandes magnétiques. (2Gb par cartouche).\
 Les imprimantes sont dans un local séparé.\
 Ce genre d'équipement pouvait gérer plusieurs milliers de terminaux actifs via un processeur de communication "datanet".
@@ -64,4 +64,4 @@ Le système d'exploitation reste le GCOS7.
 
 *ref : 77F877SA 02*
 
-*NB : La Fédération des Equipes Bull dispose d'un livre très complet sur la genèse et l'évolution du DPS7 et du GCOS7 : "**Naissance d'un Ordinateur**" ed Bull 1992. Des exempaires sont consultables*.
+*NB : La Fédération des Equipes Bull dispose d'un livre très complet sur la genèse et l'évolution du DPS7 et du GCOS7 : "**Naissance d'un Ordinateur**" ed Bull 1992. Des exemplaires sont consultables*.

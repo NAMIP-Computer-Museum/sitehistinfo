@@ -27,4 +27,4 @@ Sur la photo, on aperçoit l'écran et le processeur qui sert astucieusement de 
 
 Très conviviale, cette machine permettait un usage en double poste. Elle offrait Star-Text pour le traitement de texte et Multiplan pour la gestion des tableaux de calcul.
 
-Note : Le "rouleau compresseur" Microsoft a évincé du marché de très nombreux traitements de textes comme Star-Text et Wordperfect et des tableurs de qualité comme Multiplan et Lotus 1,2 et 3.
+Note : Le "rouleau compresseur" Microsoft a évincé du marché de très nombreux traitements de textes comme Star-Text et Wordperfect et des tableurs de qualité comme Multiplan et Lotus 1-2-3.

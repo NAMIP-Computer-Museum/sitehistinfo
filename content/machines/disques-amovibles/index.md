@@ -12,28 +12,28 @@ aliases:
 
 L'évolution des disques magnétiques destinés à équiper les ordinateurs fut aussi fulgurante que celle des ordinateurs eux-mêmes.
 
-Nous illustrons ici ce fait à travers quelques équipements Bull qui furent équipés de **disques amovibles**.(les disques fixes ne sont pas concernés ici).
+Nous illustrons ici ce fait à travers quelques équipements Bull qui furent équipés de **disques amovibles** (les disques fixes ne sont pas concernés ici).
 
 bref rappel historique :\
 Dans la fin des années 50, le support magnétique pour calculateurs et ordinateurs était le tambour magnétique. En 1962, dans la gamme Bull, le disque magnétique apparaît avec le Gamma 30, d'origine RCA. Il n'est guère diffusé en Europe.\
-En 1965, avec la fusion Bull et GE, une unité de disques fixes apparaît au catalogue avec la série GE400 et GE600, (le DSU 204) .
+En 1965, avec la fusion Bull et GE, une unité de disques fixes apparaît au catalogue avec la série GE400 et GE600, (le DSU 204).
 
-Chez General Electric, comme chez les autres constructeurs d'ordinateurs de l'époque, l'unité de **disques amovibles** prendra le pas sur les disques fixes. Cela suppose des chargeurs de disques (diskpacks) jusqu'à l'apparition , vers 1985 pour les gros ordinateurs, de disques fixes de capacités en ligne suffisamment importantes : de 1 Gb et au-delà. Dix ans plus tard, même les petits ordinateurs auront abandonné les disques amovibles.\
+Chez General Electric, comme chez les autres constructeurs d'ordinateurs de l'époque, l'unité de **disques amovibles** prendra le pas sur les disques fixes. Cela suppose des chargeurs de disques (diskpacks) jusqu'à l'apparition, vers 1985 pour les gros ordinateurs, de disques fixes de capacités en ligne suffisamment importantes : de 1 Gb et au-delà. Dix ans plus tard, même les petits ordinateurs auront abandonné les disques amovibles.\
 Il existera des chargeurs simples ou des chargeurs déjà équipés de têtes de lecture (les Winchester d'IBM).
 
 ![](discpacks2.jpg)
 
-En 1967 apparaissent les unités de disques avec chargeur de disque amovibles, sur la série GE 115.\
+En 1967 apparaissent les unités de disques avec chargeur de disques amovibles, sur la série GE 115.\
 Un chargeur ne comporte guère que 2 millions de caractères, mais c'est indiscutablement pratique.
 
-Progressivement, tous les ordinateurs Bull sont présentés avec des disque amovibles.\
+Progressivement, tous les ordinateurs Bull sont présentés avec des disques amovibles.\
 L'image montre à gauche un chargeur de disque mini6 de 1978\
 et à droite un chargeur de disque DPS7 de 1980 (400 millions d'octets)\
 On atteint la limite de poids acceptable avec près de 10 kg par chargeur.
 
 ![](plateau-disque.jpg)
 
-L'image ci-contre montre un des plateaux constitutif d'un chargeur de disque du type illustré ci-dessus..\
+L'image ci-contre montre un des plateaux constitutifs d'un chargeur de disque du type illustré ci-dessus.\
 Des têtes de lecture/écriture à commande électronique se déplacent sur chaque face de ces plateaux. Les plateaux sont recouverts d'une substance magnétisable.
 
 ![](discpacks3.jpg)
@@ -60,9 +60,9 @@ Des têtes de lecture/écriture à commande électronique se déplacent sur chaq
 Unité de disque amovible de 128 Gb faisant partie d'une armoire de mémoires EMC². (2010)\
 De telles armoires peuvent contenir plusieurs rangées de douzaines d'unités.
 
-Ces unités étant interchangeables dans une même armoire, elles peuvent aussi être de capacité différentes : le contrôleur les reconnait.\
+Ces unités étant interchangeables dans une même armoire, elles peuvent aussi être de capacités différentes : le contrôleur les reconnait.\
 Ainsi, quand la technologie évolue, la même armoire peut accueillir des disques plus capacitaires.
 
-Ces armoires sont destinées au serveurs de télécommunication et à de puissants calculateurs.
+Ces armoires sont destinées aux serveurs de télécommunication et à de puissants calculateurs.
 
-L'augmentation de la capacité des disques magnétiques au fil du temps est telle que nouvelles technologies comme les mémoires SSD (Solid State Disc) restent confinées à des applications spécifiques où les temps d'accès ont intérêt à être réduits au minimum.
+L'augmentation de la capacité des disques magnétiques au fil du temps est telle que les nouvelles technologies comme les mémoires SSD (Solid State Disc) restent confinées à des applications spécifiques où les temps d'accès ont intérêt à être réduits au minimum.

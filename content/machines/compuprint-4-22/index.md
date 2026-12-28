@@ -17,7 +17,7 @@ aliases:
 ![](compuprint4-22.jpg)
 
 Imprimante pour P.C.\
-format A4 , mais un modèle équivalent, la 4/23 permettait le format A3.\
+format A4, mais un modèle équivalent, la 4/23, permettait le format A3.\
 tête d'impression à aiguilles frappant un ruban encreur.
 
-Connexion au port série .
+Connexion au port série.

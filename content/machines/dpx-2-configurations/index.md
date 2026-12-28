@@ -17,7 +17,7 @@ aliases:
 - /Histoire/+infos2/chr5infk.htm
 ---
 
-**LES CONFIGURATIONS MATERIELS** :
+**LES CONFIGURATIONS MATERIELLES** :
 
 | **Série DPX (1992)** | Stations de Travail | Serveurs |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -32,15 +32,15 @@ aliases:
 
 **LES LOGICIELS**
 
-**Le Sytème d'exploitation** .
+**Le Système d'exploitation**.
 
 *SCO UNIX* ou *SPIX* dans les configurations de type stations de travail, sinon\
 *B.O.S*. (Bull Open Software), un dérivé d'Unix System V Release 3.1 d'AT&T.\
-Il intègre de p^lus des extensions issues de Berkeley et de SUN, ainsi que des extensions développées par Bull.
+Il intègre de plus des extensions issues de Berkeley et de SUN, ainsi que des extensions développées par Bull.
 
-*EASYX* sert à réaliser un interface convivial avec le système d'exploitation.
+*EASYX* sert à réaliser une interface conviviale avec le système d'exploitation.
 
-DPFX (Distributed Priniting System) permet la gestion des états à imprimer dans un environnement multi-utilisateurs.
+DPFX (Distributed Printing System) permet la gestion des états à imprimer dans un environnement multi-utilisateurs.
 
 ![](dpx2-320.jpg)
 

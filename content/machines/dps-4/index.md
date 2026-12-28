@@ -22,12 +22,11 @@ Ordinateur de la gamme moyenne, équipé de disques magnétiques.
 
 Suite de la Série 62 DPS conçue par HB en Italie.
 
-Il fonctionnait sous GCOS62, un O.S. apte au traitement par lots simultanément au télétraitement.\
-.
+Il fonctionnait sous GCOS62, un O.S. apte au traitement par lots simultanément au télétraitement.
 
 *Le système ci-dessus, configuration de base, se compose de* :
 
-Une unité centrale , mémoire 16K RAM technologie MOS, mémoire vive de capacité 512 à 2048 Kb.(t accès 611 ns par 32 bits).\
+Une unité centrale, mémoire 16K RAM technologie MOS, mémoire vive de capacité 512 à 2048 Kb (t accès 611 ns par 32 bits).\
 Une console imprimante 30 c/s, substituable par un écran type VIP 7200\
 Une unité de disquette\
 Une unité de disque de 2 fois 80 Mb, dont une amovible. (temps moyen d'accès = 38 ms)\

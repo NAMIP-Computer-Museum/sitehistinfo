@@ -13,7 +13,7 @@ aliases:
 ---
 
 **Ensemble mécanographique** de base pour une entreprise des années 1960 :\
-dans l'ordre: poinconneuse de cartes, traductrice de cartes perforées col par col, interclasseuse de cartes, trieuse de cartes perforées, traductrice ligne à ligne, tabulatrice avec sa perforatrice connectée.
+dans l'ordre: poinçonneuse de cartes, traductrice de cartes perforées col par col, interclasseuse de cartes, trieuse de cartes perforées, traductrice ligne à ligne, tabulatrice avec sa perforatrice connectée.
 
 ![](perf-atldenis.jpg)
 

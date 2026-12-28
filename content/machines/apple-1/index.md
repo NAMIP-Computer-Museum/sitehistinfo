@@ -15,4 +15,4 @@ aliases:
 - /Histoire/+Infos/chr4inf2.htm
 ---
 
-Créé dans un garage, il disposait d'un processeur à iMhz, de 4 Kbytes de mémoire RAM d'un écran et d'un clavier.
+Créé dans un garage, il disposait d'un processeur à 1 Mhz, de 4 Kbytes de mémoire RAM, d'un écran et d'un clavier.

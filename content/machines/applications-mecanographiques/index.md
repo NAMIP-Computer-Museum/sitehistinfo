@@ -12,10 +12,10 @@ aliases:
 
 **Comment et pourquoi étaient utilisées les machines à cartes perforées** dont le présent site montre et décrit différents exemples ?
 
-Avant tout je rappelle que l'on appelait "**mécanographie**" la technique consistant à exploiter les machines à cartes perforées pour traiter des applications devenues trop volumineuses que pour continuer à être traitées semi-manuellement avec l'aide de calculatrices électromécaniques et d'écritures manuelles..\
+Avant tout je rappelle que l'on appelait "**mécanographie**" la technique consistant à exploiter les machines à cartes perforées pour traiter des applications devenues trop volumineuses que pour continuer à être traitées semi-manuellement avec l'aide de calculatrices électromécaniques et d'écritures manuelles.\
 Et qu'un "**atelier mécanographique**" était le lieu où étaient rassemblées ces machines.
 
-L' application que l'on retrouvait dans quasi toutes les entreprises qui disposaient d'un atelier mécanographique était **la comptabilité**.\
+L'application que l'on retrouvait dans quasi toutes les entreprises qui disposaient d'un atelier mécanographique était **la comptabilité**.\
 Il y a plusieurs raisons à cela :\
 1\) Historique : après les statistiques, dès que les tabulatrices purent imprimer, c'est la première application à caractère semi-standard qui se présentait, vu le cadre légal des états à sortir.\
 2\) Décisionnelle : La "mécanographie" dépendait généralement de la direction financière. Elle se servait donc la première via la comptabilité et les salaires.\
@@ -37,7 +37,7 @@ Explicitation des traitements mécanographiques.
 tri sur 2 + 4 chiffres
 
 3 Tabulatrice :\
-impression avec calcul de totaux par journal et perforation de cartes "récapitulatives" qui servirons à générer des mouvements "contrepartie".\
+impression avec calcul de totaux par journal et perforation de cartes "récapitulatives" qui serviront à générer des mouvements "contrepartie".\
 Sortie en case spéciale (\*) des cartes ancien report
 
 4 trieuse de cartes\
@@ -66,7 +66,7 @@ Sur une tabulatrice non équipée de cette option, il faut prévoir un passage u
 
 Références :
 
-L'illustration et la description sommaire sont extraits d'un document Cie des Machines Bull "Comptabilité et Cartes Perforées", Méthode dite de la carte unique. (vers 1955)
+L'illustration et la description sommaire sont extraites d'un document Cie des Machines Bull "Comptabilité et Cartes Perforées", Méthode dite de la carte unique. (vers 1955)
 
 Les spécialistes en histoire comptable trouveront leur bonheur dans l'exemplaire suivant, (reçu de Jacques Lemaire) conservé au musée :\
 **"Traité de Mécanographie Comptable"**, édition 1949, par L. Walravens, professeur à la SR Chambre Belge des Comptables. L'ouvrage fut édité par cette société.\

@@ -20,7 +20,7 @@ Les disquettes se répandent et plusieurs systèmes en permettent la lecture dir
 L'encodeuse de disquettes 8" remplace avantageusement la poinçonneuse de cartes : souplesse de programmation, légèreté du support de données, écran de visualisation des données.\
 Les **KDS 7275 et 7276** répondaient à ces besoins.\
 Une imprimante pouvait leur être connectée.\
-Elles pouvait aussi transmettre les données accumulées sur disquette vers un ordinateur.(en procédure synchrone bsc 2780).
+Elles pouvaient aussi transmettre les données accumulées sur disquette vers un ordinateur (en procédure synchrone bsc 2780).
 
 On remarque la conception du clavier, très ergonomique.\
 L'écran alphanumérique présentait 80 colonnes, par analogie aux cartes.\

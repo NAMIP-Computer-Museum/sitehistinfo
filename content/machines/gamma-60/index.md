@@ -18,7 +18,7 @@ aliases:
 ---
 
 Le **Gamma 60 de Bull était un grand ensemble de gestion à cartes et bandes magnétiques**, remarquable pour l'époque. Le premier de cette taille conçu sur le continent européen.\
-Un des premiers ordinateur européen à utiliser les transistors, les performances du Gamma 60 n'en paraissent pas moins incroyablement faibles par rapport à nos simples P.C. actuels :\
+Un des premiers ordinateurs européens à utiliser les transistors, les performances du Gamma 60 n'en paraissent pas moins incroyablement faibles par rapport à nos simples P.C. actuels :\
 Cycle de base = 10 μs, soit une fréquence de base de 0,1 Mhz\
 Addition en 200 μs, et multi en 350 μs, en virgule flottante.
 
@@ -41,7 +41,7 @@ Certains Gamma 60 ont servi jusqu'au milieu des années 70.
 Gamma 60 de la **SNCF**.\
 Il occupait 360 m² !\
 6 imprimantes, 16 dérouleurs de bande.\
-le premier de la série, installé en 1960.
+Le premier de la série, installé en 1960.
 
 *réf Bull et les C de F (encart)*
 
@@ -53,7 +53,7 @@ le premier de la série, installé en 1960.
 
 *Bobine de ruban magnétique G 60 dans son boîtier d'origine*
 
-Le Gamma 60 utilisait la technologie des transistors et semi-conducteurs pour ses circuits logiques, les tores de ferrites comme mémoire centrale.\
+Le Gamma 60 utilisait la technologie des transistors et semi-conducteurs pour ses circuits logiques, les tores de ferrite comme mémoire centrale.\
 (27 plans de 4.096 bits, temps d'accès = 7,9 microsecondes)\
 Des dérouleurs de bande magnétique (22,5 kC) comme mémoire de masse.\
 Un tambour magnétique servait de mémoire de travail.
@@ -69,19 +69,19 @@ Parmi les premiers dérouleurs à dépression*.
 
 ![](gama5-60.jpg)
 
-Ci-contre, la partie lecteur de bande perforée , laquelle se trouvait en tête des dérouleurs de bande perforée. Ces lecteurs, on peut les apercevoir dans le coin supérieur droit de la photo.
+Ci-contre, la partie lecteur de bande perforée, laquelle se trouvait en tête des dérouleurs de bande perforée. Ces lecteurs, on peut les apercevoir dans le coin supérieur droit de la photo.
 
-La partie lecteur est d'origine Ferranti. Elle pouvait s'adapter aux bandes 5,6 et 8 canaux, trous ronds.
+La partie lecteur est d'origine Ferranti. Elle pouvait s'adapter aux bandes 5, 6 et 8 canaux, trous ronds.
 
-Ces lecteurs étaient ceux installés à la RTT, en mode 5 canaux type telex.
+Ces lecteurs étaient ceux installés à la RTT, en mode 5 canaux type télex.
 
 **Quelques données techniques** résumées par André Moens ( [en relation avec le Gamma 60 de la RTT](/machines/gamma-60-de-la-rtt/)) :
 
-1\. Le pupitre de commande était équipé d'une machine à écrire électrique Remington (In-Out ) commandée par une logique à relais 48V (les mêmes équipant la mécanographie classique).\
+1\. Le pupitre de commande était équipé d'une machine à écrire électrique Remington (In-Out) commandée par une logique à relais 48V (les mêmes que ceux équipant la mécanographie classique).\
 Ce pupitre procurait également une commande "read-write per bit" avec visibilité détaillée sur le contenu de tous les registres de l'Unité Centrale (à des fins de contrôle et d'intervention) ainsi que de l'état de bon fonctionnement ou non des différents organes constituants;\
 2\. La Classe 2 comprenait les dérouleurs de bandes magnétiques (installés dans la salle du Pupitre) et la logique associée (dans la salle de l'Unité Centrale).\
-Les bandes magnétiques des dérouleurs servaient de support pour les différents Programmes d'Exploitation, les bases de données, l'enregistrement des données avant impression et l'archivage);\
-3\. La Classe 3 qui comprenait toute la logique et le matériel d'impression au moyen de d' Imprimantes "I50" de 120 colonnes (sur 1 ou 2 feuillets contigus) à 300 caractères/minute (jusqu'à 6 imprimantes à haut niveau de Décibels pour imprimer les états );\
+Les bandes magnétiques des dérouleurs servaient de support pour les différents Programmes d'Exploitation, les bases de données, l'enregistrement des données avant impression et l'archivage;\
+3\. La Classe 3 qui comprenait toute la logique et le matériel d'impression au moyen d'Imprimantes "I50" de 120 colonnes (sur 1 ou 2 feuillets contigus) à 300 caractères/minute (jusqu'à 6 imprimantes à haut niveau de Décibels pour imprimer les états);\
 4\. La Classe 4 qui comprenait le Lecteur-Perforateur de cartes et les 4 Lecteurs de bande perforée (type télex), dans le cas de la RTT belge, matériels servant à introduire les données venant des centraux téléphoniques (communications) ou introduction des différents Programmes;\
 5\. La Classe 1 ou l'Unité Centrale qui comprenait le Processor et les autres organes centraux tels que Armoires de Rythmes (technologie à Lampes !), Mémoire Centrale, Logique de la mémoire Tambour, Contrôleur Logique de la Classe 4, Séquenceur de mise sous tension progressive des divers éléments etc.\
 Chaque petit boîtier que l'on peut voir dans les baies représentait une "Gate" logique ou un Flip-Flop 0-1 (bascule à 2 transistors) qui était commandé par une série de Conditionneurs ou Mélangeurs (And, Or, Nand, Nor etc.)\
@@ -98,4 +98,4 @@ Le Gamma 60 travaillait déjà en "Simultanéité" c-à-d que plusieurs programm
 **Pour d'autres infos** :\
 [http://www.feb-patrimoine.com/histoire/histoire\_systemes.html](http://www.feb-patrimoine.com/histoire/histoire_systemes.html)\
 livre **"L'aventure du Gamma 60"** paru chez Lavoisier en 2005\
-Une explication très technique est trouvable sur Internet : " Le Gamma 60 par Mrs Davous, Bataille et Harrand. " Elle date de 1960.
+Une explication très technique est trouvable sur Internet : " Le Gamma 60 par MM. Davous, Bataille et Harrand. " Elle date de 1960.
