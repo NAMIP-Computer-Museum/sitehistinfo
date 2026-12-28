@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ $evs := slice }}{{ $c := .Params.constructeur }}{{ $l := .Params.lieu }}
+{{ range hugo.Data.evenements }}{{ range . }}{{ if or (and $c (in (.constructeurs | default slice) $c)) (and $l (in (.lieux | default slice) $l)) }}{{ $evs = $evs | append . }}{{ end }}{{ end }}{{ end }}
+{{ $m := slice }}{{ range (site.GetPage "/machines").RegularPages }}{{ if or (and $c (in (.Params.constructeurs | default slice) $c)) (and $l (in (.Params.lieux | default slice) $l)) }}{{ $m = $m | append . }}{{ end }}{{ end }}
+<h1>{{ .Title }}</h1><div class="chapo">{{ .Content }}</div>
+{{ if .Params.noms }}<section class="noms"><h2>Un constructeur, plusieurs noms</h2><p class="texte">C'est pourquoi une machine « Bull-GE » ou « Honeywell-Bull » fait partie de la même histoire.</p>
+<ol>{{ range hugo.Data.bull_noms }}<li><a href="#{{ .evenement }}"><span>{{ .debut }}</span><b>{{ .nom }}</b><small>{{ .note }}</small></a></li>{{ end }}</ol></section>{{ end }}
+<h2>{{ len $evs }} événements{{ with $m }} et {{ len . }} fiches{{ end }}</h2>
+{{ partial "frise.html" (dict "evs" $evs "machines" $m "filtres" false) }}
+{{ end }}

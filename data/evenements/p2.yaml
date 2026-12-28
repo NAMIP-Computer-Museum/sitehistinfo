@@ -1,0 +1,1221 @@
+# Evenements de la chronologie. C'est la version de reference : corrigez directement ici.
+# date : telle qu'affichee ; annee : nombre, sert au classement.
+# texte et source : Markdown (**gras**, [lien](adresse)).
+# constructeurs, lieux, themes : etiquettes. Les themes ont ete proposes par mots-cles et sont a relire.
+
+- id: e0082
+  date: '1931'
+  annee: 1931
+  texte: '**Tabulatrice T30** commercialisée par H.W. Egli Bull [**photo**](/machines/tabulatrice-t30/)'
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Itinér , (2,6)
+
+- id: e0083
+  date: '1931'
+  annee: 1931
+  texte: 'Dispositif **d''impression** de K.A. Knutsen, partenaire de Bull, : roues porte-caractères, 120 lignes
+    par minutes !'
+  constructeurs:
+  - Bull
+  nature: machine
+  source: Itinér
+
+- id: e0084
+  date: '1931'
+  annee: 1931
+  texte: '**Dehomag**, succursale allemande de IBM, construit une tabulatrice qui peut faire les multiplications.'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Heide p124
+
+- id: e0085
+  date: '1932'
+  annee: 1932
+  texte: Les papeteries Aussedat entrent au capital de Egli-Bull, s'assurant ainsi un marché pour leurs cartes perforées.
+  constructeurs:
+  - Bull
+  themes:
+  - Cartes et mécanographie
+  - Entreprises
+  source: site Alain Aussedat
+
+- id: e0086
+  date: '1932'
+  annee: 1932
+  texte: 'Dispositif **d''impression** de K.A. Knutsen, partenaire de Bull, : roues porte-caractères, 120 lignes
+    par minutes !'
+  constructeurs:
+  - Bull
+
+- id: e0087
+  date: '1932'
+  annee: 1932
+  texte: Première **calculatrice** IBM, **la 601**, qui peut lire 2 nombres dans une carte et en perforer l'addition
+    ou la multiplication dans une troisième zone.de la même carte.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: Lars Heide p124
+
+- id: e0088
+  date: '1933'
+  annee: 1933
+  texte: Première **reproductrice** IBM de cartes perforées.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: HUC
+
+- id: e0089
+  date: '1933'
+  annee: 1933
+  texte: Apparition du **code Hollerith**, lequel représente chaque lettre par deux perforations dans une colonne
+    de carte perforée, plus quelques caractères spéciaux. Les 10 chiffres restent représentés par la perforation
+    dans la ligne correspondante.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Heide p123
+
+- id: e0090
+  date: 1933, mars
+  annee: 1933
+  texte: Naissance de la **Compagnie des Machines Bull** (CMB)
+  constructeurs:
+  - Bull
+  themes:
+  - Entreprises
+  source: Itinér
+
+- id: e0091
+  date: '1934'
+  annee: 1934
+  texte: Bloc d'**impression alphanumérique** AN7 de CMB
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Itinér
+
+- id: e0092
+  date: '1935'
+  annee: 1935
+  texte: Création de **Fujitsu**, avec l'aide technologique de Siemens. ("ji" = "si" en japonais) Les deux sociétés
+    collaboreront en informatique à partir des années 70
+  themes:
+  - Entreprises
+  source: GN
+
+- id: e0093
+  date: '1935'
+  annee: 1935
+  texte: IBM introduit le calculateur **IBM 601**, qui lit des cartes et perfore des résultats. 1.500 ex seront
+    vendus !
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: Mark Brader
+
+- id: e0094
+  date: '1935'
+  annee: 1935
+  texte: '**Alan Turing** conçoit une machine simple qui permet via sa configuration (programmation) de résoudre
+    tous les problèmes de calcul.'
+  nature: machine
+  themes:
+  - Intelligence artificielle
+  source: FEB Actualités n° 38
+
+- id: e0095
+  date: '1936'
+  annee: 1936
+  texte: Machine de **Burack**, première **mach. logique électriqu**e. (Roosevelt College, Chicago) ;Elle permettait
+    de tester des syllogismes
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Gardner
+
+- id: e0096
+  date: '1937'
+  annee: 1937
+  texte: Première interclasseuse IBM de cartes perforées
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: HUC
+
+- id: e0097
+  date: '1937'
+  annee: 1937
+  texte: 'La Cie des Machine Bull commercialise sa tabbulatrice BS120, qui comporte deux inovations : la soustraction
+    et le tableau de connexion amovile'
+  constructeurs:
+  - Bull
+  nature: machine
+  source: Bull, Saga
+
+- id: e0098
+  date: '1938'
+  annee: 1938
+  texte: En Allemagne, **Zuse** termine son premier prototype de calculateur, mécanique mais programmable et de
+    dimension relativement réduite. Il l'appellera le **Z1. Il** travaille en virgule flottante sur 16 bits. L'appareil
+    souffre de problèmes de fiabilité.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[http://www.horst-zuse.homepage.t-online.de/z-museum.html](http://www.horst-zuse.homepage.t-online.de/z-museum.html)'
+
+- id: e0099
+  date: '1939'
+  annee: 1939
+  texte: Création de **Capestat** , dir Beyaert, pour fournir des cartes perf aux clients belges Une carte valait
+    40 centimes belges à cette époque
+  lieux:
+  - Belgique
+  themes:
+  - Entreprises
+  source: HR date ?
+
+- id: e0100
+  date: '1939'
+  annee: 1939
+  texte: Au bureau du chiffrage polonais, on met au point une machine électro-mécanique, la "**Bomba**", destinée
+    à déchiffrer le code allemand "Enigma". Les allemands répondront en sophistiquant leur code, mais les polonais
+    passeront leur découverte aux anglais en juin 1939.
+  themes:
+  - Ordinateurs et calculateurs
+  - Sécurité et chiffrement
+  source: Mark Brader
+
+- id: e0101
+  date: '1939'
+  annee: 1939
+  texte: '**Bill Hewlett et Dave Packard** lancent leur entreprise à Palo Alto (future Silicon V.) Construction
+    de systèmes d''oscillateurs pour sonorisation de films'
+  constructeurs:
+  - HP
+  themes:
+  - Entreprises
+
+- id: e0102
+  date: '1939'
+  annee: 1939
+  texte: 'A l''Iowa State University, John V. **Atanasoff** et Clifford Berry font tourner un prototype de **calculateur
+    digital** : C''est l''"ABC", dont le principe sera repris et étendu dans l''ENIAC.'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: FEB Actualités n°41
+
+- id: e0103
+  date: 1939, déc
+  annee: 1939
+  texte: 'Création de la **Société Belge des Machines Bull**, place du Congrès Wackers est à la direction. Capital
+    : 1 million francs belges.'
+  constructeurs:
+  - Bull
+  lieux:
+  - Belgique
+  themes:
+  - Entreprises
+  source: AP, HR
+
+- id: e0104
+  date: 1940 jan
+  annee: 1940
+  texte: Au labo Bell, George Stibitz met en route son "ModelI Complex Number I Calculator", qui est généralement
+    considéré comme le **premier calculateur digital** opérationnel. Ce calculateur servira jusqu'en 1949 !
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Enc. Britanica
+
+- id: e0105
+  date: '1940'
+  annee: 1940
+  texte: Premiers **circuits imprimés**.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Itinér
+
+- id: e0106
+  date: '1940'
+  annee: 1940
+  texte: '**Howard Aiken** à l''unif de Harvard, avec aide de IBM, crée une machine électro-mécanique, avec entrée
+    du programme et des données par bande perforée. [+ **infos**](/machines/machine-d-aiken/). Cette machine sera
+    terminée qu''en début 1944.'
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Encarta (3,1) FEB Act 44
+
+- id: e0107
+  date: 1940, mai
+  annee: 1940
+  texte: L'Allemagne envahit la Belgique, la Hollande, le Luxembourg.
+  lieux:
+  - Belgique
+
+- id: e0108
+  date: '1940'
+  annee: 1940
+  texte: George Stibitz transmet un problm math. à résoudre sur un calculateur installé chez Bell, à N.Y., depuis
+    Dartmouth college (Hanover), via un télétype, et reçoit les résultats par cette voie. Première application du
+    **télétraitement** !
+  nature: technique
+  themes:
+  - Ordinateurs et calculateurs
+  source: Enc. Britanica
+
+- id: e0109
+  date: '1940'
+  annee: 1940
+  texte: Suivant les conceptions d'Allan Turing, des machines électro-mécaniques, les **Bombes**, servent ai décriptage
+    des messages codés par les allemands sur **Enigma**.
+  nature: machine
+  themes:
+  - Intelligence artificielle
+  source: FEB Actualités n°36
+
+- id: e0110
+  date: '1941'
+  annee: 1941
+  texte: '**Tabulatrice BS** de Bull, avec tableau de connexion amovible et cycles indépendants ! [**infos et photo**](/machines/tabulatrice-bs120/)'
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Itinér, (3,2)
+
+- id: e0111
+  date: '1941'
+  annee: 1941
+  texte: '**Z3** : Premier calculateur électromécanique numérique électro-méc.exploitable Il est commandé par un
+    programme, entré comme les données par bandes de .film perforées. C. Zuse a concu le Z3 sur base de l''expérience
+    du Z1.'
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: '[http://www.horst-zuse.homepage.t-online.de/z-museum.html](http://www.horst-zuse.homepage.t-online.de/z-museum.html)'
+
+- id: e0112
+  date: '1942'
+  annee: 1942
+  texte: Premières **diodes au germanium**.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Itinér
+
+- id: e0113
+  date: '1942'
+  annee: 1942
+  texte: C. Zuse construit le premier calculateur de contrôle de processus, le "**S1**". Il servira au contrôle
+    des bombes volantes.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Mark Brader
+
+- id: e0114
+  date: '1942'
+  annee: 1942
+  texte: Isaac Azimov définit 3 lois devant présider à l'éthique de la robotique. Il y ajoutera une quatrième par
+    la suite. Intéressantes car pouront s'aplliquer à l'IA.
+  themes:
+  - Intelligence artificielle
+  source: Homme versus Machine p198 Geertrui M. De Ketelaere
+
+- id: e0115
+  date: '1943'
+  annee: 1943
+  texte: 'Williams et Stibitz achèvent un calculateur programmable à relais : leur **Model II**'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Mark Brader
+
+- id: e0116
+  date: 1943 dec
+  annee: 1943
+  texte: Premier de la série des 10 **"Colossus"**, construits aux UK (Bletchley Park) pour la défense. Il comporte
+    2.500 tubes électroniques et des lecteurs de bande perforées. - + **infos**
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Mark Brader FEB Actualités n°36
+
+- id: e0117
+  date: 1944 aout
+  annee: 1944
+  texte: '**MARK I**, le plus grand calculateur électromécanique, est livré à l''unif de Harvard. Prototype basé
+    sur théorie d'' **Allan Turing**. Aussi appelé ASCC. Il pesait 5 tonnes ! Entrée des données par bande perf
+    ou cartes. Séparation des mémoires données et programme. Conçu par H. **H. Aiken** aidé d''un team d'' IBM.'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Intelligence artificielle
+  source: IBMT Mark Brader FEB Actualités n° 39
+
+- id: e0118
+  date: 1945 juin
+  annee: 1945
+  texte: J. **Von Neuman** énonce le principe de l'ordinateur avec progr. en mémoire
+  nature: technique
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: BG
+
+- id: e0119
+  date: '1946'
+  annee: 1946
+  texte: Mauchly et Eckert fondent la société "Electronic Control" pour fabriquer le "Universal Automatic Computer",
+    **UNIVAC**
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: '[http://www.i-programmer.info/history/machines/341-eckert-and-mauchley-and-eniac.html](http://www.i-programmer.info/history/machines/341-eckert-and-mauchley-and-eniac.html)'
+
+- id: e0120
+  date: 1946 fév
+  annee: 1946
+  texte: Mauchly et Eckert présentent l' **ENIAC**, premier calculateur électronique (à lampes), [**photo**](/machines/eniac/)
+    unif de Pennsylvanie 30 tonnes, 150 m²,18.000 tubes électr., 4500 additions/sec, 300 multi ) Le programme est
+    sur tableau à fiches, substituable. Il consomme 14.000 W.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: FEB Actualités n°42 About C Mark Brader
+
+- id: e0121
+  date: 1946 mai
+  annee: 1946
+  texte: IBM présente la calculatrice électronique 603, basée sur un brevet de Tauschek. Elle peut multiplier deux
+    nombres de 6 chiffres et perforer le résultat à la cadence de 100 cartes par minutes. Elle peut aussi diviser.
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: AHTI histoire Lars Heide
+
+- id: e0122
+  date: '1947'
+  annee: 1947
+  texte: Invention du **transistor** aux labos de la Bell
+  nature: technique
+  themes:
+  - Composants et mémoires
+  source: VdP
+
+- id: e0123
+  date: '1947'
+  annee: 1947
+  texte: Machine électronique de W. Burkhart et T. A. Kalin concue pour résoudre des problèmes de logique. (université
+    de Harvard)
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: M. Gardner
+
+- id: e0124
+  date: '1947'
+  annee: 1947
+  texte: Invention du **tore** magnétique comme support mémoire (F. Viehe, Los Angeles), concept encore théorique
+  nature: technique
+  themes:
+  - Composants et mémoires
+  source: Mark Brader
+
+- id: e0125
+  date: '1947'
+  annee: 1947
+  texte: Apparition des premiers **tambours magnétiques** [**photo**](/machines/poinconneuse-connectable/)
+  nature: technique
+  themes:
+  - Composants et mémoires
+  source: Mark Brader (3,3)
+
+- id: e0126
+  date: '1947'
+  annee: 1947
+  texte: '**EDVAC**, premier calculateur à programme enregistré, unif de Princeton suivant principe de Von Neumann.
+    C''est un prototype.'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  source: Itinér About C
+
+- id: e0127
+  date: '1948'
+  annee: 1948
+  texte: Le **relais Bull**, premier pas vers la miniaturisation.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Itinér
+
+- id: e0128
+  date: '1948'
+  annee: 1948
+  texte: W. Shockley invente aux labos Bell **la mémoire à retard**, elle servira d'abord dans les radars, ensuite
+    dans les calculateurs.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Mark Brader
+
+- id: e0129
+  date: '1948'
+  annee: 1948
+  texte: La Cie Des Machines Bull rachète la société Hollandaise Kamatec. La production de la trieuse Kamatec continue.
+  constructeurs:
+  - Bull
+  themes:
+  - Cartes et mécanographie
+  - Entreprises
+  source: FEB histoire
+
+- id: e0130
+  date: '1949'
+  annee: 1949
+  texte: A l'université de Manchester, un prototype d'un vrais ordinateur, avec programme enregistré,évolution de
+    celui de 1944. construit par **Ferranti**. il s' appelle **MARK I** (pas confondre avec le MARK1 d'Harvard ).
+    à lampes pour la logique, à tubes cathodiques pour la mémoire.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Logiciels et langages
+  source: FEB Actualités n° 39
+
+- id: e0131
+  date: 1949 déc
+  annee: 1949
+  texte: Création de **Olivetti-Bull**, distribution de matériel mécanographique en Italie. Filiale à 50/50 entre
+    Olivetti et CMBull
+  constructeurs:
+  - Bull
+  themes:
+  - Cartes et mécanographie
+  - Entreprises
+  source: AP
+
+- id: e0132
+  date: '1949'
+  annee: 1949
+  texte: Claude Shannon, dans le cadre de ses travaux à Bell, publie "La Théorie Mathématique de la Communication".
+    +**infos**
+  source: FEB Actualités n°48
+
+- id: e0133
+  date: '1949'
+  annee: 1949
+  texte: Lancement du calculateur à lampes **IBM 604**, avec lecteur et perforateur de cartes
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: Mark Brader
+
+- id: e0134
+  date: '1949'
+  annee: 1949
+  texte: 'A l''unif de Cambridge (UK) on achève **EDSAC**, qui sera le premier ordinateur opérationnel à disposer
+    d''une architecture "Von Neumann". Entrées sorties par bande perforée. 500 khz. 1.5 ms par instr, ou en une
+    minute 15 000 opérations mathématiques dont 4 000 multiplications. L’***Electronic Delay Storage Automatic Calculator***
+    (**EDSAC**) est un calculateur automatique à mémoire électronique à retard. Descendant de l''ENIAC, c’était
+    une machine électronique universelle, programmable par instructions, employant encore la technique des tubes
+    à vides. Il pouvait effectuer en une minute 15 000 opérations mathématiques dont 4 000 multiplications. Intéressant
+    : en cours de reconstruction via simulation : voir [http://www.tnmoc.org/special-projects/edsac](http://www.tnmoc.org/special-projects/edsac)'
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Mark Brader hitoire de M V Wilkes
+
+- id: e0135
+  date: '1949'
+  annee: 1949
+  texte: En Allemagne **Dehomag** reprend la production mais devient IBM.
+  constructeurs:
+  - IBM
+  source: Wikipedia
+
+- id: e0136
+  date: 1949 sept
+  annee: 1949
+  texte: à l'unif de Harvard, Aiken et son groupe achèvent le **MARK III**, avec mémoire sur tambour magn. pour
+    programmes et données. MARK III a 5.000 tubes électr et 2.000 relais ! 80 multi par sec.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Mark Brader
+
+- id: e0137
+  date: 1949 déc
+  annee: 1949
+  texte: Création d'une filiale anglaise par la Cie des Machines Bull, en coopération locale avec De La Rue
+  constructeurs:
+  - Bull
+  themes:
+  - Entreprises
+  source: Bull La Saga
+
+- id: e0138
+  date: '1950'
+  annee: 1950
+  texte: A l'unif de Cambridge, M. V. Wilkes invente le principe du microcode et crée un **assembleur** pour **EDSAC
+    2**
+  nature: technique
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com) histoire de M V Wilkes'
+
+- id: e0139
+  date: '1950'
+  annee: 1950
+  texte: Pendant ce temps, aux US, **Grace Murray Hopper** développe chez Univac un compilateur de progr de gestion
+    qui sera connu sous le nom de "**Flow-Matic**". Ce langage fut à la base du Cobol Codasyl 1961.
+  nature: technique
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  source: FEB Actualités n° 47
+
+- id: e0140
+  date: '1950'
+  annee: 1950
+  texte: Lancement du **photolecteur** Bull (PL)
+  constructeurs:
+  - Bull
+  nature: machine
+  source: feb
+
+- id: e0141
+  date: '1950'
+  annee: 1950
+  texte: Le relais type téléphone utilisé jusque là par Bull dans ses machines à cartes perforées est remplacé par
+    un **relais enfichable** conçu par le constructeur.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Composants et mémoires
+  - Réseaux et télécoms
+  source: L.Lejeune
+
+- id: e0142
+  date: '1950'
+  annee: 1950
+  texte: La **mémoire à tore de ferrite** est mise au point par Jay Forrester
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Itinér Mark Brader
+
+- id: e0143
+  date: '1950'
+  annee: 1950
+  texte: '**Zuse** fabrique le Z4 et commence la commercialisation de ses ordinateurs. Il en vendra environ 300
+    avant son rachat par Siemens. Il collaborera en 1950 à l''installation et l''amélioration de son Z4 à l''université
+    de Zurich'
+  themes:
+  - Ordinateurs et calculateurs
+  source: Mark Brader History and Architectures (MIT Press paperback edition 2002)
+
+- id: e0144
+  date: 1950 1950
+  annee: 1950
+  texte: Remington-Rand absorbe la Computer Corp. de Eckert-Mauchly et crée sa division **UNIVAC**. La même année,
+    R.R; passe un accord technique et commercial avec la Compagnie des Machines Bull. Cet accord utile aux deux
+    parties subsistera jusqu'en 1957. Louis Couffignac, mathématicien français, concoit entre 1947 et 1952 sa "machine
+    à calculer universelle". C'est un prototype d' ordinateur fonctionant en système binaire Confiée à Logabax pour
+    sa réalisation, elle ne fut jamais terminée.
+  constructeurs:
+  - Bull
+  - Univac
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com) Bull La Saga'
+
+- id: e0145
+  date: 1950, juin
+  annee: 1950
+  texte: Premier **Salon de la Mécanographie belge**, palais des Beaux Arts.
+  lieux:
+  - Belgique
+  themes:
+  - Cartes et mécanographie
+  source: IBM B50
+
+- id: e0146
+  date: '1951'
+  annee: 1951
+  texte: Calculateur électronique **604** de IBM, connecté à un lecteur/perforateur de cartes.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: Aventure G60
+
+- id: e0147
+  date: '1951'
+  annee: 1951
+  texte: Le **Harwell Dekatron**, un des premiers calculateurs électronique à tube. Il fut construit aux UK pour
+    vérifier les calculs atomiques, même si une simple multi lui prenait jusqu'à 10 minutes ! Il a été conservé
+    et est maintenant restauré et visible à Betchley Park.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+
+- id: e0148
+  date: '1952'
+  annee: 1952
+  texte: NCR rachète Computer Research Corp. (CRC) qui fabrique des ordinateurs pour l'aviation.
+  constructeurs:
+  - NCR
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: '[www.ncr.com](http://www.ncr.com) history'
+
+- id: e0149
+  date: '1951'
+  annee: 1951
+  texte: Calculateur électronique **gamma 3** de Bull, 5800 opér / sec ! Premier calcul électronique à utiliser
+    des diodes au germanium Se connecte à la tabulatrice BS pour lecture des données et exploitation des résultats.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: C des E CBull n° 59
+
+- id: e0150
+  date: 1951 fevr
+  annee: 1951
+  texte: En GB, le premier ordinateur est commercialisé par **Ferranti ltd**. C'est une variante du **MARK I**.
+    8 machines seront vendues.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: FEB Actualités n° 39 Mark Brader
+
+- id: e0151
+  date: 1951mars
+  annee: 1951
+  texte: '**UNIVAC 1**, ordin. à bandes magn métal en E/S! conçu par Eckert et Mauchly. ll sera le premier ordinateur
+    commercialisé aux USA et servira aux prévisions électorales, en nov 52'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: VdP Mark Brader Beckers
+
+- id: e0152
+  date: '1952'
+  annee: 1952
+  texte: M. Mathijs succède à E. Genon à la dir. générale **d' IBM Belgium**. Il y restera longtemps.
+  lieux:
+  - Belgique
+  source: IBM B50
+
+- id: e0153
+  date: '1952'
+  annee: 1952
+  texte: G. M. Hopper , chez Remington Rand, réalise le premier **compilateur**.
+  themes:
+  - Logiciels et langages
+  source: Mark Brader
+
+- id: e0154
+  date: '1952'
+  annee: 1952
+  texte: Création en Allemagne de Nixdorf Computer
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com)'
+
+- id: e0155
+  date: '1952'
+  annee: 1952
+  texte: '**IBM** met au point le **701**, premier ordinateur scientifique équipé des premières bandes magnétiques
+    plastique.'
+  constructeurs:
+  - IBM
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Beckers
+
+- id: e0156
+  date: '1952'
+  annee: 1952
+  texte: '**RCA** se lance dans la fabrication d''ordinateurs avec Bizmac, un computer équipé de mémoire à tore
+    de ferrite et d''un tambour magnétique. RCA est le premier à fabriquer en série une mémoire à **tore magnétique**.
+    Coût encore fabuleux : 1 $ par tore.'
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com)'
+
+- id: e0157
+  date: '1953'
+  annee: 1953
+  texte: Mise au point chez RCA de la **mémoire à tores de ferrite**. Un premier ordinateur RCA sera construit juste
+    après avec ce type de mémoire.
+  nature: technique
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+
+- id: e0158
+  date: '1953'
+  annee: 1953
+  texte: Siemens met au point un ensemble de procédés chim. et phys. qui permettent à partir du silicium brut, d'obtenir
+    des barres de,Si extr. pures, monocristallines. Etirées et découpées en fines tranches de moins de 1 mm, elles
+    constitueront la **matière première des puces électroniques**.
+  nature: technique
+  themes:
+  - Composants et mémoires
+  source: SIE
+
+- id: e0159
+  date: '1953'
+  annee: 1953
+  texte: Première **imprimante** rapide pour ordinateur créée pour **UNIVAC** (Rem-Rand)
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com)'
+
+- id: e0160
+  date: '1953'
+  annee: 1953
+  texte: L'ordinateur **M-2**, premier ordinateur soviétique (URSS) vraiment marquant. Circuits à diodes et tubes
+    électroniques. Mémoire centrale originale basée sur l'utilisation de tubes cathodiques. Il sera équipé d'un
+    tambour magnétique comme mémoire externe. La même année est construit en URSS le premier de sept ordinateurs
+    géants **STRELA**, à tubes électroniques et bandes magnétiques, du type du MARK III de Harvard.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: '[http://www.computer-museum.ru/english/m2.htm](http://www.computer-museum.ru/english/m2.htm)'
+
+- id: e0161
+  date: '1953'
+  annee: 1953
+  texte: Commercialisation par la Compagnie des Machines Bull de son calculateur électronique **Gamma 3** connectable
+    à ses tabulatrices BS120.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: '[www.feb-patrimoine.com](http://www.feb-patrimoine.com)'
+
+- id: e0162
+  date: '1953'
+  annee: 1953
+  texte: Unité de bande magnétique IBM 726, densité 100 bits/pouce, vitesse 75 pouces/sec.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com)'
+
+- id: e0163
+  date: '1953'
+  annee: 1953
+  texte: Invention de la **mémoire à tores de ferrite**, insérée dans le **"[Whirlwind](http://histoire.info.online.fr/whirlwind.html)"**
+    ordinateur prototype destiné au réseau SAGE.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Réseaux et télécoms
+
+- id: e0164
+  date: 1953 mars
+  annee: 1953
+  texte: livraison du premier **IBM 701** , ordinateur scientifique. 2.200 multi par sec., avec programme enregistré
+    en mémoire.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Logiciels et langages
+  source: VdP Mark Brader
+
+- id: e0165
+  date: '1954'
+  annee: 1954
+  texte: Le premier **transistor au silicium** est réalisé par Texas Instruments in 1954.\[12\] On le doit à [Gordon
+    Teal](http://en.wikipedia.org/wiki/Gordon_Teal), un expert en cristallographie qui avait travaillé aux laboratoires
+    de Bell.
+  constructeurs:
+  - Texas Instruments
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: computer history
+
+- id: e0166
+  date: '1955'
+  annee: 1955
+  texte: naiss de **FORTRAN**, au "Watson Scientific Computing Lab." de IBM sous la direction de John Backus. Premier
+    langage évolué pour ordinateurs !
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  - Entreprises
+  source: IBMT
+
+- id: e0167
+  date: '1955'
+  annee: 1955
+  texte: Le calculateur **IBM 704** qui innove en utilisant la mémoire à tores de ferrite et le calcul en virgule
+    flottante.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+
+- id: e0168
+  date: '1955'
+  annee: 1955
+  texte: Premier projet d'un ordinateur en Belgique, par une équipe réunie à MBLE Anvers
+  lieux:
+  - Belgique
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: voir détails
+
+- id: e0169
+  date: 1955 avril
+  annee: 1955
+  texte: Le terme "**ordinateur**" est proposé par le Professeur Jacques Perret de la Sorbonne. Ce terme existait
+    déjà au Larousse dans le sens "celui qui met de l'ordre". . Il l'avait proposé suite à une demande de IBM France.
+  themes:
+  - Ordinateurs et calculateurs
+  source: A Lesseur, Marie d'Udekem Gevers
+
+- id: e0170
+  date: '1956'
+  annee: 1956
+  texte: 'Industrialisation par Bull du calculateur **Gamma 3, avec extension tambou**r (AET) et progr enregistré:
+    il est appellé l''ordonnateur !'
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Itinér
+
+- id: e0171
+  date: '1956'
+  annee: 1956
+  texte: Le **Siemens 2002**, un des premiers calcul. électr. à transistors et rubans magn. (2000 opérations par
+    sec., progr introduit par bande perforée)
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Composants et mémoires
+  source: SIE
+
+- id: e0172
+  date: '1956'
+  annee: 1956
+  texte: '**IBM 650**, ordinateur à cartes perf.avec la mém à tambouret la tabu pour imprimer. 1500 ex seront livrés.
+    Tambour de 2000 mots de 7 bits codés en bi-quinaire.'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Columbia University "IBM 650 history"
+
+- id: e0173
+  date: '1956'
+  annee: 1956
+  texte: Thomas J. Watson quitte la direction d'**IBM**. Son fils lui succède.
+  themes:
+  - Entreprises
+  source: IBMT
+
+- id: e0174
+  date: '1956'
+  annee: 1956
+  texte: '**D.T. Ross** développe **APT**, (Automatic Programing Tool), langage de programmation des machines outils'
+  themes:
+  - Logiciels et langages
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com)'
+
+- id: e0175
+  date: '1956'
+  annee: 1956
+  texte: Chez Exacta Köln( H. Nixdorf) le calculateur multiplicateur **EM24** est construit à l'aide de 1.400 tubes,
+    connectable à trieuse. Il donnera naissance au calculateur Gamma 172 utilisé chez Bull.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: FEB Deutchland [www.hnf.de](http://www.hnf.de)
+
+- id: e0176
+  date: '1956'
+  annee: 1956
+  texte: 'Bendix introduit un intéressant ordinateur de taille relativement réduite. Il travaille avec 180 tubes
+    électroniques et utilise un tambour magnétique : le **G-15**. Bendix en construira plus de 400, à 50.000 $ pièce.
+    Le site en réf. donne tous les détails. CDC absorbera Bendix en 1963. A noter : le B-15 fut conçu par Harry
+    Huskey, qui travailla avec Alan Turing sur le ACE.'
+  constructeurs:
+  - Bendix
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Entreprises
+  - Intelligence artificielle
+  source: '[http://members.iinet.net.au/~dgreen/](http://members.iinet.net.au/%7Edgreen/) Wikipedia: Comp Data C'
+
+- id: e0177
+  date: '1956'
+  annee: 1956
+  texte: 'Bell labs construit le premier ordinateur sans tube électronique, à destination de l''arméé de l''air
+    US : 700 transistors et 10.000 diodes au germanium. **Le Tradic**. Il était destiné à être embarqué sur les
+    B52. Cet aspect secret militaire a fait qu''on en a pas parlé jusque récemment.'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: '[http://en.wikipedia.org/wiki/TRADIC](http://en.wikipedia.org/wiki/TRADIC)'
+
+- id: e0178
+  date: '1957'
+  annee: 1957
+  texte: 'IBM livre sa première unité de disques magnétiques : le **RAMAC 305**, 5 Mb, plus de 1000 kg'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: IBM
+
+- id: e0179
+  date: '1957'
+  annee: 1957
+  texte: Calculateur électronique Nixdrof aussi vendu par Bull. A tubes, le **EM22** était connectable à diverses
+    machines à cartes. Cet appareil consommait 4,5 KW, c'est dire si cela chauffait ! Il sera remplacé par une version
+    à transistor, en 1960, le **Gamma 172**.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Orban A
+
+- id: e0180
+  date: '1957'
+  annee: 1957
+  texte: Philips met au point le transistor "npn", lequel rens son utilisation possible dans les ordinateurs.
+  constructeurs:
+  - Bell
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Aventure Gamma 60
+
+- id: e0181
+  date: '1957'
+  annee: 1957
+  texte: Honeywell associé à Raytheon livrent le premier **Datamatic 1000**
+  constructeurs:
+  - Honeywell
+  nature: machine
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com)'
+
+- id: e0182
+  date: '1957'
+  annee: 1957
+  texte: '**Seymour Cray** présente un des premiers ordinateur à base de **transistors**'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: musée arts métiers
+
+- id: e0183
+  date: '1957'
+  annee: 1957
+  texte: Création de **Control Data Corporation (CDC)** à Minnéapolis avec d'ex - Univac dont le fameux Seymour
+    Cray et **Digital Equipment (DEC)** par Ken Olsen
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com) +Wikipedia english vers'
+
+- id: e0184
+  date: '1957'
+  annee: 1957
+  texte: John Mac Carthy de la Standford University conçoit le premier prototype de **Time-Sharing** avec un IBM
+    704 modifié.
+  themes:
+  - Réseaux et télécoms
+  source: '"Reminiscences of the history of T. Sh." par J. Mc Carthy'
+
+- id: e0185
+  date: '1957'
+  annee: 1957
+  texte: La mathématicienne Grace Hopper rend opérationnel sur UNIVAC 1 puis 2 son **complilateur A-0**, considéré
+    comme le premier permettant d'utiliser des mots anglais. A-0 sera suivi de **B-O** (Business english language
+    data processing compiler).
+  constructeurs:
+  - Univac
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[www.computerhistory.org/timeline](http://www.computerhistory.org/timeline)'
+
+- id: e0186
+  date: '1957'
+  annee: 1957
+  texte: '**NCR** lance son premier ordinateur de gestion, entièrement transistorisé: le **NCR 304**'
+  constructeurs:
+  - NCR
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: '[www.ncr.com](http://www.ncr.com) ...history'
+
+- id: e0187
+  date: 1957 mars
+  annee: 1957
+  texte: Première mise en exploitation du calculateur électronique mathématique belge résultant d'une collaboration
+    entre IRSIA, FNRS et Bell Anvers)
+  constructeurs:
+  - Bell
+  lieux:
+  - Belgique
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '"La Machine Mathématique IRSIA-FNRS" par Marie d''Udekem-Gevers'
+
+- id: e0188
+  date: '1958'
+  annee: 1958
+  texte: '**Burroughs**, commercialise le sommet de la technologie du **tambour magnétique** : 50.000 car de 5 bits,
+    tournant à 17.600 t/m dans un bain d''hélium !.'
+  constructeurs:
+  - Burroughs
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: musée Laffut
+
+- id: e0189
+  date: '1958'
+  annee: 1958
+  texte: '**chez Texas Instrument**, Jack Kilby réalise le **premier prototype de circuit intégré**, sur une feuille
+    de germanium : 1 transistor, un condensateur et 3 résistances.'
+  constructeurs:
+  - Texas Instruments
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: K. Grifantini, MIT Tech revue feb 2009
+
+- id: e0190
+  date: '1958'
+  annee: 1958
+  texte: Calculateur **ZEBRA** conçu par W. van der Poel qui travaillait à Netherlands Post, Telegraph and Telephone.
+    55 exemplaires furent commercialisés car il était de conception simple et fiable pour l'époque.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  source: Wikipedia english
+
+- id: e0191
+  date: '1959'
+  annee: 1959
+  texte: '**Univac Solid State** , concurrent du calculateur IBM 650'
+  constructeurs:
+  - Univac
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Columbia University "IBM 650 history"
+
+- id: e0192
+  date: '1959'
+  annee: 1959
+  texte: chez Fairchild Semiconductor, J. Hoerni réalise l**e premier transistor plat sur un support en silicone**.
+    Point de départ d'une technologie révolutionaire.
+  nature: machine
+  themes:
+  - Composants et mémoires

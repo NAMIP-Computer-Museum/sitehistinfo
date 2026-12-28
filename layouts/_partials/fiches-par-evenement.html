@@ -1,0 +1,2 @@
+{{/* identifiant d'événement -> fiches qui le citent */}}
+{{ $d := dict }}{{ range site.RegularPages }}{{ $p := . }}{{ range .Params.evenements }}{{ $d = merge $d (dict . (index $d . | default slice | append $p)) }}{{ end }}{{ end }}{{ return $d }}

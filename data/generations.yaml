@@ -1,0 +1,14 @@
+# Generations technologiques. Textes et dates indicatives rediges pour ce site : a valider.
+# evenements : jalons repris de la chronologie.
+- {code: avant, nom: "Avant l'électronique", technologie: Mécanique et électromécanique, dates: "jusqu'aux années 1950", evenements: [e0082, e0106],
+   texte: "Roues dentées, relais et brosses de lecture : on calcule et on trie avec du mouvement. Seules les machines qui calculent sont reprises ici."}
+- {code: "1", nom: Première génération, technologie: Tubes à vide, dates: "années 1940 et 1950", evenements: [e0116, e0120, e0161],
+   texte: "Le tube électronique remplace le mouvement. Le calcul devient bien plus rapide, mais les machines chauffent et demandent beaucoup d'entretien."}
+- {code: "2", nom: Deuxième génération, technologie: Transistors, dates: "vers 1958 à 1965", evenements: [e0122, e0165, e0203],
+   texte: "Plus petit, plus fiable et moins gourmand, le transistor rend l'ordinateur accessible aux entreprises. Bull a vendu ces machines jusque vers 1970."}
+- {code: "3", nom: Troisième génération, technologie: Circuits intégrés, dates: "à partir de 1965 environ", evenements: [e0195, e0258, e0275],
+   texte: "Plusieurs transistors tiennent sur une même puce. Les constructeurs proposent des gammes entières de machines compatibles."}
+- {code: "4", nom: Quatrième génération, technologie: Microprocesseurs, dates: "à partir de 1971", evenements: [e0298, e0316],
+   texte: "Le processeur entier tient sur une puce : la micro-informatique devient possible."}
+- {code: "5", nom: Cinquième génération, technologie: Nouveaux paradigmes, dates: "en cours", evenements: [e0732, e0745, e0767],
+   texte: "Intelligence artificielle, calcul quantique : la définition reste ouverte, et la collection ne compte aucune machine de ce type."}

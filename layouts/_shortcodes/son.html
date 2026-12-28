@@ -1,0 +1,1 @@
+{{ $t := .Get 1 | default "Écouter la machine" }}{{ with .Page.Resources.Get (.Get 0) }}<p class="son">{{ $t }} <audio controls preload="none" src="{{ .RelPermalink }}"></audio></p>{{ end }}

@@ -1,0 +1,2 @@
+{{ define "main" }}<h1>{{ .Title }}</h1><p class="chapo">Les entreprises citées au moins deux fois dans la chronologie.</p>
+<ul class="liste"><li class="b"><a href="{{ "parcours/bull/" | relURL }}">Bull</a> <small>parcours complet</small></li>{{ range sort .RegularPages "Params.nombre" "desc" }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <small>{{ .Params.nombre }} événements</small></li>{{ end }}</ul>{{ end }}

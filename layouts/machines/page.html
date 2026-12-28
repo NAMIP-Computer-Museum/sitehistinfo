@@ -1,0 +1,23 @@
+{{ define "main" }}
+{{ $a := .Params.annee }}{{ $id := .Params.evenements | default slice }}{{ $lies := slice }}{{ $proches := slice }}
+{{ range hugo.Data.evenements }}{{ range . }}{{ if in $id .id }}{{ $lies = $lies | append . }}{{ else if and $a .annee (not .prevision) }}{{ $d := sub (int .annee) (int $a) }}{{ if and (ge $d -1) (le $d 1) }}{{ $proches = $proches | append . }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{ $per := index (where (site.GetPage "/periodes").RegularPages "Params.numero" .Params.periode) 0 }}
+<p class="fil"><a href="{{ "machines/" | relURL }}">Machines</a> › <a href="{{ $per.RelPermalink }}">{{ $per.Title }}</a></p>
+<h1>{{ .Title }}</h1>
+<div class="fiche"><article class="texte">{{ .Content }}</article>
+<aside><dl>
+{{ with $a }}<dt>Date de la fiche</dt><dd>{{ . }}{{ with $.Params.annee_fin }} à {{ . }}{{ end }}</dd>{{ end }}
+{{ with .Params.constructeurs }}<dt>Constructeur</dt><dd>{{ range $i, $c := . }}{{ if $i }}, {{ end }}{{ if eq $c "Bull" }}<a href="{{ "parcours/bull/" | relURL }}">Bull</a>{{ else }}{{ with site.GetPage (printf "/constructeurs/%s" ($c | urlize)) }}<a href="{{ .RelPermalink }}">{{ $c }}</a>{{ else }}{{ $c }}{{ end }}{{ end }}{{ end }}</dd>{{ end }}
+<dt>Type</dt><dd>{{ .Params.type_machine }}</dd>
+{{ with .Params.generation }}{{ $g := string . }}<dt>Génération</dt><dd><a href="{{ "generations/" | relURL }}{{ if eq $g "?" }}#a-classer{{ else }}#g{{ $g }}{{ end }}">{{ if eq $g "?" }}À classer{{ else }}{{ range where hugo.Data.generations "code" $g }}{{ if ne $g "avant" }}{{ $g }}, {{ end }}{{ .technologie | lower }}{{ end }}{{ end }}</a>{{ with $.Params.generation_note }}<br><small>{{ . }}</small>{{ end }}{{ if ne $.Params.generation_source "fiche" }}<br><small>Classement à valider</small>{{ end }}</dd>{{ end }}
+{{ $inv := where (hugo.Data.inventaire | default slice) "fiche" (path.Base .RelPermalink) }}
+{{ if or $inv .Params.visible }}<dt>Au musée</dt>{{ range $inv }}<dd>{{ .genre }} {{ .modele }}, {{ .annee }}{{ with .numero }} (n° {{ . }}){{ end }}</dd>{{ else }}<dd>{{ .Params.visible }}</dd>{{ end }}{{ end }}
+{{ with .Params.reference }}<dt>Référence d'origine</dt><dd>{{ . }}</dd>{{ end }}
+{{ with .Params.droits }}<dt>Droits</dt><dd>© {{ . }}</dd>{{ end }}</dl></aside></div>
+{{ $s := path.Base .RelPermalink }}{{ $dos := slice }}{{ range site.RegularPages }}{{ if and (in (slice "dossiers" "musee") .Section) (in (.Params.machines | default slice) $s) }}{{ $dos = $dos | append . }}{{ end }}{{ end }}
+{{ with $dos }}<section><h2>Pour aller plus loin</h2><ul class="parcours">{{ range . }}<li><a href="{{ .RelPermalink }}"{{ with .Params.langue }} lang="{{ . }}"{{ end }}><b>{{ .Title }}</b><span>{{ .Params.resume }}</span></a></li>{{ end }}</ul></section>{{ end }}
+{{ with $lies }}<section><h2>Cette machine dans la chronologie</h2><ol class="frise simple">{{ range . }}<li class="annee"><h3>{{ .annee }}</h3><ul>{{ partial "evenement.html" . }}</ul></li>{{ end }}</ol></section>{{ end }}
+{{ with $proches }}<section><h2>À la même époque</h2><ol class="frise simple">{{ range first 6 (sort . "annee") }}<li class="annee"><h3>{{ .annee }}</h3><ul>{{ partial "evenement.html" . }}</ul></li>{{ end }}</ol></section>{{ end }}
+{{ if $a }}{{ $d := slice }}{{ range site.RegularPages }}{{ if and (eq .Section "machines") .Params.annee }}{{ $d = $d | append . }}{{ end }}{{ end }}{{ $d = sort $d "Params.annee" }}{{ $moi := 0 }}{{ range $i, $p := $d }}{{ if eq $p.RelPermalink $.RelPermalink }}{{ $moi = $i }}{{ end }}{{ end }}
+<nav class="suite" aria-label="Machines">{{ if gt $moi 0 }}{{ with index $d (sub $moi 1) }}<a href="{{ .RelPermalink }}"><small>Machine précédente, {{ .Params.annee }}</small>{{ .Title }}</a>{{ end }}{{ end }}{{ with index $d (add $moi 1) }}<a class="apres" href="{{ .RelPermalink }}"><small>Machine suivante, {{ .Params.annee }}</small>{{ .Title }}</a>{{ end }}</nav>{{ end }}
+{{ end }}

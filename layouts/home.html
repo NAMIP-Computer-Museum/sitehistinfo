@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="une"><h1>{{ .Title }}</h1><div class="chapo">{{ .Content }}</div></div>
+<h2>La chronologie en six périodes</h2>
+<ol class="periodes">{{ range (site.GetPage "/periodes").RegularPages.ByWeight }}
+<li><a href="{{ .RelPermalink }}"><span>{{ .Params.dates }}</span><b>{{ .Title }}</b><small>{{ len (index hugo.Data.evenements (printf "p%d" (int .Params.numero))) }} événements</small></a></li>{{ end }}</ol>
+<h2>Deux parcours</h2>
+<ul class="parcours">{{ range (site.GetPage "/parcours").RegularPages }}<li{{ if .Params.noms }} class="bull"{{ end }}><a href="{{ .RelPermalink }}"><b>{{ .Title }}</b><span>{{ .Plain }}</span></a></li>{{ end }}</ul>
+<h2>Quelques machines</h2>
+<ul class="cartes">{{ range slice "tabulatrice-t30" "gamma-3" "poinconneuse-p112" "trieuse-verticale" }}{{ with site.GetPage (printf "/machines/%s" .) }}{{ partial "carte.html" . }}{{ end }}{{ end }}</ul>
+<p><a href="{{ "machines/" | relURL }}">Toutes les machines</a></p>
+<h2>Pour aller plus loin</h2>
+<ul class="parcours">{{ range slice "/dossiers" "/glossaire" "/musee" }}{{ with site.GetPage . }}<li><a href="{{ .RelPermalink }}"><b>{{ .Title }}</b><span>{{ .Plain | truncate 130 }}</span></a></li>{{ end }}{{ end }}</ul>
+{{ end }}

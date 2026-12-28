@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ $evs := index hugo.Data.evenements (printf "p%d" (int .Params.numero)) }}
+{{ $mach := where (site.GetPage "/machines").RegularPages "Params.periode" .Params.numero }}
+<p class="fil"><a href="{{ "periodes/" | relURL }}">Chronologie</a></p>
+<h1>{{ .Title }}</h1><p class="chapo">{{ .Params.dates }}</p>
+{{ with .Content }}<div class="texte">{{ . }}</div>{{ end }}
+{{ partial "frise.html" (dict "evs" $evs "machines" $mach "filtres" true) }}
+<nav class="suite" aria-label="Périodes">{{ $all := site.GetPage "/periodes" }}{{ $n := int .Params.numero }}
+{{ range where $all.RegularPages "Params.numero" (sub $n 1) }}<a href="{{ .RelPermalink }}"><small>Période précédente</small>{{ .Title }}</a>{{ end }}
+{{ range where $all.RegularPages "Params.numero" (add $n 1) }}<a class="apres" href="{{ .RelPermalink }}"><small>Période suivante</small>{{ .Title }}</a>{{ end }}</nav>
+{{ end }}

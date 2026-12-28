@@ -1,0 +1,1 @@
+{{- $t := .t }}{{ with .p.Params.image }}{{ with $.p.Resources.Get . }}{{ with .Process $t }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ end }}{{ end }}{{ end -}}

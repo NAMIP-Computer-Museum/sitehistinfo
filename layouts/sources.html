@@ -1,0 +1,3 @@
+{{ define "main" }}{{ $p := . }}<h1>{{ .Title }}</h1><div class="chapo">{{ .Content }}</div>
+{{ range hugo.Data.sources }}<h2>{{ .groupe }}</h2><dl class="refs">{{ range .refs }}<div{{ with .abrege }} id="{{ . | anchorize }}"{{ end }}><dt>{{ .abrege | default "Sans abréviation" }}{{ with .variantes }}<small>aussi : {{ . }}</small>{{ end }}</dt><dd>{{ $p.RenderString .reference }}</dd></div>
+{{ end }}</dl>{{ end }}{{ end }}

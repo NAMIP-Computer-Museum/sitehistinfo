@@ -1,0 +1,363 @@
+# Inventaire du musee Bull (Belgique/Luxembourg), repris de l'ancien site. Les noms des donateurs n'ont pas ete repris.
+- genre: Poinçonneuse manuelle
+  modele: P80
+  annee: '1932'
+  marque: Bull
+  numero: '9012'
+  fiche: poinconneuse-p80
+- genre: Poinçonneuse manuelle
+  modele: P80
+  annee: '1950'
+  marque: Bull
+  numero: '9009'
+  fiche: poinconneuse-p80
+- genre: Poinçonneuse manuelle
+  modele: Model 80
+  annee: '1965'
+  marque: EM Punch
+  numero: '9020'
+- genre: Poinçonneuse manuelle assistée électriquement
+  modele: POR
+  annee: '1948'
+  marque: Bull
+  numero: '9010'
+  fiche: poinconneuse-por
+- genre: Poinçonneuse de cartes
+  modele: Peler-od
+  annee: '1948'
+  marque: Bull
+  numero: '9004'
+  fiche: poinconneuse-pelerod
+- genre: Trieuse de cartes
+  modele: E12
+  annee: '1955'
+  marque: Bull
+  numero: '9001'
+  fiche: trieuse-e12
+- genre: Trieuse de cartes
+  modele: D3D
+  annee: '1958'
+  marque: Bull
+  numero: '9006'
+  fiche: trieuse-d3
+- genre: Traductrice de cartes ligne par ligne
+  modele: Trad80/80
+  annee: '1950'
+  marque: Bull
+  numero: '9007'
+  fiche: traductrice-trad-80
+- genre: Traductrice de cartes col par col
+  modele: Trad cc
+  annee: '1964'
+  marque: Bull
+  numero: '9003'
+  fiche: traductrice-trad-cc
+- genre: Interclasseuse
+  modele: InterB
+  annee: '1962'
+  marque: Bull
+  numero: '9002'
+  fiche: interclasseuse-b
+- genre: Tabulatrice BS
+  modele: TAS
+  annee: '1962'
+  marque: Bull
+  numero: '9005'
+  fiche: tabulatrice-bs120
+- genre: Perforatrice connectée
+  modele: PC
+  annee: '1962'
+  marque: Bull
+  numero: '9026'
+  fiche: poinconneuse-connectable
+- genre: Reporteuse de comptes
+  modele: REPOR
+  annee: '1951'
+  marque: Bull
+  numero: '9011'
+  fiche: reporteuse
+- genre: Mini-ordinateur
+  modele: Mini 6/43
+  annee: '1980'
+  marque: CII HB
+  numero: '9022'
+  fiche: mini-6
+- genre: Mini-ordinateur Spix
+  modele: SM90
+  annee: 1980 ?
+  marque: Bull-Sems
+  fiche: sm90
+- genre: Mini-ordinateur Spix
+  modele: SPS7
+  annee: '1985'
+  marque: Bull
+  numero: '9187'
+  fiche: sps7-et-sps9
+- genre: Ordinateur de bureau
+  modele: 61/DPS
+  annee: '1979'
+  marque: CII HB
+  numero: '9126'
+  fiche: 61-dps
+- genre: Mini-ordinateur Unix
+  modele: DPX 2/320
+  annee: '1990'
+  marque: Bull
+  numero: '9029'
+  fiche: dpx-2
+- genre: Terminal Time-Sharing
+  modele: TTY 33
+  annee: '1970'
+  marque: BGE
+  numero: '9058'
+  fiche: time-sharing
+- genre: Terminal genre télétype
+  modele: Terminet 300
+  annee: '1969'
+  marque: GE
+  numero: '9143'
+  fiche: terminet-1200
+- genre: Terminal genre télétype
+  modele: Terminet 1200
+  annee: '1975'
+  marque: GE
+  numero: '9056'
+  fiche: terminet-1200
+- genre: Terminal écran
+  modele: DTU 7172
+  annee: '1979'
+  marque: CII HB
+  numero: '9130'
+- genre: Traitement de texte
+  modele: TTX 80
+  annee: '1979'
+  marque: CII HB
+  numero: '9137'
+  fiche: ttx-80
+- genre: Traitement de texte
+  modele: TTX 80
+  annee: '1979'
+  marque: CII HB
+  numero: '9243'
+  fiche: ttx-80
+- genre: Traitement de texte et tableur
+  modele: Corail / B4000
+  annee: '1984'
+  marque: Bull-CT
+  numero: '9065'
+  fiche: corail-b4000
+- genre: Concentrateur de terminaux
+  modele: 10/20
+  annee: '1983'
+  marque: Transac
+  numero: '9020'
+  fiche: transac-t40
+- genre: Encodeur de disquettes
+  modele: '1981'
+  annee: CII HB
+  marque: Stock Bull
+  numero: '9024'
+  fiche: encodeuse-kds
+- genre: Traitement de texte
+  modele: TTX 90
+  annee: '1990'
+  marque: CII HB
+  numero: '9102'
+- genre: Minitel RTT
+  modele: '1990'
+  annee: Philips
+  marque: F
+- genre: P.C. desktop
+  modele: Micral 80/22
+  annee: '1973'
+  marque: Bull-R2E
+  fiche: micral-80-22
+- genre: P.C. desktop
+  modele: Questar M
+  annee: '1981'
+  marque: Bull
+  numero: '9138'
+  fiche: questar-m
+- genre: P.C. desktop
+  modele: Commodore 64
+  annee: '1981'
+  marque: Commodre
+  numero: '9227'
+- genre: P.C. desktop
+  modele: Micral 90/20
+  annee: '1983'
+  marque: Bull
+  numero: '9158'
+- genre: P.C. desktop
+  modele: Micral 90/50
+  annee: '1982'
+  marque: Bull
+  numero: '9162'
+  fiche: micral-90
+- genre: P.C. desktop
+  modele: Micral 30
+  annee: '1985'
+  marque: Bull
+  numero: '9153'
+  fiche: micral-80-22
+- genre: P.C. desktop
+  modele: Micral 35
+  annee: '1986'
+  marque: Bull
+  numero: '9061'
+  fiche: micral-30
+- genre: P.C. desktop
+  modele: Micral 60
+  annee: '1986'
+  marque: Bull
+  numero: '9080'
+  fiche: micral-60
+- genre: P.C. transportable
+  modele: IBM 5140
+  annee: '1986'
+  marque: IBM
+- genre: P.C. transportable et valise
+  modele: Micral 15
+  annee: '1986'
+  marque: Bull
+  numero: '9175'
+- genre: P.C. desktop
+  modele: Micral 45
+  annee: '1988'
+  marque: Bull
+  numero: '9156'
+- genre: P.C. transportable
+  modele: PPC512
+  annee: '1988'
+  marque: Amstrad
+- genre: P.C. desktop
+  modele: Micral 200
+  annee: '1989'
+  marque: Bull
+  numero: '9164'
+  fiche: portables-zenith
+- genre: P.C. portable
+  modele: SupersPort 286
+  annee: '1990'
+  marque: Zenith
+  numero: '9173'
+  fiche: portables-zenith
+- genre: P.C. portable
+  modele: ZFL-181-93
+  annee: '1987'
+  marque: Zenith
+  numero: '9172'
+  fiche: portables-zenith
+- genre: P.C. portable
+  modele: SupersPort 286
+  annee: '1990'
+  marque: Zenith
+  numero: '9174'
+  fiche: portables-zenith
+- genre: P.C. portable
+  modele: MasterPort 386 Sle
+  annee: '1990'
+  marque: Zenith
+  numero: '9294'
+  fiche: portables-zenith
+- genre: P.C. portable
+  modele: Z-Star 433 VIp
+  annee: '1993'
+  marque: Zenith
+  numero: '9171'
+  fiche: portables-zenith
+- genre: P.C. portable
+  modele: Z-Noteflex
+  annee: '1994'
+  marque: Zenith
+  numero: '9222'
+  fiche: portables-zenith
+- genre: P.C. desktop
+  modele: Z-80486
+  annee: '1992'
+  marque: Zenith
+- genre: P.C. portable
+  modele: Z-Star ES
+  annee: '1995'
+  marque: Zenith
+  fiche: portables-zenith
+- genre: P.C. desktop
+  modele: Z-Station LX
+  annee: '1997'
+  marque: Zenith
+- genre: P.C. portable
+  modele: Z-Note flex
+  annee: '1994'
+  marque: Zenith
+  fiche: portables-zenith
+- genre: P.C. portable
+  modele: Z-Note 6000
+  annee: '1997'
+  marque: Zenith
+  fiche: portables-zenith
+- genre: Imprimante pour ordinateur
+  modele: Terminet 340
+  annee: '1979'
+  marque: GE
+  numero: '9129'
+- genre: Imprimante pour trait texte
+  modele: PRU 8002
+  annee: '1990'
+  marque: CII HB
+  numero: '9104'
+- genre: Imprimante pour trait texte
+  modele: PRU ?
+  annee: '1990'
+  marque: CII HB
+  numero: '9245'
+- genre: Téléimprimante (A2)
+  modele: PRT 1220
+  annee: '1984'
+  marque: CII HB
+  numero: '9154'
+- genre: Imprimante pour PC
+  modele: PRT 1931
+  annee: '?'
+  marque: Bull
+  numero: '9168'
+- genre: Imprimante pour PC
+  modele: PRT 0422
+  annee: '?'
+  marque: Compuprint
+  numero: '9063'
+- genre: Imprimante pour Ordinateur
+  modele: M9060
+  annee: '1990'
+  marque: Bull
+  numero: '9185'
+  fiche: imprimante-m9050
+- genre: Testeur de tubes électroniques
+  modele: AVO MK III
+  annee: '1958'
+  marque: AVO
+- genre: Terminal de guichet banque
+  modele: BTT 7700
+  annee: '1975'
+  marque: Bull
+  numero: '9144'
+- genre: Distributeur de billets
+  modele: T124
+  annee: '1985'
+  marque: Bull Trans
+  numero: '9015'
+  fiche: distributeur-bancontact
+- genre: Distributeur de billets
+  modele: Minicash
+  annee: '1995'
+  marque: Bull
+  numero: '9122'
+- genre: Accès réseau bancaire CP8
+  modele: SCR Swift
+  annee: '1993'
+  marque: Bull
+  numero: '9170'
+  fiche: terminal-swift
+- genre: Terminal enregistrement
+  modele: Sabena
+  annee: '1993'
+  marque: Transac

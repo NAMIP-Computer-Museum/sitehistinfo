@@ -1,0 +1,1 @@
+{{ $d := newScratch }}{{ range hugo.Data.evenements }}{{ range . }}{{ $d.SetInMap "i" .id . }}{{ end }}{{ end }}{{ return $d.Get "i" }}

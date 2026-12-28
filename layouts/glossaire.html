@@ -1,0 +1,7 @@
+{{ define "main" }}{{ $p := . }}{{ $g := hugo.Data.glossaire }}
+<h1>{{ .Title }}</h1><div class="chapo">{{ .Content }}</div>
+<form class="filtres" data-filtre="#glo > div" data-nom="termes"><label class="champ">Chercher un terme<input type="search" name="q"></label><p class="compte" aria-live="polite">{{ len $g }} termes</p></form>
+{{ $l := slice }}{{ range $g }}{{ $l = $l | append (cond (findRE `^[0-9]` .id | len | lt 0) "0-9" (substr .id 0 1 | upper)) }}{{ end }}
+<nav class="lettres" aria-label="Lettres">{{ range uniq $l }}<a href="#l-{{ . | lower }}">{{ . }}</a>{{ end }}</nav>
+{{ $vu := "" }}<dl id="glo">{{ range $i, $t := $g }}{{ $c := index $l $i }}<div id="{{ .id }}">{{ if ne $c $vu }}<span id="l-{{ $c | lower }}"></span>{{ $vu = $c }}{{ end }}<dt>{{ .terme }}</dt><dd>{{ $p.RenderString (dict "display" "block") .sens }}</dd></div>
+{{ end }}</dl>{{ end }}

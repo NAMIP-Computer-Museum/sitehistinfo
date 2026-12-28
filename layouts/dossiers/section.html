@@ -1,0 +1,3 @@
+{{ define "main" }}<h1>{{ .Title }}</h1><div class="chapo">{{ .Content }}</div>
+{{ $s := . }}{{ $vus := slice }}{{ range .RegularPages.ByWeight }}{{ $vus = $vus | append .Params.groupe }}{{ end }}
+{{ range uniq $vus }}<h2>{{ . }}</h2><ul class="parcours">{{ range (where $s.RegularPages "Params.groupe" .).ByWeight }}<li><a href="{{ .RelPermalink }}"{{ with .Params.langue }} lang="{{ . }}"{{ end }}><b>{{ .Title }}</b><span>{{ .Params.resume }}</span></a></li>{{ end }}</ul>{{ end }}{{ end }}

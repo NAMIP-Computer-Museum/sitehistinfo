@@ -1,0 +1,65 @@
+# Références citées sous les événements. abrege : forme utilisée dans la chronologie ; variantes : autres graphies rencontrées.
+- groupe: Livres
+  refs:
+  - {abrege: Braban, reference: "Luc de Brabandere, *Calculus*, éd. Pierre Mardaga, 1994"}
+  - {abrege: Bull Saga, variantes: "Bull La Saga", reference: "Patrick de Gmeline, *Bull, la saga de l'informatique franco-européenne*, éd. de Venise, 2006 (également document interne, 2007)"}
+  - {abrege: Gardner, reference: "*Histoire des machines logiques*"}
+  - {abrege: HUC, reference: "*Histoire universelle des chiffres*, Robert Laffont, 1994"}
+  - {abrege: Lars Eide, variantes: "Lars Heide", reference: "*Punched-Card Systems and the Early Information Explosion 1880-1945*, The Johns Hopkins University Press, Baltimore, 2009"}
+  - {abrege: SIE, reference: "*Histoire d'entreprises, Siemens*, éd. Institute, Paris, 1990"}
+  - {abrege: VdP, reference: "D. Van der Plassche, *La Grande Trappe*, Comp Press, 1995"}
+  - {abrege: "", reference: "Michael R. Williams, *A History of Computing Technology*, Prentice-Hall, Englewood Cliffs, NJ, 1985 (ISBN 0-13-389917-9)"}
+- groupe: Publications de Bull
+  refs:
+  - {abrege: 15 ans DPS7, reference: "*15 ans de Bull DPS7*, édité par Méthode et Informatique"}
+  - {abrege: BGE Flash, reference: "*BGE Flash*, magazine d'informations commerciales (classé avec les notes de service)"}
+  - {abrege: Bullinfo, reference: "*Bull Information*"}
+  - {abrege: CBull, reference: "Revue *Courrier Bull*"}
+  - {abrege: Contact, reference: "Publication du personnel de Bull Belux"}
+  - {abrege: dépl F. Bull, reference: "Dépliant au format A3 sur F. Bull"}
+  - {abrege: H et Org, reference: "*Hommes et Organisation*, revue émise par la direction générale du groupe Bull"}
+  - {abrege: HBinfoco, reference: "Bulletin d'informations commerciales, HB Belux"}
+  - {abrege: INFO SBMB, reference: "Quelques bulletins jaunes parus en 1962, 1963 et 1964 (rangés avec les notes de service)"}
+  - {abrege: Itinér, reference: "Brochure *Bull Itinéraire*"}
+  - {abrege: LLB, reference: "*La Lettre Bull* (rangée avec les notes de service) ou *La Libre Belgique*"}
+  - {abrege: MarkFlash, reference: "*Bull Market Flash* (rangé avec les notes de service)"}
+  - {abrege: MemBull, reference: "*Mémoire de Bull*, 01, F8, 26PG, juillet 1985"}
+  - {abrege: Panorama, reference: "*Panorama*, direction de l'information et de la communication de Bull (rangé avec les notes de service)"}
+  - {abrege: Prod News, reference: "*Product News*, CII HB (rangé avec les notes de service)"}
+  - {abrege: Scope, reference: "*SCOPE*, BGE Suisse communication"}
+  - {abrege: Sysinfo, reference: "Bull, *Système d'Informatique Magazine*"}
+- groupe: Notes internes de Bull Belgique-Luxembourg
+  refs:
+  - {abrege: ACT3, reference: "Actualités classe 3 (classé avec les notes de service)"}
+  - {abrege: AP, reference: "Alex Pousseur, introduction à la direction commerciale, Bull B"}
+  - {abrege: NCE, reference: "Note Conseil Entreprise belge"}
+  - {abrege: NDA, reference: "Note de la direction administrative"}
+  - {abrege: NDC, reference: "Note de la direction commerciale"}
+  - {abrege: NDG, reference: "Note de la direction générale"}
+  - {abrege: NDRH, reference: "Note de la direction des ressources humaines"}
+  - {abrege: NDT, reference: "Note de la direction technique"}
+  - {abrege: NPR, reference: "Note de la direction Public Relations"}
+  - {abrege: NSE, reference: "Note du service entretien"}
+- groupe: Fédération des Équipes Bull et témoignages
+  refs:
+  - {abrege: C des E, reference: "*Chronologie des événements* (FEB)"}
+  - {abrege: feb, reference: "Chronologie établie par la FEB"}
+  - {abrege: H de S, reference: "*Histoires de systèmes* (FEB)"}
+  - {abrege: FTh, reference: "François Thys : planning d'installation du time-sharing belge"}
+  - {abrege: GN, reference: "Gilbert Natan, auteur du site"}
+  - {abrege: Logé, reference: "Yves Logé : approche temps réel"}
+  - {abrege: Michel Elie, reference: "Témoignage de Michel Elie, ex-Bull (classement « histoire Data Process »)"}
+- groupe: IBM
+  refs:
+  - {abrege: IBM, reference: "Jacques Vernay, *Chroniques de la Compagnie IBM France*, 1988 (prêté par John Rickard)"}
+  - {abrege: IBM B50, reference: "Brochure des 50 ans d'IBM Belgique"}
+  - {abrege: IBM T, variantes: IBMT, reference: "*IBM, a Special Company*, septembre 1989"}
+- groupe: Presse, encyclopédies et sites
+  refs:
+  - {abrege: 01 Inform, reference: "*01 Informatique* (rangé dans le dossier Mini 6, article sur le DPS 6)"}
+  - {abrege: BG, reference: "Bill Gates"}
+  - {abrege: Encarta, reference: "Encyclopédie Microsoft Encarta"}
+  - {abrege: Guilliers, reference: "www.citeweb.net/guillers/his_info/_index.html (consulté en mai 1999)"}
+  - {abrege: Ken Polsson, variantes: "Ken Polssen, Ken Poisson", reference: "http://www.islandnet.com/~kpolsson/comphist/"}
+  - {abrege: "LLE 11/7/98", reference: "Article de *La Libre Entreprise* sur Marc Lassus"}
+  - {abrege: Mark Brader, variantes: "Marc Brader", reference: "[A Chronology of Digital Computing Machines](http://www.davros.org/misc/chronology.html) (consulté en octobre 2000)"}

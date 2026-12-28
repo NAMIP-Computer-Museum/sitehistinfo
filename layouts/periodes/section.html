@@ -1,0 +1,2 @@
+{{ define "main" }}<h1>{{ .Title }}</h1><ol class="periodes">{{ range .RegularPages.ByWeight }}
+<li><a href="{{ .RelPermalink }}"><span>{{ .Params.dates }}</span><b>{{ .Title }}</b><small>{{ len (index hugo.Data.evenements (printf "p%d" (int .Params.numero))) }} événements</small></a></li>{{ end }}</ol>{{ end }}

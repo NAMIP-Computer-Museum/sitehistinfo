@@ -1,0 +1,8 @@
+# Noms successifs de Bull. Dates reprises des evenements de la chronologie (champ evenement) ; a valider.
+- {debut: "1931", nom: H.W. Egli-Bull, note: "Premières tabulatrices commercialisées.", evenement: e0082}
+- {debut: "1933", nom: Compagnie des Machines Bull, note: "Naissance de la société française.", evenement: e0090}
+- {debut: "1964", nom: Bull-GE, note: "Rachat par General Electric.", evenement: e0249}
+- {debut: "1970", nom: Honeywell-Bull, note: "Honeywell prend le contrôle de l'informatique de GE.", evenement: e0297}
+- {debut: "1975-1976", nom: CII-Honeywell-Bull, note: "Fusion avec la CII. La chronologie la cite en 1975 et en 1976.", evenement: e0358}
+- {debut: "1983", nom: Bull, note: "Nationalisation en 1982, puis fusion avec SEMS, Transac et R2E.", evenement: e0409}
+- {debut: "2014", nom: "Bull, marque d'Atos", note: "Rachat par Atos.", evenement: e0710}

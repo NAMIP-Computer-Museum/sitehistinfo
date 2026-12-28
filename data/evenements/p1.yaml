@@ -1,0 +1,824 @@
+# Evenements de la chronologie. C'est la version de reference : corrigez directement ici.
+# date : telle qu'affichee ; annee : nombre, sert au classement.
+# texte et source : Markdown (**gras**, [lien](adresse)).
+# constructeurs, lieux, themes : etiquettes. Les themes ont ete proposes par mots-cles et sont a relire.
+
+- id: e0001
+  date: '- 6000 ?'
+  annee: -6000
+  texte: Traces de **l'écriture de nombres et de calculs élémentaires** dans la civilisation sumérienne et Mayas.
+    Viennent ensuite des traces plus proches dans les civilisations chinoises et égyptiennes.
+  nature: technique
+
+- id: e0002
+  date: -3000 ?
+  annee: -3000
+  texte: Premiers **bouliers compteurs** en Chine.
+  nature: technique
+
+- id: e0003
+  date: 200?
+  annee: 200
+  texte: Restes d'**abaques de calcul** trouvées dans la civilisation romaine.
+  nature: technique
+
+- id: e0004
+  date: 820 ?
+  annee: 820
+  texte: Abdallah Muh ibn Musa Al Khwarizmi établit le raisonnement logique que la Comtesse Ada Byron nommera **"Algorithme"**
+  nature: technique
+  themes:
+  - Logiciels et langages
+  source: BullInfo n° 7
+
+- id: e0005
+  date: '1623'
+  annee: 1623
+  texte: W. **Schickard**, mathématicien et cartographe allemand crée la première machine à calculer mécanique ,
+    ainsi que d'autres instruments pour la cartographie et l'astronomie.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Encycl. Britanica
+
+- id: e0006
+  date: '1628'
+  annee: 1628
+  texte: '**William Oughtred**, mathématicien anglais, invente la règle à calcul linéaire ou circulaire. Cette paternité
+    est contestée : Richard Delamain en publie une description en 1629, mais aurait pu copier Oughtred.'
+  nature: machine
+
+- id: e0007
+  date: '1642'
+  annee: 1642
+  texte: La **Pascaline**, machine à calculer (add, soustr), inventée par Blaise Pascal
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Encarta
+
+- id: e0008
+  date: '1694'
+  annee: 1694
+  texte: Machine à cylindre de **Leibniz**, elle fait la multiplication en "mémorisant" le multiplicande" Le cylindre
+    de Leibniz va se retrouver sous différentes variantes dans les machines des générations suivantes.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Braban.
+
+- id: e0009
+  date: '1728'
+  annee: 1728
+  texte: Le mécanicien français **FALCON** invente un métier à tisser à programme à cartes perforées. (en 1804,
+    Jacquard en fera l'industrialisation)
+  nature: technique
+  themes:
+  - Cartes et mécanographie
+  source: BullInfo n° 7
+
+- id: e0010
+  date: '1739'
+  annee: 1739
+  texte: Véritable ancêtre des robots, l'automate "canard digérateur" de Jacques de Vaucranson est présenté en public.
+    Plus tard, le même Vaucranson sera à la base de la réalisation d'un métier à Tisser. Ce canard eut un énorme
+    succès et fut l'objet de commentaires nombreux sur son fonctionnement. On a perdu sa trace.vers 1811.
+  nature: machine
+  themes:
+  - Intelligence artificielle
+  source: '[Canard de Vaucanson — Wikipédia (wikipedia.org)](https://fr.wikipedia.org/wiki/Canard_de_Vaucanson)'
+
+- id: e0011
+  date: '1780'
+  annee: 1780
+  texte: L'américain Benjamin Franklin découvre le courant électrique (fameuse expérience du cerf-volant), jusque
+    là uniquement étudiée dans son aspect "statique"
+  nature: technique
+  source: Encarta
+
+- id: e0012
+  date: '1804'
+  annee: 1804
+  texte: J.M. **Jacquard**, inventeur français, débute la fabrication des métiers à tisser automatiques à programme
+    sur cartes perforées
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Encarta
+
+- id: e0013
+  date: '1822'
+  annee: 1822
+  texte: '**Arithmomètre** de Thomas de Colmar, première additionneuse commercialisée (1500 ex !)'
+  nature: machine
+  source: Braban.
+
+- id: e0014
+  date: '1829'
+  annee: 1829
+  texte: 'Le **code** mis au point par Louis **Braille** pour les aveugles est diffusé. Intéressant : 6 points pour
+    représenter 64 caractères. C''est le premier codage de ce type, préfigurant celui adopté dans les premiers ordinateurs.'
+  themes:
+  - Ordinateurs et calculateurs
+  source: Histoire de Louis Braille
+
+- id: e0015
+  date: '1833'
+  annee: 1833
+  texte: Michael **Faraday** observe la variation de la résistance électrique de certains métaux en fonction de
+    la température.
+  nature: technique
+  source: SIE
+
+- id: e0016
+  date: '1837'
+  annee: 1837
+  texte: Samuel F.B. **Morse** (US) et simultanément Sir Charles Wheatstone (GB) inventent le **principe du télégraphe**.
+    Morse définit son fameux code basé sur des impulsions de courte et longue durée Premier pas vers la codification
+    mécanique des textes
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  source: encarta
+
+- id: e0017
+  date: '1837'
+  annee: 1837
+  texte: Machine analytique de **Charles Babbage**, aidé de la Comtesse Ada. [+**infos**](/machines/machine-de-babbage/)
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: FEB Actualités n°33 (2,1)
+
+- id: e0018
+  date: '1847'
+  annee: 1847
+  texte: Parution du premier livre de **logique algébrique** de l'irlandais **G. Boole**.
+  nature: technique
+  source: Gardner
+
+- id: e0019
+  date: 1847 oct
+  annee: 1847
+  texte: Werner **Siemens** et Johann Georg **Halske** fondent un atelier de fabrication de télégraphes et autres
+    appareils électromécanique. Début d'une grande aventure industrielle. !
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  - Entreprises
+  source: SIE
+
+- id: e0020
+  date: '1869'
+  annee: 1869
+  texte: '"**Piano" logique** de S. Jevons, basé sur la log. algébrique de Boole. (UK) L''appareil était une forme
+    primitive de machine à carte perforée et comportait un clavier.'
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: M. Gardner
+
+- id: e0021
+  date: '1869'
+  annee: 1869
+  texte: Invention de la **dynamo** par le belge Zenobe Gramme
+  lieux:
+  - Belgique
+  nature: machine
+  source: Enc Britanica
+
+- id: e0022
+  date: '1873'
+  annee: 1873
+  texte: Lors d'une expo de machines produites par Gramme, découverte que la dynamo peut fonctionner comme moteur.
+    Tout est en place pour le calcul électromécanique !
+  nature: technique
+  source: Enc. Britanica
+
+- id: e0023
+  date: '1873'
+  annee: 1873
+  texte: Willoughby Smith (UK) met en évidence la variation de la résistance du **sélénium** en fonction de l'intensité
+    lumineuse.
+  nature: technique
+  source: SIE
+
+- id: e0024
+  date: '1873'
+  annee: 1873
+  texte: 'Première machine à écrire de type "classique" commercialisée : la Remington Model I. C''était un perfectionnement
+    de la MAE du français Scholes.'
+  nature: technique
+  themes:
+  - Ordinateurs et calculateurs
+  source: www.gralon.net/articles/
+
+- id: e0025
+  date: '1874'
+  annee: 1874
+  texte: Emile **Baudot**, employé à l'Administration française, met au point un télégraphe avec clavier 5 touches
+    et code approprié. (origine du code du même nom ) et du terme " Baud" = nbre de bits/sec )
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: SIE
+
+- id: e0026
+  date: '1876'
+  annee: 1876
+  texte: A. Graham Bell avec Thomas Watson réussissent la première expérience de **transmission téléphonique**.
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  source: encarta
+
+- id: e0027
+  date: '1877'
+  annee: 1877
+  texte: Création de la **Bell Telephon** Company
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  - Entreprises
+  source: Encarta
+
+- id: e0028
+  date: '1884'
+  annee: 1884
+  texte: brevet de **la Machine à Statistique de H. Hollerith**, à cartes perforées
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: Itinér
+
+- id: e0029
+  date: '1884'
+  annee: 1884
+  texte: J. H. Patterson fonde la National Cash Register Company (future **NCR)**. Première machine mécanique de
+    caisse
+  nature: machine
+  themes:
+  - Entreprises
+  source: '[www.ncr.com](http://www.ncr.com) ../history'
+
+- id: e0030
+  date: '1886'
+  annee: 1886
+  texte: Fondation par W.S. **Burroughs** de la société qui porte son nom pour exploiter ses brevets, dont la première
+    additionneuse à touche avec imprimante
+  nature: technique
+  themes:
+  - Entreprises
+  source: Larousse
+
+- id: e0031
+  date: '1896'
+  annee: 1896
+  texte: Hermann Hollerith réalise la **première trieuse de cartes perforées**
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com)'
+
+- id: e0032
+  date: '1887'
+  annee: 1887
+  texte: Le premier **comptomètre**, conçu par Dorr E. Felt commercialisé par a Felt & Tarrant Cy de Chicago. C'est
+    aussi la première machine à calculer avec des touches à enfoncer.
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: Braban
+
+- id: e0033
+  date: '1887'
+  annee: 1887
+  texte: Machine de **Léon Bollée**, construite en plusieurs ex. contenait un système pour mémoriser les tables
+    de multi ! Utilisait principe tables de Pythagore.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Braban
+
+- id: e0034
+  date: '1889'
+  annee: 1889
+  texte: l'International Time Recording Co introduit **l'horodateur**
+  nature: machine
+  source: IBM
+
+- id: e0035
+  date: '1890'
+  annee: 1890
+  texte: Hermann Hollerith a réalisé la **machine à statistique basée sur la carte perforée**, elle sert pour dépouiller
+    le recensement de 1890 aux U.S. La lecture de la carte se fait par contacts électriques au mercure.
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: Braban Lars Eide p24
+
+- id: e0036
+  date: '1890'
+  annee: 1890
+  texte: En Autriche, T.H. Schäffler construit des reproductions sous licence de la machine à statistique de Hollerith.
+    C'est lui qui y ajoute le tableau de connexion. Hollerith adoptera cette inovation en 1895. Mais en 1896, Schäffler
+    revend sa compagnie.
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: Lars Eide p131
+
+- id: e0037
+  date: '1897'
+  annee: 1897
+  texte: Hollerith crée la "**Tabulating Machines Co**"(TMC) dont il détient 50.2 % des parts.
+  constructeurs:
+  - TMC
+  themes:
+  - Cartes et mécanographie
+  source: Lars Eide
+
+- id: e0038
+  date: '1897'
+  annee: 1897
+  texte: Guglielmo Marconi réussit une **transmission sans fil** de 13 km, dans sud Angleterre
+  nature: technique
+  source: SIE
+
+- id: e0039
+  date: '1897'
+  annee: 1897
+  texte: 'Nouveau système à **cartes de Hollerith** pour le calcul du fret des chemins de fer : Poinçonneuse de
+    carte plus fiable, tabulatrice avec tablleau programme , 4 compteurs pour additions et une trieuse horizontale
+    à 210 cartes / min.'
+  constructeurs:
+  - TMC
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Eide p47
+
+- id: e0040
+  date: '1889'
+  annee: 1889
+  texte: La machine **Hollerith** de TMC est présentée à l'exposition universelle de Paris. Elle y obtient la médaille
+    d'or et se fait connaitre en Europe. Des brevets en avaient déjà été déposés dans les grands pays européens.
+  constructeurs:
+  - TMC
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Eide
+
+- id: e0041
+  date: '1900'
+  annee: 1900
+  texte: Le début du siècle voit la diffusion des systèmes d'impression automatique des adresses. Par exemple le
+    système "**adressographes**" basé sur des cartes métalliques rangées dans des armoires durera encore jusque
+    dans les années 1960.
+  nature: machine
+  themes:
+  - Entreprises
+  source: GN
+
+- id: e0042
+  date: '1901'
+  annee: 1901
+  texte: Lucien March invente le **classi-compteur** qui servira aux rescencements français de 1901 à 1930.
+  nature: machine
+  source: Lars Eide p134
+
+- id: e0043
+  date: '1902'
+  annee: 1902
+  texte: Premières **machines analogiques** mécaniques (pour la résolution d' équations)
+  nature: machine
+  source: Encarta
+
+- id: e0044
+  date: '1902'
+  annee: 1902
+  texte: Système de **John K. Gore** constitué d'une trieuse de cartes perforées pour les statistiques des assurances.
+    La carte de Gore , plus petite que celle de Hollerith, n'a que 90 positions.
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Eide p44
+
+- id: e0045
+  date: '1906'
+  annee: 1906
+  texte: Inventée par **de Forrest** à partir de la diode à tube , la **triode** va permettre l'essor de l'électronique
+    et plus tard du calcul électronique.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Wikipedia
+
+- id: e0046
+  date: '1907'
+  annee: 1907
+  texte: '**John Royden Pïerce** innove en proposant des cartes adaptées à chaque application. Cela imposera évidemment
+    des machines aux mesures de chacune des cartes. Il aura un certain succès auprès de moyennes entreprises. La
+    même année, Hollerith définit la **carte perforée 45** colonne qui deviendra un standard jusqu''en 1928. John
+    rejoindra TMC en 1918 en lui revendant ses brevets.'
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Eide p97
+
+- id: e0047
+  date: '1909'
+  annee: 1909
+  texte: '**Tabulatrice de James L Powers**, avec compteurs imprimants'
+  constructeurs:
+  - Powers
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Itinér
+
+- id: e0048
+  date: 1910 nov
+  annee: 1910
+  texte: '**Création de la Dehomag (Deutche Hollerith Maschinen Gesellschaft mbh)** ,agence de TMC pour l''Allemagne,
+    l''Autriche et la Hongrie. Elle construira sous licence des machines ATM, qui deviendra IBM. Dehomag innovera
+    en développant des améliorations..'
+  constructeurs:
+  - Dehomag
+  themes:
+  - Cartes et mécanographie
+  - Entreprises
+  source: Wikipedia, Lars Eide p146
+
+- id: e0049
+  date: '1911'
+  annee: 1911
+  texte: W. Burroughs crée et commercialise une additionneuse avec mécanisme d'**impression des sous-totaux et totaux**..et
+    peut **faire soustractions**.
+  constructeurs:
+  - Burroughs
+  nature: machine
+  source: Lars Eide
+
+- id: e0050
+  date: '1911'
+  annee: 1911
+  texte: J. L. Powers fonde la **Powers** **Accounting & Tabulating Machines Co ( ATM)** qui concurrence la société
+    TMC d'Hollerith. Utilise la carte perforée d'Hollerith, mais restent en numérique jusqu'en 1943 !
+  constructeurs:
+  - Powers
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Entreprises
+  source: Lars Eide p82
+
+- id: e0051
+  date: '1911'
+  annee: 1911
+  texte: la **British Tabulating Machines Cy ( BMTC)** , inspirée des brevets d'Hollerith, fournir des tabulatrices
+    conçues en Angleterre pour le rescencement. Pour résoudre le problème des mesures anglaises, elles sont équipées
+    de 36 compteurs.
+  constructeurs:
+  - TMC
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Eide p142
+
+- id: e0052
+  date: '1912'
+  annee: 1912
+  texte: Le principe de la **diode** est trouvé par l'américain Lee de Forest, c'est "l'Audion"
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Encarta
+
+- id: e0053
+  date: '1912'
+  annee: 1912
+  texte: Important procès anti-trust fait aux USA contre **NCR** qui détenait près de 90 % du marché des caisses
+    enregistreuses. Ce procès déterminera plus tard une politique commerciale prudente de TMC puis IBM afin d'éviter
+    de prêter le flanc à ce genre de procès.
+  constructeurs:
+  - NCR
+  nature: machine
+  source: Lars Eide p111
+
+- id: e0054
+  date: '1912'
+  annee: 1912
+  texte: '**Siemens et Halske** créent un appareil **télégraphique** rapide (1000 K par min.) avec bande perforée
+    et dispositif de traduction. Cet appareil sera à la base du réseau européen de télégraphe. opérationnel dès
+    1919'
+  constructeurs:
+  - Siemens
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Composants et mémoires
+  - Réseaux et télécoms
+  source: SIE
+
+- id: e0055
+  date: '1913'
+  annee: 1913
+  texte: La **triode** est inventée par l'américain Lee de Forest. Elle sera à la base des systèmes de détection,
+    d'amplification, d'oscillateurs. L'autrichien Robert Von Lieben fait la même découverte, mais n'utilise pas
+    le vide.
+  nature: machine
+  source: Encarta
+
+- id: e0056
+  date: '1914'
+  annee: 1914
+  texte: première tabulatrice avec **Imprimante** chez Powers. Uniquement numérique, comme les machines à calculer
+    dont elle s'inspire.
+  constructeurs:
+  - Powers
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Eide p84
+
+- id: e0057
+  date: '1914'
+  annee: 1914
+  texte: '**Thomas J. Watson** doit quitter NCR où il avait acquis une grande expérience. Il prend la direction
+    de TMC. ,réorganise la vente, le développement et crée un esprit d''entreprise. Il oriente aussi TMC vers le
+    marché comptable. En 1921, Watson aura entièrement changé le profil de TMC, devenu **Tabulating Recording Compan**y
+    dès 1914.'
+  constructeurs:
+  - TMC
+  nature: machine
+  themes:
+  - Entreprises
+  source: Lars Eide p111,112
+
+- id: e0058
+  date: '1915'
+  annee: 1915
+  texte: 'Powers crée une filiale aux U K : Accounting Tabulating Machine Cy of G. B. (**ATMC)**'
+  constructeurs:
+  - Powers
+  themes:
+  - Entreprises
+  source: Lars Eide p143
+
+- id: e0059
+  date: '1915'
+  annee: 1915
+  texte: Premier **calculateur analogique**
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Itinér
+
+- id: e0060
+  date: '1916'
+  annee: 1916
+  texte: '**Powers A M C** présente 3 innovations importantes pour ses tabulatrices : **tableau de connexion interchangeable**
+    par type de tâche, **imprimante** numérique, **lecture mécanique** des cartes par "pins", ce qui, pour l''époque,
+    est bien plus fiable que la lecture électrique de Hollerith.'
+  constructeurs:
+  - Powers
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Eide p85
+
+- id: e0061
+  date: '1916'
+  annee: 1916
+  texte: '**Powers A M C** présente un nouveau concept pour sa **poinçonneuse** de cartes. Assistée électriquement,,
+    elle retera la meilleure du marché jusqu''en 1926.'
+  constructeurs:
+  - Powers
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Eide p87
+
+- id: e0062
+  date: '1917'
+  annee: 1917
+  texte: TMC, future IBM, développe une **imprimante à barre** pour ses tabulatrices. Cette technologie sera ensuite
+    développée sur ses futurs produits.
+  constructeurs:
+  - TMC
+  themes:
+  - Cartes et mécanographie
+  source: Lars Eide p113
+
+- id: e0063
+  date: '1918'
+  annee: 1918
+  texte: '**Enigma**, machine à crypter à base de cylindres est inventée et développée par l''ingénieur en électricité
+    allemand [Arthur Scherbius](http://fr.wikipedia.org/wiki/Arthur_Scherbius) .'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Sécurité et chiffrement
+  source: Wikipedia
+
+- id: e0064
+  date: '1919'
+  annee: 1919
+  texte: En Norvège, **Frederik R. Bull** propose à sa compagnie d'assurance de fabriquer une machine à statistique,
+    au lieu d'acheter celle de Hollerith, fort chère
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: Membull
+
+- id: e0065
+  date: '1920'
+  annee: 1920
+  texte: GE réalise un **calculateur analogique** simulant les courts-circuits dans un réseau
+  constructeurs:
+  - GE
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Réseaux et télécoms
+  source: CBull n°59
+
+- id: e0066
+  date: '1921'
+  annee: 1921
+  texte: '**Machine à statistiques** de Frederik Rosing **Bull**, avec sélecteur de cartes. - [**photo**](/machines/machine-a-statistique/)'
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Itinér (2,4)
+
+- id: e0067
+  date: '1921'
+  annee: 1921
+  texte: TMC (future IBM) introduit sa tabulatrice avec impression des chiffres au moyen de barres verticales. Système
+    imaginé par Clair Lake, ingénieur de la Cie. Cette tabulatrice restera au catalogue jusqu'en 1940.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Heide p115
+
+- id: e0068
+  date: 1922 ?
+  annee: 1922
+  texte: '**Machine à statistiques** de la société **Kamatec** créée par Jan Stuivenberg en Hollande.'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Lars Heide
+
+- id: e0069
+  date: '1923'
+  annee: 1923
+  texte: '**Enigma** est commercialisée par son inventeur. L''armée allemande s''y intéressera vite et cette machine,
+    qui passera de 3 à 5 cylindres, sera déterminante dans la guerre 1940-45.'
+  nature: machine
+  source: Wikipedia
+
+- id: e0070
+  date: '1924'
+  annee: 1924
+  texte: '**Trieuse** de cartes perforées Bull à tri vertical 200 cartes/min [**photo**](/machines/trieuse-verticale/)'
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: CBull fev 55 (2,2)
+
+- id: e0071
+  date: 1924 fev
+  annee: 1924
+  texte: C.T.R prend le nom d' **IBM** !
+  constructeurs:
+  - IBM
+  source: feb
+
+- id: e0072
+  date: '1925'
+  annee: 1925
+  texte: Système **d'impression alphanumérique** de James Powers
+  constructeurs:
+  - Powers
+  nature: machine
+  source: IBMT
+
+- id: e0073
+  date: '1925'
+  annee: 1925
+  texte: Vannevar Bush, prof et chercheur au MIT construit un puissant **calculateur analogique** pour résoudre
+    des problm math. complexes.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Encarta
+
+- id: e0074
+  date: '1927'
+  annee: 1927
+  texte: Fusion de Reminton Typewriter Cy, Dalton Adding Machine Co et Rank Kardex Library Bureau pour former **Remington
+    Rand Inc**. Cette dernière absorbe la Powers Accounting Machine Cy qui devient sa division "Powers Accounting
+    Machine"
+  constructeurs:
+  - Remington
+  nature: machine
+  themes:
+  - Entreprises
+  source: Lars Heide p89
+
+- id: e0075
+  date: '1928'
+  annee: 1928
+  texte: IBM dépose le brevet de la **carte perforée à 80 colonnes** et trous rectangulaires qui remplace la carte
+    45 colonnes à trous ronds. [photo](/machines/cartes-perforees/) avec cettenouvelle carte, IBM propose une reproductrice
+    de cartes ancien format 48 col vers nouveau format 80 col.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Heide p120
+
+- id: e0076
+  date: '1928'
+  annee: 1928
+  texte: La tabulatrice IBM peut être équipée d'un dispositif de soustraction par calcul du complément; (voir chapitre
+    technologie)
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Heide p120
+
+- id: e0077
+  date: '1928'
+  annee: 1928
+  texte: La société suisse H.W. Egli commence à fabriquer les machines sous **brevet Bull**
+  constructeurs:
+  - Bull
+  source: Membull
+
+- id: e0078
+  date: '1929'
+  annee: 1929
+  texte: A. Knutsen conçoit la **trieuse de cartes horizontale [photo](/machines/trieuse-e12/)**
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: feb, (2,3)
+
+- id: e0079
+  date: '1929'
+  annee: 1929
+  texte: 'IBM peut enfin présenter une poinçonneuse de carte équivalente à celle de Powers : alimentation, perforation,
+    éjection de la carte électriquement.'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Lars Heide p114
+
+- id: e0080
+  date: '1930'
+  annee: 1930
+  texte: IBM rachète l'invention de la Donat Bank (Allemagne) qui consistait au départ à remplacer 10 chiffres par
+    10 lettres imprimables par la tabulatrice. Portée ensuite à 12 lettres, cela suffisait pour réaliser des factures
+    internes aux sociétés.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Entreprises
+  source: Lars Heide p122
+
+- id: e0081
+  date: 1930 nov
+  annee: 1930
+  texte: Premier brevet USA pour la lecture optique de codes à barres. Seront d'usage uniquement aux chemins de
+    fer jusqu'à l'invention du code EPC en 1974..
+  nature: machine
+  source: wikipedia

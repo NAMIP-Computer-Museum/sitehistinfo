@@ -1,0 +1,5 @@
+{{ define "main" }}{{ $evs := slice }}{{ $c := .Params.constructeur }}
+{{ range hugo.Data.evenements }}{{ range . }}{{ if in (.constructeurs | default slice) $c }}{{ $evs = $evs | append . }}{{ end }}{{ end }}{{ end }}
+{{ $m := slice }}{{ range (site.GetPage "/machines").RegularPages }}{{ if in (.Params.constructeurs | default slice) $c }}{{ $m = $m | append . }}{{ end }}{{ end }}
+<p class="fil"><a href="{{ "constructeurs/" | relURL }}">Constructeurs</a></p><h1>{{ .Title }}</h1><p class="chapo">{{ len $evs }} événements dans la chronologie{{ with $m }}, {{ len . }} fiche{{ if gt (len .) 1 }}s{{ end }} machine{{ end }}.</p>
+{{ partial "frise.html" (dict "evs" $evs "machines" $m "filtres" false) }}{{ end }}

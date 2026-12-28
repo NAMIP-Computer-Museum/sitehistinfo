@@ -1,0 +1,3 @@
+{{- $be := in (.Params.lieux | default slice) "Belgique" }}{{ $bull := in (.Params.constructeurs | default slice) "Bull" -}}
+<li class="mach{{ if $bull }} bull{{ end }}" data-vue="{{ if $bull }}bull {{ end }}{{ if $be }}belgique{{ end }}" data-themes="{{ index hugo.Data.types_themes .Params.type_machine }}">
+<a href="{{ .RelPermalink }}">{{ partial "vignette.html" (dict "p" . "t" "fill 220x165 webp") }}<span><small>Fiche machine, {{ .Params.type_machine | lower }}</small><b>{{ .Title }}</b></span></a></li>

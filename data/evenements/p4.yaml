@@ -1,0 +1,949 @@
+# Evenements de la chronologie. C'est la version de reference : corrigez directement ici.
+# date : telle qu'affichee ; annee : nombre, sert au classement.
+# texte et source : Markdown (**gras**, [lien](adresse)).
+# constructeurs, lieux, themes : etiquettes. Les themes ont ete proposes par mots-cles et sont a relire.
+
+- id: e0377
+  date: '1979'
+  annee: 1979
+  texte: Premiers magasins de micro-informatique en Europe. Un micro coûtait entre 1.400 et 7.000 $
+  nature: machine
+  source: Article dans Contact n°66
+
+- id: e0378
+  date: '1979'
+  annee: 1979
+  texte: En URSS, début de la production de l'ordinateur transportable **A-30**, destiné aux systèmes de vol ou
+    militaires. Il est le premier d'une série qui comprendra les A-40 et A-50 (1986).
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[http://www.computer-museum.ru/english/m2.htm](http://www.computer-museum.ru/english/m2.htm)'
+
+- id: e0379
+  date: 1979 jan
+  annee: 1979
+  texte: 'IBM annonce les **43XX** (Serie "E" ou Serie 4300) Technologie : chips de 64 K multicouches.'
+  constructeurs:
+  - IBM
+  nature: machine
+  source: Prod News 5/3/80 IBM B50
+
+- id: e0380
+  date: 1979 mars
+  annee: 1979
+  texte: face au **4331**, Bull annonce les 64 DPS 2,4 et 6 .
+  constructeurs:
+  - Bull
+  nature: machine
+  source: Contact n°66
+
+- id: e0381
+  date: 1979 sep
+  annee: 1979
+  texte: '**Motorola** lance le micro-processeur 68000 à 16 bits'
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Ken Polsson
+
+- id: e0382
+  date: 1979 sep
+  annee: 1979
+  texte: 'Annonce des premiers **Bull DPS7: 7/60, 7/70, 7/80 sous GCOS 64E** Disques MSU 0555 de 0,635 Gb'
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Contact n°66
+
+- id: e0383
+  date: 1979 sep
+  annee: 1979
+  texte: Premier salon de la micro-informatique à Bruxelles
+  lieux:
+  - Belgique
+  nature: machine
+  source: Contact n°66
+
+- id: e0384
+  date: 1979 sep
+  annee: 1979
+  texte: 'Premiers distributeurs de billets en Belgique : Bancontact et Mister Cash'
+  lieux:
+  - Belgique
+  nature: machine
+  source: Emission anniversaire 10/09/04
+
+- id: e0385
+  date: '1980'
+  annee: 1980
+  texte: Microsoft achète le syst. exploitation QDOS, le rebaptise **MS-DOS**.
+  nature: machine
+
+- id: e0386
+  date: '1980'
+  annee: 1980
+  texte: Microsoft s'installe à Seattle et décide IBM d'équiper ses premiers PC de **MS-DOS**
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+
+- id: e0387
+  date: '1980'
+  annee: 1980
+  texte: Microsoft s'installe à Seattle et décide IBM d'équiper ses premiers PC de **MS-DOS**
+  themes:
+  - Ordinateurs et calculateurs
+
+- id: e0388
+  date: '1980'
+  annee: 1980
+  texte: John Mac Afee serait le premier à avoir produit un anti-virus. Il fondera sa société quelques années plus
+    tard.
+  themes:
+  - Sécurité et chiffrement
+  source: GN
+
+- id: e0389
+  date: '1980'
+  annee: 1980
+  texte: '**Lotus 1-2-3** s''est imposé comme tableur de référence. Mais il y en a bien d''autres. Bill Gates présente
+    **Multiplan** sur DOS et quelques autres OS.'
+  themes:
+  - Logiciels et langages
+  source: Ignatz Schels "Formules etFonctions d'Excel" Pearson Educ. 2007MIT review M6, may 2011
+
+- id: e0390
+  date: '1980'
+  annee: 1980
+  texte: Premiers terminaux à usage de **reconnaissance biométrique**. Au départ, empreintes digitales.
+  nature: technique
+  source: GN
+
+- id: e0391
+  date: '1980'
+  annee: 1980
+  texte: Sony introduit la disquette 3" 1/2
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: '[www.accurite.com/FloppyPrimer.html](http://www.accurite.com/FloppyPrimer.html)'
+
+- id: e0392
+  date: '1980'
+  annee: 1980
+  texte: Gould Cy rachète SEL.
+  nature: machine
+  themes:
+  - Entreprises
+  source: '[www.rogtronics.net](http://www.accurite.com/FloppyPrimer.html)'
+
+- id: e0393
+  date: '1980'
+  annee: 1980
+  texte: Digital Equipment Company, DEC, devient le second constructeur informatique après IBM. Position qu'il maintiendra
+    une dizaine d'année.
+  constructeurs:
+  - DEC
+  source: '[http://en.wikipedia.org/wiki/Digital\_Equipment\_Corporation](http://en.wikipedia.org/wiki/Digital_Equipment_Corporation)'
+
+- id: e0394
+  date: 1980 jan
+  annee: 1980
+  texte: Siemens annone la serie **7500** sous **BS 2000**, face à la série E d'IBM.
+  nature: machine
+  source: Market Flash n° 148
+
+- id: e0395
+  date: '1981'
+  annee: 1981
+  texte: Invention chez Philips et Sony du **CD (Compact Disc)**. D'abord limité au monde de l'audio, il sera appelé
+    à jouer un grand rôle en tant que mémoire informatique.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: GN
+
+- id: e0396
+  date: '1981'
+  annee: 1981
+  texte: Commercialisation du micro-ordinateur **Commodore**
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: musée arts métiers
+
+- id: e0397
+  date: '1981'
+  annee: 1981
+  texte: Commercialisation de l' **Osborne 1, considéré** comme le premier ordinateur "transportable". Il n'avait
+    pas de batteries et pesait 11 kg. processeur 4 Mhz.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: '[www.matbe.com/actualites](http://www.matbe.com/actualites)'
+
+- id: e0398
+  date: '1981'
+  annee: 1981
+  texte: '**Sony** lance le **Mavica** (Magnetic Video Camera). Premier **appareil photo numérique** ! il stocke
+    les photos numériquement sur une mini-disquette d''une capacité de cinquante photos. Avec des accessoires supplémentaires,
+    il est possible de visualiser les photographies sur un téléviseur, les imprimer ou les envoyer par le réseau
+    téléphonique, sans possibilité de retouche'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Réseaux et télécoms
+  source: '[www.wikipedia.fr](http://www.wikipedia.fr)'
+
+- id: e0399
+  date: 1981 aout
+  annee: 1981
+  texte: Lancement de **IBM PC ( IBM 5150)** (inexplicablement associé dans sa pub avec Charlot) processeur Intel
+    8088, 4,77Mhz, 64 K de Ram Le choix **MS-Dos** en fera un standard de fait en matière d'OS pour PC.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm)'
+
+- id: e0400
+  date: 1981 dec
+  annee: 1981
+  texte: John Walker résume le projer d'un software pour la conception d'objets industriels. Ce sera **Autocad**
+    de **AutoDesk**.
+  source: '[http://www.fourmilab.ch/autofile/www/tableofcontents2\_117.html](http://www.fourmilab.ch/autofile/www/tableofcontents2_117.html)'
+
+- id: e0401
+  date: '1982'
+  annee: 1982
+  texte: Création par William Joy de **Sun** Microsystems, avec une première station de travail incluant le protocole
+    TCP/IP
+  constructeurs:
+  - Sun
+  source: '[http://www.sun.com](http://www.sun.com)'
+
+- id: e0402
+  date: '1982'
+  annee: 1982
+  texte: Honeywell annonce le DPS 88 destiné à remplacer la série DPS 66. mais sa performance s'avérera trop faible
+    face à la concurrence, ce qui poussera Bull à négocier avec NEC un autre support pour GCOS 8.
+  constructeurs:
+  - Bull
+  themes:
+  - Cartes et mécanographie
+  source: '[http://febcm.club.fr/english/gecos\_to\_gecos8\_part\_3.htm](http://febcm.club.fr/english/gecos_to_gecos8_part_3.htm).'
+
+- id: e0403
+  date: '1982'
+  annee: 1982
+  texte: France Telecom et quelques autres opérateurs commencent à travailler sur le **projet GSM**. Ils ignorent
+    le succès promis au GSM 15 ans après !
+  themes:
+  - Réseaux et télécoms
+  source: B. Ghillebaert LLB 23/02/2002
+
+- id: e0404
+  date: '1982'
+  annee: 1982
+  texte: ': la European Conference of Postal and Telecommunications Administrations (CEPT) crée un commité special
+    consacré à définir des normes européennes en matière de téléphonie mobile. (**GSM**) On peut faire aussi coincider
+    cette année avec l’émission aux US du premier « **SMS** » : « Happy Christmas ».'
+  themes:
+  - Réseaux et télécoms
+  source: '[www.wikipedia.e](http://www.wikipedia.fr)'
+
+- id: e0405
+  date: 1982 fev
+  annee: 1982
+  texte: '**Sun Microsystem** pdémarre avec une première station de travail'
+  constructeurs:
+  - Sun
+
+- id: e0406
+  date: 1982 avrl
+  annee: 1982
+  texte: Nationalisation de **CII-HB** par le gouvernement français. Ceci du au fait que Honeywell veut vendre sa
+    division Information System et Bull se doit de la racheter pour garder GCOS 8.
+  constructeurs:
+  - Bull
+  themes:
+  - Entreprises
+  source: feb
+
+- id: e0407
+  date: 1982 oct
+  annee: 1982
+  texte: Le premier CD de musique est lancé commercialement par Sony et Philips, associés dans ce projet.
+  nature: machine
+  source: wikipedia
+
+- id: e0408
+  date: 1982 déc
+  annee: 1982
+  texte: 'Les studios Walt Disney sortent le premier long métrage avec **images de synthèse** par ordinateur : **TRON**'
+  themes:
+  - Ordinateurs et calculateurs
+  source: 'GN : Contact n°88'
+
+- id: e0409
+  date: '1983'
+  annee: 1983
+  texte: Fusion **CII Honeywell Bull** avec SEMS, TRANSAC (Alcatel), R2E
+  constructeurs:
+  - Bull
+  themes:
+  - Entreprises
+  source: Rapp an.
+
+- id: e0410
+  date: '1983'
+  annee: 1983
+  texte: Microsoft lance son traitement de texte **WORD** et prépare le syst Windows
+  nature: machine
+  themes:
+  - Logiciels et langages
+
+- id: e0411
+  date: '1983'
+  annee: 1983
+  texte: Début des opérations de **Sun Microsystem** **en Europe**. Sun passe accord avec Computervision.
+  constructeurs:
+  - Sun
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[http://www.sun.com](http://www.sun.com)'
+
+- id: e0412
+  date: '1983'
+  annee: 1983
+  texte: '**Packard Bell** est créé aux USA'
+  constructeurs:
+  - Packard Bell
+  source: Zora DALI
+
+- id: e0413
+  date: '1983'
+  annee: 1983
+  texte: 'Commercialisation aux USA du premier téléphone mobile portable : le Dyna-Tech 8000 X de Motorola. Inventé
+    10 ans plus tôt par Martin Cooper de Motorola. Aussi encombrant et pesant qu''un Walkie-Tolkie de l''époque,
+    muni d''un clavier à touches.'
+  constructeurs:
+  - Motorola
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: Très peu d'infos. wikipedia.
+
+- id: e0414
+  date: '1983'
+  annee: 1983
+  texte: Premier réseau de téléphonie portable en France. Mais ATT en avait développé dès 1948 aux USA, pour les
+    autoroutes. Des téléphones attachés aux véhicules existaient à cette époque.
+  themes:
+  - Réseaux et télécoms
+  source: www.wikipedia.org
+
+- id: e0415
+  date: '1983'
+  annee: 1983
+  texte: Paul Mockapetris, à l'université de Southern California met au point le système **d'adressage DNS**. Ce
+    système permet l'adressage des composants d'un réseau d'ordinateurs. En l'occurrence Arpanet. Met il reste à
+    la base du système d'adressage I**nternet** actuel
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  source: MIT tech. review nov 2008
+
+- id: e0416
+  date: '1984'
+  annee: 1984
+  texte: '**Apple-Macintosh**'
+  constructeurs:
+  - Apple
+  nature: machine
+  source: musée arts métiers
+
+- id: e0417
+  date: '1984'
+  annee: 1984
+  texte: '**Michael Dell** fonde sa société, spécialisée dans la vente de P.C.'
+  constructeurs:
+  - Dell
+  nature: machine
+  themes:
+  - Entreprises
+
+- id: e0418
+  date: '1984'
+  annee: 1984
+  texte: H.P. lance sa première **imprimante lazer**. La première d'une longue série !
+  constructeurs:
+  - HP
+  source: GN
+
+- id: e0419
+  date: '1984'
+  annee: 1984
+  texte: '**Sun** licencie le protocole d''échange de fichier en ligne **NFS**'
+  source: '[http://www.sun.com](http://www.sun.com)'
+
+- id: e0420
+  date: '1984'
+  annee: 1984
+  texte: '**Microtek** (Taiwan) introduit le **premier scanner de bureau** à prix abordable. Peu de temps après,
+    il rendra disponible la technique de reconnaissance optique OCR.'
+  nature: machine
+  source: '[www.en.wikipedia.org](http://www.en.wikipedia.org)'
+
+- id: e0421
+  date: '1984'
+  annee: 1984
+  texte: 'Premiers pas dans la "**fabrication additive**" : superposition de surfaces à faible épaisseur, surfaces
+    définies et imprimées par ordinateur.'
+  themes:
+  - Ordinateurs et calculateurs
+
+- id: e0422
+  date: 1984 jan
+  annee: 1984
+  texte: Diffusion du Micro **Bull Micral 90-50** avec Prologue qui en fait un PC multiposte. **Prologue** permettait
+    à une application de tourner directement sous Prologue ou bien sous CP/M 86.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: Dossier 90-50
+
+- id: e0423
+  date: '1985'
+  annee: 1985
+  texte: Commercialisation du **Cray-2**
+  constructeurs:
+  - Cray
+  nature: machine
+  source: musée arts métiers
+
+- id: e0424
+  date: '1985'
+  annee: 1985
+  texte: 'Commercialisation de la première **imprimante pour PC à jet d''encre** : la **Canon BJ-80**. (Bubble Jet
+    qui se renommera Ink Jet.)'
+  constructeurs:
+  - Canon
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Science & Vie n°1042
+
+- id: e0425
+  date: '1985'
+  annee: 1985
+  texte: Bull lance l'imprimante **non-impact** magnétographique MP6050,60,90 (Mathilde respectivement à 50,60 ou
+    90 pages/min)
+  constructeurs:
+  - Bull
+  nature: machine
+  source: Saga de Bull Belfort
+
+- id: e0426
+  date: '1985'
+  annee: 1985
+  texte: La **Chine** débute la fabrication de ses propres microprocesseurs
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: '[www.en.wikipedia.org](http://www.en.wikipedia.org)'
+
+- id: e0427
+  date: '1985'
+  annee: 1985
+  texte: Michael Stonebraker crée la base de données **Postgres** (Post Ingres). Ce nom sera changé en 1996 en Postgre
+    SQL
+  nature: technique
+  themes:
+  - Logiciels et langages
+  source: site de Postgres SQL
+
+- id: e0428
+  date: '1985'
+  annee: 1985
+  texte: Microsoft présente le tableur **Excel 1.0** qui ne vaut pas encore son Multiplan. Mais il convient pour
+    un système d'exploitation graphique.
+  themes:
+  - Logiciels et langages
+  source: Ignatz Schels "Formules etFonctions d'Excel" Pearson Educ. 2007MIT review M6, may 2011
+
+- id: e0429
+  date: '1985'
+  annee: 1985
+  texte: Version standardisée de la procédure de transfert de fichiers en TCP/IP, connue sous le nom **FTP**
+  nature: technique
+  source: '[www.en.wikipedia.org](http://www.en.wikipedia.org)'
+
+- id: e0430
+  date: 1985 fev
+  annee: 1985
+  texte: Annonce du **Bull Micral 30** sous MS-DOS. 30,000 unités seront vendues en 1 an
+  constructeurs:
+  - Bull
+  nature: machine
+  source: LLB n°7
+
+- id: e0431
+  date: 1985 jun
+  annee: 1985
+  texte: Annonce du **Bull DPS 90 (5 modèles)**, sous GCOS 8. S'inscrit dans les systèmes les plus puissants parmi
+    ceux à vocation administrative et technique. Le processeur est d'origine NEC S/1000
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Contact n° 104
+
+- id: e0432
+  date: 1985 aout
+  annee: 1985
+  texte: IBM dans sa "Computer Gallery" crée un **musée** de l'informatique IBM Il sera hélas dispersé quelques
+    années plus tard. Voir à la Maison de la Métalurgfie
+  constructeurs:
+  - IBM
+  themes:
+  - Ordinateurs et calculateurs
+  source: IBM B50
+
+- id: e0433
+  date: 1986 janv
+  annee: 1986
+  texte: Il n'y a encore que 5 compagnies qui ont pris un nom de domaine .com . Parmi elles, DEC, Northrop et Xerox.
+  nature: technique
+  source: whoisd service
+
+- id: e0434
+  date: '1986'
+  annee: 1986
+  texte: Les câbles à fibres optique commencent à remplacer les cables télécom traditionels
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  source: GN
+
+- id: e0435
+  date: '1986'
+  annee: 1986
+  texte: Création de **UNISYS**, fusion de Burroughs et Univac, la division IT de Sperry Corporation
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+
+- id: e0436
+  date: '1986'
+  annee: 1986
+  texte: 'Apparition de ce qui est probablement le premier **virus** connu pour PC : Brain'
+  nature: technique
+  themes:
+  - Ordinateurs et calculateurs
+  - Sécurité et chiffrement
+  source: Technique et Management avril 2001
+
+- id: e0437
+  date: '1986'
+  annee: 1986
+  texte: ZENITH 386 (12) premier micro-ordinateur équipé de mémoire cache (63 ns contre 80 ns à la mémoire conventionnelle)
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+
+- id: e0438
+  date: 1986 fev
+  annee: 1986
+  texte: Annonce du PC **Bull Micral 60**
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: LLB 16
+
+- id: e0439
+  date: 1986 juillet
+  annee: 1986
+  texte: Couronnement de la campagne de communication du groupe Bull, le bateau "**L'Esprit D'Equipe**" gagne le
+    tour du monde à la voile. Son skipper était Lionel Péan.
+  constructeurs:
+  - Bull
+  source: document interne Bull jul 1986.
+
+- id: e0440
+  date: 1986 juillet
+  annee: 1986
+  texte: 'Bull **CP8** conclu un contrat avec Crédit Européen Lux : CP8 sur **cartes Visa**'
+  constructeurs:
+  - Bull
+  lieux:
+  - Belgique
+  nature: machine
+  source: LLB n°21
+
+- id: e0441
+  date: '1987'
+  annee: 1987
+  texte: Création à Ypres (Belgique) de la société **Lernout & Hauspie** spécialisée dans le traitement de la voix
+    et des traductions.
+  lieux:
+  - Belgique
+  source: Le Soir 10/03/2000
+
+- id: e0442
+  date: '1987'
+  annee: 1987
+  texte: Création d'un logiciel de présentation, nommé **PowerPoint** et initialement définit pour Apple. Très vite
+    racheté par Microsoft qui en fera un produit phare de sa suite bureautique. On finira par parler de "PowerPointmania"
+    tellement on usera et abusera de ce logisiel dans les présentations via PC.
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  - Entreprises
+  source: '[www.en.wikipedia.org](http://www.en.wikipedia.org)'
+
+- id: e0443
+  date: '1987'
+  annee: 1987
+  texte: Conception d'une architecture cognitive et symbolique, SOAR, qui permetra la programmation de systèmes
+    experts, précédant ainsi les systèmes d'Intelligence Artificilelle. Né par trois savants à l'Université Carnegie-Melon.
+  themes:
+  - Intelligence artificielle
+  source: '[Soar (architecture cognitive) — Wikipédia (wikipedia.org)](https://fr.wikipedia.org/wiki/Soar_%28architecture_cognitive%29)'
+
+- id: e0444
+  date: 1987 sept
+  annee: 1987
+  texte: Adoption de la norme **GSM par 13 pays européens**. Cela va permettre l'industrialisation massive du tél
+    portable , surtout à partir des années 90.
+  themes:
+  - Réseaux et télécoms
+  source: GN
+
+- id: e0445
+  date: '1987'
+  annee: 1987
+  texte: IBM lance le système d'exploitation multitâche **OS/2** , en collaboration avec Microsoft. Destiné aux
+    PC, en particulier à IBM PS/2, il se pose en concurrent à Windows et Unix. Le IBM PS/2 peut avoir jusque 20
+    MB de RAM et 230 MB sur disque. 1 ou 2 disquettes de3 1/4 " y font leur apparition.
+  constructeurs:
+  - IBM
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Logiciels et langages
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm) et publicité avril 87'
+
+- id: e0446
+  date: '1988'
+  annee: 1988
+  texte: 'Ecriture du premier programme **anti-virus** : il détecte et détruit Brain'
+  themes:
+  - Sécurité et chiffrement
+  source: Technique et Management avril 2001
+
+- id: e0447
+  date: '1988'
+  annee: 1988
+  texte: 'Première imprimante pour PC à jet d''encre et couleurs : Hewlett Packard PenJet'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Science & Vie n°1042
+
+- id: e0448
+  date: 1988 jun
+  annee: 1988
+  texte: IBM annonce le **AS400**, système succédant au Systeme 38
+  constructeurs:
+  - IBM
+  nature: machine
+  source: Wikipedia
+
+- id: e0449
+  date: 1988 jun
+  annee: 1988
+  texte: '**Compaq** s''installe en Belgique'
+  lieux:
+  - Belgique
+
+- id: e0450
+  date: 1988 aout
+  annee: 1988
+  texte: Unisys rachète **Convergent Technologies** , car il commercialise leur système Bull aussi, c'est le Q400.
+    Toutefois les accords passés restent valables
+  nature: machine
+  themes:
+  - Entreprises
+
+- id: e0451
+  date: '1989'
+  annee: 1989
+  texte: 'Chercheur au CERN, Tim Berners-Lee élabore les premiers éléments propres internet : **HTML** (Hypertext
+    Markup Lang. et http (Hypertext Transfer Protocol et **URL** (Universal Resource Locator). +infos'
+  themes:
+  - Réseaux et télécoms
+  source: LLE 19/06/99 et 14 /03/09
+
+- id: e0452
+  date: '1989'
+  annee: 1989
+  texte: '**Sun** introduit la station de travail **SPARC station**. Sun signe des alliances avec les producteurs
+    de logiciel data-base Informix, Ingres, Oracle, Sybase.'
+  nature: machine
+  themes:
+  - Logiciels et langages
+  source: '[http://www.sun.com](http://www.sun.com)'
+
+- id: e0453
+  date: '1989'
+  annee: 1989
+  texte: ZENITH Minisport (10) premier micro-ordinateur réellement portatif format A4, 3.5 cm d'épaisseur, 2.7 kg
+    batterie incluse, 3 h d'autonomie
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[http://perso.club-internet.fr/pboursin/bonus4b/](http://www.sun.com)'
+
+- id: e0454
+  date: '1989'
+  annee: 1989
+  texte: 'Premier **virus** qui se propage rapidement et détruit les données : Dark Avenger'
+  nature: technique
+  themes:
+  - Sécurité et chiffrement
+  source: Technique et Management avril 2001
+
+- id: e0455
+  date: '1989'
+  annee: 1989
+  texte: Création du [European Telecommunications Standards Institute](http://en.wikipedia.org/wiki/European_Telecommunications_Standards_Institute)
+    (ETSI) qui remplace le CEPT. Désormais valable pour toute l’Europe occidentale, le standard en **téléphonie
+    mobile** est régi par cet institut. Une bande se 900 MHz est définie pour le **GSM**.
+  themes:
+  - Composants et mémoires
+  - Réseaux et télécoms
+  - Entreprises
+  source: '[www.wikipedia.e](http://www.wikipedia.e)'
+
+- id: e0456
+  date: 1989 jan
+  annee: 1989
+  texte: Honeywell Bull devient **Bull HN** Inf. System.
+  constructeurs:
+  - Bull
+  source: Rapp an
+
+- id: e0457
+  date: 1989 fev
+  annee: 1989
+  texte: Bull et Olivetti inaugurent l'usine **SIAB** à Cassis. Elle fabriquera des automates bancaires pour les
+    deux constructeurs, jusqu'en 2000, rachetée par Diebold.
+  constructeurs:
+  - Bull
+  themes:
+  - Entreprises
+  source: dossier info 02/90
+
+- id: e0458
+  date: 1989 dec
+  annee: 1989
+  texte: Bull acquiert aux USA **Zenith Electronic Corp**, constructeur de PC spécialisé dans les portables.
+  constructeurs:
+  - Bull
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: NCE fev 90
+
+- id: e0459
+  date: 1989 dec
+  annee: 1989
+  texte: Bull a lancé en Suisse son système **RDBC**, un puissant système équipé d'une base relationnelle. Marque
+    le début de la fin pour les bases de données type IDS 2.
+  constructeurs:
+  - Bull
+  source: Bull Magazine déc 1989
+
+- id: e0460
+  date: 1990 jan
+  annee: 1990
+  texte: 'Début de la grande crise de l''Informatique traditionnelle au niveau mondial Toutes les grandes sociétés
+    licencient et revoient leurs stratégie Causes : forte concurrence sur les **sytèmes ouverts et les P.C**. et
+    les fabricants de "clones" PC vont casser les prix.'
+  themes:
+  - Ordinateurs et calculateurs
+  source: Presse
+
+- id: e0461
+  date: 1990 fev
+  annee: 1990
+  texte: La première version de **Photoshop** (1.0) apparait sur le Macintosh de Apple. Il avait été créé peu avant
+    par les frères Knoll. Il deviendra le produit de référence en matière de traitement des images. Diffusion ultérieure
+    par **Adobe**.
+  themes:
+  - Entreprises
+  source: Visible au Computer Museum USA
+
+- id: e0462
+  date: 1990 fev
+  annee: 1990
+  texte: La première version de Photoshop apparait sur le Macintosh de Apple. Il avait été créé peu avant par les
+    frères Knoll. Il deviendra le produit de référence en matière de traitement des images. Diffusion ultérieure
+    par Adobe.
+  themes:
+  - Entreprises
+  source: wikipedia
+
+- id: e0463
+  date: 1990 mai
+  annee: 1990
+  texte: Microsoft sort la version **Windows 3.0** avec des icônes comme le Mac en avait déjà. Le succès de cette
+    version sera considérable.
+  nature: machine
+  themes:
+  - Logiciels et langages
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm)'
+
+- id: e0464
+  date: 1990 oct
+  annee: 1990
+  texte: Bull lance la gamme **UNIX DPX/2** (Fabrication en Italie)
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Logiciels et langages
+  source: dossier info 02/90
+
+- id: e0465
+  date: 1990 oct
+  annee: 1990
+  texte: Annonce du Bull **DPS 8000** / GCOS 8
+  constructeurs:
+  - Bull
+  nature: machine
+  source: dossier info 02/90
+
+- id: e0466
+  date: '1991'
+  annee: 1991
+  texte: '**Sun Microsystem** installe une filiale en Belgique'
+  lieux:
+  - Belgique
+  themes:
+  - Entreprises
+  source: LLE 16/09/00
+
+- id: e0467
+  date: '1991'
+  annee: 1991
+  texte: Le 19/07, premier test en réel en Belgique de **machines à voter** électroniques. Cantons de Waarschot
+    et Verlaine. Systèmes mis au point par Bull et Philips
+  constructeurs:
+  - Bull
+  lieux:
+  - Belgique
+  source: LLE 28/08/2000
+
+- id: e0468
+  date: '1991'
+  annee: 1991
+  texte: '**Packard Bell**, important constructeur de PC, s''installe en France'
+  themes:
+  - Ordinateurs et calculateurs
+  source: Zora DALI
+
+- id: e0469
+  date: '1991'
+  annee: 1991
+  texte: Premiers réseaux **GSM** en Europe
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: '[www.privateline.com](http://www.privateline.com)'
+
+- id: e0470
+  date: '1991'
+  annee: 1991
+  texte: L'armée américaine utilise le système de positionnement par satellite **NAVSTAR** lors de la guerre du
+    Golfe. Ce système en version civile sera le **GPS**.
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+
+- id: e0471
+  date: '1991'
+  annee: 1991
+  texte: Essor de ll'architecture **RISC** (Reduce Instruction Set Comp.), pour les stations de travail, en particulier
+    chez SUN
+  nature: technique
+  source: '[www.privateline.com](http://www.privateline.com)'
+
+- id: e0472
+  date: '1991'
+  annee: 1991
+  texte: 'Linus Torvalds de Helsinski réunit une équipe de programmeurs et ils créent le noyau ld''un nouvel operating
+    system : **LINUX**'
+  nature: machine
+  themes:
+  - Logiciels et langages
+  source: '[http//mauricejl.chez.tiscali.fr](http://mauricejl.chez.tiscali.fr)'
+
+- id: e0473
+  date: '1991'
+  annee: 1991
+  texte: Premières spécifications des normes du protocole **TCP/IP** , qui existe depuis 82, et qui sera largement
+    utilisé pour Internet.
+  themes:
+  - Réseaux et télécoms
+  source: site de l'INRIA
+
+- id: e0474
+  date: '1991'
+  annee: 1991
+  texte: '**ATT** Information Solution rachète **NCR**., Dans le même temps, ATT rachète **Teradata** qui est joint
+    au groupe NCR. Teradata est un spécialiste du stockage des données.'
+  constructeurs:
+  - NCR
+  themes:
+  - Entreprises
+  source: '[www.ncr.com](http://www.ncr.com) ...history'
+
+- id: e0475
+  date: 1991 juil
+  annee: 1991
+  texte: le 19 juillet, premier test en Belgique du système de **vote électronique**, dans les cantons de Verlaine
+    et Waarschot. Sytèmes présentés par Bull et Philips.
+  constructeurs:
+  - Bull
+  lieux:
+  - Belgique
+  source: LLB 28/8/2000
+
+- id: e0476
+  date: 1991 aout
+  annee: 1991
+  texte: Apparition du noyau **Linux** 0.01 développé par Linus Torvald. Complété par la suite, gratuit, il se posera
+    en concurrent de Unix et Windows pour les utilisateurs privés.
+  themes:
+  - Logiciels et langages
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm)'

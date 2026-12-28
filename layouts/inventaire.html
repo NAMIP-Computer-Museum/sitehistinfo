@@ -1,0 +1,6 @@
+{{ define "main" }}{{ $inv := hugo.Data.inventaire }}
+<p class="fil"><a href="{{ "musee/" | relURL }}">Le musée</a></p><h1>{{ .Title }}</h1><div class="chapo">{{ .Content }}</div>
+<form class="filtres" data-filtre="#inv tbody tr" data-nom="machines"><label class="champ">Mot-clé<input type="search" name="q"></label><p class="compte" aria-live="polite">{{ len $inv }} machines</p></form>
+<div class="defile"><table id="inv"><thead><tr><th>Genre</th><th>Modèle</th><th>Année</th><th>Marque</th><th>Numéro</th></tr></thead><tbody>
+{{ range $inv }}<tr><td>{{ .genre }}</td><td>{{ $n := .modele | default "Voir la fiche" }}{{ with .fiche }}<a href="{{ (site.GetPage (printf "/machines/%s" .)).RelPermalink }}">{{ $n }}</a>{{ else }}{{ .modele }}{{ end }}</td><td>{{ .annee }}</td><td>{{ .marque }}</td><td>{{ .numero }}</td></tr>
+{{ end }}</tbody></table></div>{{ end }}

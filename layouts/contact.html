@@ -1,0 +1,5 @@
+{{ define "main" }}<h1>{{ .Title }}</h1><div class="chapo">{{ .Content }}</div>
+<ul class="sites">{{ range .Params.personnes }}<li><b>{{ .nom }}</b>, {{ .role }}{{ with .courriel }}<p><a href="mailto:{{ . }}">{{ . }}</a></p>{{ end }}{{ with .telephone }}<p>{{ . }}</p>{{ end }}</li>{{ end }}</ul>
+<h2>Musée et fédérations</h2>
+<ul class="sites"><li><a href="https://www.nam-ip.be/">Computer Museum NAM-IP</a><p>À Namur, où se trouve la collection Bull-FEBB. <a href="{{ "musee/" | relURL }}">En savoir plus</a></p></li>
+<li><a href="https://www.feb-patrimoine.com/">Fédération des Équipes Bull, France</a></li></ul>{{ end }}

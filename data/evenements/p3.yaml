@@ -1,0 +1,1827 @@
+# Evenements de la chronologie. C'est la version de reference : corrigez directement ici.
+# date : telle qu'affichee ; annee : nombre, sert au classement.
+# texte et source : Markdown (**gras**, [lien](adresse)).
+# constructeurs, lieux, themes : etiquettes. Les themes ont ete proposes par mots-cles et sont a relire.
+
+- id: e0193
+  date: '1958'
+  annee: 1958
+  texte: '**NEC** produit les premiers ordinateurs japonais : NEC-1101 et 1102'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com)'
+
+- id: e0194
+  date: '1958'
+  annee: 1958
+  texte: RCA produit dans son usine de Camden le système **RCA 501**, avec mémoire à tores et probablement le premier
+    à circuits **transistor**isés.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: '[www.](http://www.cyberstreet.com)gopbi.com/community/ groups/thercaretirees/ RCA\_EDP\_computers'
+
+- id: e0195
+  date: '1958'
+  annee: 1958
+  texte: Invention du **circuit intégré** par Jack Kilby, chez **Texas Instruments**.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm)'
+
+- id: e0196
+  date: '1958'
+  annee: 1958
+  texte: Aux USA, premier "**Jeu d'Entreprise**" à l'aide d' calculateur électronique
+  themes:
+  - Ordinateurs et calculateurs
+  source: CBull n°50
+
+- id: e0197
+  date: '1959'
+  annee: 1959
+  texte: Lancement du Burroughs **B200**, le premier de la série.
+  nature: machine
+  source: VdP
+
+- id: e0198
+  date: '1959'
+  annee: 1959
+  texte: SEA commence à produire la **CAB 500**, calculateur scientifique remarquable
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Logé p30
+
+- id: e0199
+  date: '1959'
+  annee: 1959
+  texte: 'Date approximative de la définition d''un langage scientifique européen : **l'' Algol 60**'
+  themes:
+  - Logiciels et langages
+  source: 'Bourboulon : L''aventure du Gamma 60'
+
+- id: e0200
+  date: '1959'
+  annee: 1959
+  texte: 'Fabrication du premier calculateur transistorisé chez **IBM : le 1620**'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com)'
+
+- id: e0201
+  date: '1959'
+  annee: 1959
+  texte: 'R. Noyce réalise le premier circuit intégré commercialisé. Sur une pièce de silicone : 4 transistors,
+    2 résistances. Il fut utilisé dans l''ordinateur de guidance de la navette Apollo.'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: K. Grifantini, MIT Tech Revue, feb 2009
+
+- id: e0202
+  date: 1959 oct
+  annee: 1959
+  texte: 'Une annonce qui marque l''histoire : **IBM** **1401**'
+  constructeurs:
+  - IBM
+  nature: machine
+  source: Columbia University "IBM 650 history"
+
+- id: e0203
+  date: '1960'
+  annee: 1960
+  texte: Fabrication de l'Ordinateur géant **Bull Gamma 60** premier ordinateur de conception modulaire, avec multiprogrammation
+    et large usage des bandes magnétiques Encombrement "dynosaurien", cablage dantesque. Bull en vendra 14.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: L'Aventure du Gamma 60
+
+- id: e0204
+  date: '1960'
+  annee: 1960
+  texte: Fabrication de l'Ordinateur **RCA 301**, dont la licence sera accordée à Bull en 1961. Il sera ainsi commercialisé
+    en Europe sous le nom de **Gamma 30**. Siemens en aura aussi la licence.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: GN
+
+- id: e0205
+  date: '1960'
+  annee: 1960
+  texte: John McCarthy a mis au point le langage de programmation scientifique **LISP**, il servira entre-autre
+    en intelligence artificielle
+  themes:
+  - Logiciels et langages
+  - Intelligence artificielle
+  source: Encarta
+
+- id: e0206
+  date: '1960'
+  annee: 1960
+  texte: '**COBOL "61"**, les normes Codasyl sont éditées.'
+  nature: technique
+  themes:
+  - Logiciels et langages
+  source: Itinér
+
+- id: e0207
+  date: '1960'
+  annee: 1960
+  texte: Premieres expériences de **composition musicale** via calculateurs (dont Bull Gamma ET)
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: CBull n°53
+
+- id: e0208
+  date: '1960'
+  annee: 1960
+  texte: '**Premiers circuits intégrés** : plusieurs transistors sur support silicium, et connections sur carte.'
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Encarta
+
+- id: e0209
+  date: '1960'
+  annee: 1960
+  texte: Le principe du **laser** est défini par le physicien américains Gordon Gould Sera indispensable en télécom
+    par fibres optiques, en impression.
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  source: Encarta, Wikipedia
+
+- id: e0210
+  date: '1960'
+  annee: 1960
+  texte: Simultanément, les conditions du **transport de la lumière dans des fibres optiques** sont définies par
+    le physicien américain Charles Kao. (Nobel de physique seulement en 2009 !) Sera indispensable en télécom, médecine
+    endoscopique par ex.
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  source: Guy Duplat LLB 7/10/09
+
+- id: e0211
+  date: '1960'
+  annee: 1960
+  texte: '**livraison du IBM 1401**, mémoire centrale de 4K maxi (comme le Gamma 10 de Bull ) Imprimante 600 l/m.
+    IBM en vendra 12,000 ex ! Sur cette machine IBM construira sa suprématie mondiale du marché computer.'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+
+- id: e0212
+  date: '1960'
+  annee: 1960
+  texte: Brevet déposé au japon par Yoshuro Nakamatsu pour une **disquette**. Ce brevet ne sera pas reconnu par
+    IBM, qui s'en est toujours prétendu inventeur. Mais un arrangement aurait eu lieu entre partenaires qualques
+    années plus tard.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Sources diverses et contradictoires
+
+- id: e0213
+  date: 1960 janv
+  annee: 1960
+  texte: Fixation des normes de l' **Algol** (Algoritmic lang.), langage scientif. Destiné à pallier certains manques
+    de Fortran, il sera utilisé en Europe
+  nature: machine
+  themes:
+  - Logiciels et langages
+  source: CBull n° 55
+
+- id: e0214
+  date: 1960 juin
+  annee: 1960
+  texte: 'GE présente son premier ordinateur universel : le **GE 225**'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: CBull n° 59
+
+- id: e0215
+  date: '1960'
+  annee: 1960
+  texte: '**Fujitsu ( japon)** : son premier calculateur encore à relais électro-mécaniques : le **FACOM** 148 A'
+  constructeurs:
+  - FUJI
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: encore visible au Fujitsu Technology Hall
+
+- id: e0216
+  date: '1960'
+  annee: 1960
+  texte: B. Curley développe chez Digital Equipment le **PDP-1**, premier de la série.
+  constructeurs:
+  - DEC
+  nature: machine
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com)'
+
+- id: e0217
+  date: '1960'
+  annee: 1960
+  texte: 'Le premier ordinateur de **Control Data Corporation** : le **CDC 1604**, un gros calculateur scientifique
+    à mots de 48 bits.'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com)'
+
+- id: e0218
+  date: '1960'
+  annee: 1960
+  texte: 'Ephémère apparition en Europe de la série **IBM 3000** : ensemble mécanographique à petites cartes 80
+    colonnes.'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: FEB Actualités n°38
+
+- id: e0219
+  date: '1961'
+  annee: 1961
+  texte: Le **premier laser** est construit par le physicien américain Ali Javan
+  nature: machine
+  source: Encarta
+
+- id: e0220
+  date: '1961'
+  annee: 1961
+  texte: 'IBM sort son premier super calculateur à transistors et mots de 64 bits : **IBM 730 dit Stretch** , probablement
+    le plus puissant de son époque.'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Wikipedia
+
+- id: e0221
+  date: '1961'
+  annee: 1961
+  texte: IBM sort la **machine à écrire 72, à boule** interchangeable.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: IBM B50
+
+- id: e0222
+  date: '1961'
+  annee: 1961
+  texte: Fondation de **Xerox Corporation** aux USA
+  themes:
+  - Entreprises
+  source: LLE 24/07/99
+
+- id: e0223
+  date: '1961'
+  annee: 1961
+  texte: Bull lance le **CMC7**, système d'impression et de reconnaissance de caractères. Quoique très ingénieux,
+    til ne sera adopté que pour les chèques dans les banques françaises.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Entreprises
+  source: site FEB
+
+- id: e0224
+  date: 1961nov
+  annee: 1961
+  texte: 'Démonstration au **MIT** du premier système **Time Sharing : le CTSS**. 3 utilisateurs se connectent et
+    utilisent simultanément la même machine. Ce système sera opérationnel au MIT de 1963 à 1973.'
+  themes:
+  - Réseaux et télécoms
+  source: '[http://www.dartmouth.edu/comp/about/archive/history/timeline/1960s.html](http://www.dartmouth.edu/comp/about/archive/history/timeline/1960s.html)'
+
+- id: e0225
+  date: '1961'
+  annee: 1961
+  texte: Création de **SEL**, System Engineering laboratories en Floride, par un groupe d'ingénieurs. D'abord spécialisés
+    dans des systèmes de controle pour la NASA, ils produisirent ensuite une des premières séries de mini-ordinateurs
+    spécialisés temps réel.
+  constructeurs:
+  - SEL
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+
+- id: e0226
+  date: '1962'
+  annee: 1962
+  texte: Trieuse de cartes perf. **D3 documentaire**.de Bull, 3 touches suffisent pour sélectionner le code Un seul
+    passage de carte en trieuse suffit !
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: CBull n° 52
+
+- id: e0227
+  date: '1962'
+  annee: 1962
+  texte: 'Lancement du **premier satelitte de télécommunication** : Telstar (80 kg) Il sert aux liaisons Europe
+    - USA'
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: CBull n° 53
+
+- id: e0228
+  date: '1962'
+  annee: 1962
+  texte: Ken Iverson à Harvard Univ. développe le langage **APL** (Area-centered Progr Lang) dont les dérivés serviront
+    surtout pour la commande des machines outils.
+  nature: machine
+  themes:
+  - Logiciels et langages
+  source: '[www.cyberstreet.com](http://www.cyberstreet.com) Archives FEB Histoire'
+
+- id: e0229
+  date: '1962'
+  annee: 1962
+  texte: Univac 1004, machine hybride dont la programmation se fait encore par tableau mais qui dispose d'une mémoire
+    de 961 pos. de 6 bits. Périphériques rapides ; lecteur 400 c/min, impr 400 l/min, perfo 120 c/min.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Hugues Gérard, mémoires
+
+- id: e0230
+  date: '1962'
+  annee: 1962
+  texte: '[Nick Holonyak Jr.](http://fr.wikipedia.org/wiki/Nick_Holonyak_Jr.) (USA) est le premier à avoir créé
+    une **LED** à [spectre visible](http://fr.wikipedia.org/wiki/Spectre_visible) en [1962](http://fr.wikipedia.org/wiki/1962).
+    Usage très large dans les circuits électroniques comme témoins.'
+  themes:
+  - Composants et mémoires
+  source: Wikipedia
+
+- id: e0231
+  date: '1962'
+  annee: 1962
+  texte: Dans la division manufacturing de GE à NY, Charles Bachman développe sur GE 200 un système de gestion des
+    nomenclatures qui deviendra la base de donnée hiérarchique **I.D.S** (IDS = Integrated Data Store).
+  constructeurs:
+  - Bull
+  themes:
+  - Logiciels et langages
+  - Intelligence artificielle
+  source: Wikipedia
+
+- id: e0232
+  date: '1962'
+  annee: 1962
+  texte: 'Phlippe Dreyfus invente le mot " **informatique** ". Il le fait pour désigner sa société SIA : Société
+    d''Informatique Appliquée.'
+
+- id: e0233
+  date: '1962'
+  annee: 1962
+  texte: Dans la division manufacturing de GE à NY, Charles Bachman développe sur GE 200 un .
+  themes:
+  - Intelligence artificielle
+
+- id: e0234
+  date: '1962'
+  annee: 1962
+  texte: Honeywell accorde un contrat de licence à NEC pour ses ordinateurs. Cet accord industriel sera important
+    pour l'avenir de Honeywell , Bull et Nec
+  constructeurs:
+  - Honeywell
+  themes:
+  - Ordinateurs et calculateurs
+  source: febb\_histoire
+
+- id: e0235
+  date: 1962 mars
+  annee: 1962
+  texte: L'U.N.E.S.C.O. attire l'attention sur l'intérêt des **machines à enseigner**
+  nature: technique
+  source: CBull n°58
+
+- id: e0236
+  date: 1962 oct
+  annee: 1962
+  texte: Annonce de l' Ordinateur à cartes perforées **Bull Gamma 10**
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: CBull n°54
+
+- id: e0237
+  date: 1962 oct
+  annee: 1962
+  texte: Sperry Rand lance le **UNIVAC 1107**, père de la série 1107, 1108
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Unisys Sol 95
+
+- id: e0238
+  date: '1963'
+  annee: 1963
+  texte: Douglas Engelbart, spécialiste radars aux USA, invente **la souris** pour ordin.
+  nature: machine
+  source: guilliers
+
+- id: e0239
+  date: '1963'
+  annee: 1963
+  texte: Ted Nelson définit le principe des liens actifs intégrés dans les documents ce sera "**l'hypertexte"**
+  nature: machine
+  source: '[adresse masquée]'
+
+- id: e0240
+  date: '1963'
+  annee: 1963
+  texte: Honeywell annonce la série **H200**
+  nature: machine
+  source: HBinfoco n°9
+
+- id: e0241
+  date: '1963'
+  annee: 1963
+  texte: 'Premier prototype d''imprimante à jet d''encre : Teletype Inktronic (80 caractères en largeur).'
+  nature: machine
+  source: Science & Vie n°1042
+
+- id: e0242
+  date: 1963 dec
+  annee: 1963
+  texte: GE présente la famille des ordinateurs **GE 400**, bientôt commercialisés par Bull en Europe.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: CBull n°59
+
+- id: e0243
+  date: '1964'
+  annee: 1964
+  texte: '**BASIC** naît à l''unif de Dartmouth (New Hampshire) . "Beginners All Purpose Syst. Instruction Code"
+    Inventeurs : John G. Kemeny and Thomas E. Kurtz . Au départ, fut utilisé pour tourner des programmes sur des
+    ordinateures de GE.'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: BG
+
+- id: e0244
+  date: '1964'
+  annee: 1964
+  texte: Utilisation de calculateurs pour la **composition automatique de textes**
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: CBull n° 60
+
+- id: e0245
+  date: '1964'
+  annee: 1964
+  texte: Annonce du **H 200 par Honeywell I S**, destiné à reprendre des IBM 1400.
+  constructeurs:
+  - Honeywell
+  nature: machine
+  source: '[www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)'
+
+- id: e0246
+  date: '1964'
+  annee: 1964
+  texte: Avancée spectaculaire dans la découverte des particules élémentaires ; M-Gell Man découvre les **Quarks**.
+  source: Wikipedia
+
+- id: e0247
+  date: '1964'
+  annee: 1964
+  texte: Annonce du **DDP 116 par Honeywell I S** ordinateur scientifique et industriel, premier de sa **série 16
+    (H 316 H 516)**
+  constructeurs:
+  - Honeywell
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Plaquette commerciale
+
+- id: e0248
+  date: 1964 juin
+  annee: 1964
+  texte: Annonce du **GE 600** aux US. L'OS est le GCOS 1.
+  constructeurs:
+  - Bull
+  nature: machine
+  source: C des E
+
+- id: e0249
+  date: 1964 nov
+  annee: 1964
+  texte: '**Rachat de Bull par GE**, naissance de BGE'
+  constructeurs:
+  - Bull
+  themes:
+  - Entreprises
+  source: C des E
+
+- id: e0250
+  date: 1964 dec
+  annee: 1964
+  texte: Le premier **GE 400** livré en Belgique, à Hainaut-Sambre
+  lieux:
+  - Belgique
+  nature: machine
+  source: InfoSBMB 12/94
+
+- id: e0251
+  date: '1965'
+  annee: 1965
+  texte: Premiers centres **Time Sharing de GE** sur système GE 265
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: Itinér
+
+- id: e0252
+  date: '1965'
+  annee: 1965
+  texte: Annonce du **GE115** produit par Olivetti G E et commercialisé aussi par Bull-GE.
+  constructeurs:
+  - Bull
+  nature: machine
+  source: C des Syst Bull
+
+- id: e0253
+  date: '1965'
+  annee: 1965
+  texte: Début du dévelopt du syst. **MULTICS** aux usa sur GE 645 ( GE, MIT, Bell lab)
+  constructeurs:
+  - Bull
+  nature: machine
+  source: C des Syst Bull
+
+- id: e0254
+  date: '1965'
+  annee: 1965
+  texte: IBM lance le **IBM 360**, un succès faramineux ! (techno SLT)
+  constructeurs:
+  - IBM
+  nature: machine
+  source: IBMT
+
+- id: e0255
+  date: '1965'
+  annee: 1965
+  texte: Le premier **IBM 360 en Belgique**, aux ACEC. Commandé sans l'avoir vu, typique de la "folie 360" coup
+    génial du marketing IBM.
+  constructeurs:
+  - IBM
+  lieux:
+  - Belgique
+  nature: machine
+  source: IBM B50
+
+- id: e0256
+  date: '1965'
+  annee: 1965
+  texte: IBM lance le **IBM** 1130 un ordinateur de bureau à vocation scientifique, mais qui sera aussi utilisé
+    en gestion par des PME. 8 ou 16 kmots 16 bits de MC, cycle de 170 khz. Surtout programmé en Fortran et par la
+    suite RPG, Algol, Lisp, autres langages disponibles. Cobol peu performant.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  source: '[http://ibm1130.org](http://ibm1130.org)'
+
+- id: e0257
+  date: '1965'
+  annee: 1965
+  texte: '**CDC 6600**, conçu par Seymour Cray. Originalité : mots de 60 bits, traitement d''instructions en parallèle.'
+  constructeurs:
+  - CDC
+  nature: machine
+  source: '[www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)'
+
+- id: e0258
+  date: '1965'
+  annee: 1965
+  texte: '**B2500 et B3500**, prem. mach entièrement à base de circuits intégrés.'
+  constructeurs:
+  - Burroughs
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: VdP
+
+- id: e0259
+  date: '1965'
+  annee: 1965
+  texte: Création du groupe qui va développer l'**Algol 68** au Philips Natlab d'Eindhoven, avec son concepteur
+    A. van Wijngaarden. Algol 68 est une généralisation de Algol 60.
+  nature: machine
+  themes:
+  - Entreprises
+  source: voir article
+
+- id: e0260
+  date: '1965'
+  annee: 1965
+  texte: '**Gordon Moore**, fondateur d''Intel, constate que la complexité des circuits intégrés augmente d''un
+    facteur deux tous les ans. Connu comme "Loi de Moore" et vérifié jusqu''ici. (+)'
+  themes:
+  - Composants et mémoires
+  source: Vincent Braun
+
+- id: e0261
+  date: '1966'
+  annee: 1966
+  texte: '**Honeywell** rachète la société **Computer Control Company** qui fabrique des minis, dont une machine
+    16 bits, le DDP 116 qui deviendra le H 316 de Honeywell. Machine orientée process. Ensuite la **Série 16**,
+    avec les 416 et 516.'
+  constructeurs:
+  - Honeywell
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: '[http://www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)'
+
+- id: e0262
+  date: '1966'
+  annee: 1966
+  texte: Ouverture en Belgique d'un service "sémaphone" par la régie RTT.
+  lieux:
+  - Belgique
+  source: GN
+
+- id: e0263
+  date: '1966'
+  annee: 1966
+  texte: Fin 1966, estimation de 1.000 ordinateurs installés en **Belgique**
+  lieux:
+  - Belgique
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: IDC
+
+- id: e0264
+  date: 1966 dec
+  annee: 1966
+  texte: Création de la **CII** voulue par Ch. de Gaule, suite au refus de livraison d'un Cray
+  constructeurs:
+  - CII
+  themes:
+  - Entreprises
+  source: H de S
+
+- id: e0265
+  date: 1966 mai
+  annee: 1966
+  texte: Ordinateur "de bureau" **Bull Gamma 55**, annoncé en Belgique le 4 /5/1966.
+  constructeurs:
+  - Bull
+  lieux:
+  - Belgique
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: H de S
+
+- id: e0266
+  date: '1967'
+  annee: 1967
+  texte: Siemens rachète **SUZE**, en difficulté financières.
+  constructeurs:
+  - Siemens
+  nature: machine
+  themes:
+  - Entreprises
+  source: Marie Gevers
+
+- id: e0267
+  date: '1967'
+  annee: 1967
+  texte: Ouverture du **premier** **Centre Time Sharing en Europe** par Bull-GE à Londres en septembre (GE265 +
+    DN30)
+  constructeurs:
+  - Bull
+  themes:
+  - Réseaux et télécoms
+  source: Syst. Inform BGE 4/68
+
+- id: e0268
+  date: '1968'
+  annee: 1968
+  texte: '**PDP-8** de Digital Equipment, fondée par Keneth Olsen. Premier vrais mini-ordinateur. Technologie 12
+    bits. Premier succès de la fameuse série des PDP.'
+  constructeurs:
+  - DEC
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: VdP
+
+- id: e0269
+  date: '1967'
+  annee: 1967
+  texte: La série GE 600 est équipée de **GECOS 3**, lequel pallie aux lacunes de GCOS 2 et est un système très
+    performant batch + remote-batch + transactionel + time-sharing. (nommé GCOS 3 par la suite). La vente du GE
+    600 démarre pour de bon en Europe.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Réseaux et télécoms
+  source: C des Syst Bull
+
+- id: e0270
+  date: '1968'
+  annee: 1968
+  texte: '**Burroughs** livre **le B3200** et introduit le **9400**, petit ordinateur de gestion.'
+  constructeurs:
+  - Burroughs
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)'
+
+- id: e0271
+  date: '1968'
+  annee: 1968
+  texte: Ouverture des **Centres Time Sharing BGE** à Paris en fevrier et Bruxelles (GE265 + DN30)
+  lieux:
+  - Belgique
+  themes:
+  - Réseaux et télécoms
+  source: AP, FTh
+
+- id: e0272
+  date: '1968'
+  annee: 1968
+  texte: 'Douglas C. Engelbart montre un système qui est **l''ancêtre du P.C**. actuel : clavier, souris, fenêtrage,
+    traitement de texte, système d''hypertexte.'
+  source: Ken Polsson
+
+- id: e0273
+  date: '1968'
+  annee: 1968
+  texte: Création de la société **Intel** par Obert Noyce et Gordon Moore.
+  constructeurs:
+  - Intel
+  themes:
+  - Entreprises
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm)'
+
+- id: e0274
+  date: '1968'
+  annee: 1968
+  texte: Invention de l'**écran LCD** par L. Jenning de NCR. De dimention bien petite au début !
+  source: '[www.ncr.com](http://www.ncr.com) ...history'
+
+- id: e0275
+  date: 1968 sept
+  annee: 1968
+  texte: '**IRIS 50**, premier ordinateur de la CII annoncé au Sicob **photo**'
+  constructeurs:
+  - CII
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: H des Systèmes Bull (4,1)
+
+- id: e0276
+  date: '1969'
+  annee: 1969
+  texte: langage **PASCAL**, imaginé par le Suisse Niklaus. Wirth
+  nature: machine
+  themes:
+  - Logiciels et langages
+  source: BG
+
+- id: e0277
+  date: '1969'
+  annee: 1969
+  texte: '**conception de** **INTEL 4004**, un processeur 4 bits programmable (108khz, 2.300 transistors 60.000
+    opérations / sec'
+  constructeurs:
+  - Intel
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Ken Polsson
+
+- id: e0278
+  date: '1969'
+  annee: 1969
+  texte: E. de Castro quitte DEC et crée **Data General Corp**. il lance le **Nova**, premier mini à 16 bits.
+  constructeurs:
+  - Data General
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)'
+
+- id: e0279
+  date: 1969 mai
+  annee: 1969
+  texte: '**Bull-GE** annonce de nouveaux modèles. Sa **ligne 100** comporte désormais les GE 105, 115, 120. Le
+    premier contrôleur de télécom de la ligne : le slc 115.'
+  constructeurs:
+  - Bull
+  themes:
+  - Réseaux et télécoms
+  source: H. des Syst Bull
+
+- id: e0280
+  date: 1969 jul
+  annee: 1969
+  texte: '**Mission Apollo XI** dépose N. Armstrong sur la lune ! Deux GE 635 ont contrôlé le vol.'
+  constructeurs:
+  - Bull
+  source: Sysinfo n°5
+
+- id: e0281
+  date: 1969 aout
+  annee: 1969
+  texte: 'IBM annonce le **Système 3**, surprise, il est incompatible avec les autres syst IBM : cartes 96 col.,
+    usage exclusif RPG II, pas de télécom. Premier avec circuits Monolithic System Technology (**MST**)'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Composants et mémoires
+  - Réseaux et télécoms
+  source: IBM B50
+
+- id: e0282
+  date: 1969 sept
+  annee: 1969
+  texte: Bull annonce le **GE 58** **photo** MC de 5 à 10.000 car, cycle 1,2 mlsec !, disques 8 à 22 millions car,
+    MFTU
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: NDC 938 (4,1)
+
+- id: e0283
+  date: 1969 oct
+  annee: 1969
+  texte: Aux USA, premier essai de connexion entre deux ordinateurs de deux universités en utilisant la procédure
+    de commutation par paquets. Prémisses du réseau **ARPANET**.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  source: '[adresse masquée]'
+
+- id: e0284
+  date: '1970'
+  annee: 1970
+  texte: 'Kenneth Thomson et Denis Richie ont réalisé la première version d''**UNIX**, écrit en assembleur sur un
+    Dec PDP-7. Une idée révolutionaire : tout est fichier !'
+  themes:
+  - Logiciels et langages
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm)'
+
+- id: e0285
+  date: '1970'
+  annee: 1970
+  texte: '**Friden System 10** s''avère un sérieux concurrent au GE58 : MC de 10 à 100.000 car, disque de 10 millions
+    bytes, bandes magn std 7/9 voies'
+  constructeurs:
+  - Friden
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: NDC 1196
+
+- id: e0286
+  date: '1970'
+  annee: 1970
+  texte: '**La souris** ! Xerox utilise pour la première fois , pour son interface graphique, la souris inventée
+    2 ans plus tôt par Th Enlebarth.'
+  nature: machine
+  source: VdP
+
+- id: e0287
+  date: '1970'
+  annee: 1970
+  texte: 3 chercheurs de Corning Glass Works (NY) produisent la première **fibre optique** utilisable pour des réseaux
+    télécom, avec usage du laser.
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: Wikipedia
+
+- id: e0288
+  date: '1970'
+  annee: 1970
+  texte: '**RPG** d''IBM'
+  constructeurs:
+  - IBM
+  nature: machine
+  source: BG
+
+- id: e0289
+  date: '1970'
+  annee: 1970
+  texte: '**Modèle relationnel de Tedd Codd**'
+  nature: machine
+  source: BG
+
+- id: e0290
+  date: '1970'
+  annee: 1970
+  texte: IBM annonce les **systèmes 370**, dits "third computer gén." Technologie **MST** même que syst 3
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: IBM B50
+
+- id: e0291
+  date: '1970'
+  annee: 1970
+  texte: Digital Equipment lance le PDP-11, miniordinateur en technologie 16 bits. Le système opératoire est le
+    PSTS, un time-sharing. UNIX est disponible pour la recherche.
+  constructeurs:
+  - DEC
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  - Réseaux et télécoms
+  source: '[http://en.wikipedia.org/wiki/Digital\_Equipment\_Corporation](http://en.wikipedia.org/wiki/Digital_Equipment_Corporation)'
+
+- id: e0292
+  date: '1970'
+  annee: 1970
+  texte: IBM annonce le **système 7** à vocation manufacturing et laboratoires
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Intelligence artificielle
+  source: IBM B50
+
+- id: e0293
+  date: '1970'
+  annee: 1970
+  texte: Xerox Data System se lance dans la fabrication d'ordinateurs. Aventure qui ne durera que 5 ans.
+  constructeurs:
+  - Xerox
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)'
+
+- id: e0294
+  date: '1970'
+  annee: 1970
+  texte: 'Premières calculatrices portables à grande diffusion : **Sanyo** ICC-804D et **Sharp** ELSI-8.'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: Noël Sorcenno LAU-CNRS
+
+- id: e0295
+  date: '1970'
+  annee: 1970
+  texte: Première connexion expérimentale en WI-FI via Arpanet. Des chercheurs de l'Université de Hawai.
+  themes:
+  - Réseaux et télécoms
+  source: IT-Connect cours et tutoriels
+
+- id: e0296
+  date: 1970 jan
+  annee: 1970
+  texte: Etat du parc ordinateur hors USA. 36,900 unités.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: HBinfoco n°2
+
+- id: e0297
+  date: 1970 aout
+  annee: 1970
+  texte: Honeywell prend le contrôle de GE computer div. et de BGE, naissance de **Honeywell Bull**
+  constructeurs:
+  - Bull
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: NDG 93, 95
+
+- id: e0298
+  date: '1971'
+  annee: 1971
+  texte: 'Intel commercialise son premier microprocesseur : conçu en 1970 par Marcia Hoff et Federico Faggin, c''est
+    le Intel 4004. 2.250 transistors, 60.000 opérations par sec. La base d''une révolition industrielle.'
+  constructeurs:
+  - Intel
+  nature: machine
+  themes:
+  - Composants et mémoires
+
+- id: e0299
+  date: '1971'
+  annee: 1971
+  texte: IBM annonce à grand bruit le concept de **"Mémoire Virtuelle"**
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: ACT3 n°8, nov 73
+
+- id: e0300
+  date: '1971'
+  annee: 1971
+  texte: NCR , connu pour ses caisses enregistreuses, se lance dans les ordinateurs de gestion avec le Century 50.
+  constructeurs:
+  - NCR
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)'
+
+- id: e0301
+  date: 1971 aout
+  annee: 1971
+  texte: Les banques belges se mettent d'accord sur un syst. commun de numérotation des comptes basé sur 14 chiffres.
+    Faciltera une avance informatique notable.
+  lieux:
+  - Belgique
+  source: HBinfoco n°7
+
+- id: e0302
+  date: '1971'
+  annee: 1971
+  texte: Apparition des premières cartes de banque avec pistes magnétique. Elles ouvrent le chemin des automates
+    bancaires.
+  nature: machine
+  source: '[https://www.paymon.fr/2014/12/10/dossier-les-cartes-bancaires-la-carte-a-piste-13/](https://www.paymon.fr/2014/12/10/dossier-les-cartes-bancaires-la-carte-a-piste-13/)'
+
+- id: e0303
+  date: 1971 aout
+  annee: 1971
+  texte: La CII annonce le **MITRA 15**, mini à orientation temps réel
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: HBinfoco n°7
+
+- id: e0304
+  date: 1971 aout
+  annee: 1971
+  texte: IBM annonce le terminal **écran 3270**, qui aura une très large diffusion.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Entreprises
+  source: HBinfoco n°7
+
+- id: e0305
+  date: 1971 aout
+  annee: 1971
+  texte: 'IBM innove : nouvelle politique de commercialisation : l''**unbundling**. hard, soft et services sont
+    séparés. Quelques années après ce sera la norme.'
+  source: HBinfoco n°8
+
+- id: e0306
+  date: 1971 sept
+  annee: 1971
+  texte: CII annonce **l' IRIS 60**, compatible avec les IRIS 45 et 50.
+  nature: machine
+  source: HBinfoco n°13
+
+- id: e0307
+  date: 1971 sept
+  annee: 1971
+  texte: DEC annonce sur marché Europe **PDP 8** à 3,690 $ et PDP 11/05 à 4,795 $, mini à 16 bits.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: HBinfoco n°10
+
+- id: e0308
+  date: 1971 sept
+  annee: 1971
+  texte: Après GE, c'est **RCA** qui annonce son retrait de l'informatique de gestion. Sperry-Rand reprend sa ligne
+    de produit. RCA licencie 4000 pers. Siemens, qui revendait RCA, est en position délicate.
+  constructeurs:
+  - RCA
+  source: HBinfoco n°7, [www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)
+
+- id: e0309
+  date: 1971 nov
+  annee: 1971
+  texte: 'Annonce de la Serie **Honeywell 2000** : 2040, 50, 60, 70 sous OS 2000 avec ordin de télécom. datanet
+    2000'
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: Sysinfo n°13
+
+- id: e0310
+  date: 1971 nov
+  annee: 1971
+  texte: Commercialisation générale du processeur **Intel 4004**. Fera date !
+  constructeurs:
+  - Intel
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Wikipedia
+
+- id: e0311
+  date: 1971 dec
+  annee: 1971
+  texte: 'Premiers distributeurs autonomes de billets de banque (ATP) : en France, c''est Banques Populaires qui
+    met en route les premiers.'
+  nature: machine
+  source: Syst. d'Inform. HB n°14
+
+- id: e0312
+  date: '1972'
+  annee: 1972
+  texte: Seymour Cray fonde la **Cray Research Inc**, qui va développer les super-calculateurs **Cray 1, Cray 2**
+    puis **Cray 3** quand devenu Cray Computer Co. basés sur la technique du calcul réparti en mini-fonctions simultanées
+  constructeurs:
+  - Cray
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: musée arts et métiers
+
+- id: e0313
+  date: '1972'
+  annee: 1972
+  texte: Première **machine à calculer de poche** ! Conçue et fabriquée chez Texas Instruments.r
+  constructeurs:
+  - Texas Instruments
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)'
+
+- id: e0314
+  date: 1972, jul
+  annee: 1972
+  texte: Commercialisation du micro-processeur **INTEL 8008** à mém. 8 bits et 200 Khz. Il accède à 16 KB de mémoire.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: BG
+
+- id: e0315
+  date: '1973'
+  annee: 1973
+  texte: On peut considérer que 1973 est l'année où se généralise l'adoption des **mémoires à semi-conducteur (MOS
+    ou C-MOS)** en remplacement des mémoires à tores de ferrite.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Jean Bellec
+
+- id: e0316
+  date: '1973'
+  annee: 1973
+  texte: François Gernelle crée en France le **MICRAL N** chez R2E, société fondée par André Thi Truong et qui sera
+    racheté par BGE. Premier micro européen. Basé sur Intel 8008.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Entreprises
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm)'
+
+- id: e0317
+  date: '1973'
+  annee: 1973
+  texte: Aux USA, le premier micro commercialisé est celui de **Scelbi Computer** Consulting C., basé sur INTEL
+    8008
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Ken Polssen
+
+- id: e0318
+  date: '1973'
+  annee: 1973
+  texte: 'Aux USA, le premier langage de programmation pour microprocesseurs : le **PLM**'
+  themes:
+  - Composants et mémoires
+  - Logiciels et langages
+  source: Intel history
+
+- id: e0319
+  date: '1973'
+  annee: 1973
+  texte: Première **disquette souple IBM**, sur les 3740 au départ. +infos
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: VdP, (4,3)
+
+- id: e0320
+  date: '1973'
+  annee: 1973
+  texte: '**Motorola** commercialise un micro-processeur 8 bits : le 6800'
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Ken Polssen
+
+- id: e0321
+  date: '1973'
+  annee: 1973
+  texte: Ré écriture de **UNIX** en langage C. Ajout des possibilités multi-tâches et multi-utilisateurs.
+  themes:
+  - Logiciels et langages
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm)'
+
+- id: e0322
+  date: '1973'
+  annee: 1973
+  texte: Le langage Prolog est développé à l'université de Marseilles-Luminy.
+  themes:
+  - Logiciels et langages
+  source: '[www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)'
+
+- id: e0323
+  date: '1973'
+  annee: 1973
+  texte: Joss Randall développe au labo **IBM** de San Jose un ensemble de deux disques magnétiques de chacun 30
+    Mb, à chargement rapide et têtes de lecture reposant sur le disque.Ce "30 X30" sera le premier d'une série de
+    "**Winchester**", dont le **3340** de 70 Mb.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Marc Olante (Dossierb Doc histoire)
+
+- id: e0324
+  date: 1973 avr
+  annee: 1973
+  texte: Martin Cooper de **Motorola** fait la première communication depuis son **GSM** DynaTAC. C'est un portable
+    de 20 kg !
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+
+- id: e0325
+  date: 1973 jun
+  annee: 1973
+  texte: Création de **"General Time Share"** pour Belux, par fusion des activités Time-Sharing de Honeywell-Bull
+    et C.I.G.
+  constructeurs:
+  - Bull
+  lieux:
+  - Belgique
+  themes:
+  - Réseaux et télécoms
+  - Entreprises
+  source: NDG 142
+
+- id: e0326
+  date: 1973 nov
+  annee: 1973
+  texte: Annonce du service intercontinental **Time-Sharing MARK III**, dévelopt de MARK II
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  source: Sysinfo n°18
+
+- id: e0327
+  date: 1973 nov
+  annee: 1973
+  texte: La Série **IBM 370** comprend 13 modèles. Détails en réf
+  constructeurs:
+  - IBM
+  nature: machine
+  source: ACT3 n°8, nov73
+
+- id: e0328
+  date: 1973 dec
+  annee: 1973
+  texte: La crise pétrolière fait sentir ses effets
+  source: NDG 155, 156
+
+- id: e0329
+  date: 1973 dec
+  annee: 1973
+  texte: '**IBM** est forcé par loi antitrust de céder ses activités "service bureau" à CDC'
+  constructeurs:
+  - IBM
+  source: NDC 1905
+
+- id: e0330
+  date: 1973 juil
+  annee: 1973
+  texte: Création de **UNIDATA**, CII + Siemens + Philips
+  themes:
+  - Entreprises
+  source: Itinér
+
+- id: e0331
+  date: '1974'
+  annee: 1974
+  texte: 'Brevet de Roland Moreno : "objet portable sécurisé" , futur de la **carte à puce**( CP8 ) . A ses débuts,
+    cette puce n''aura qu''environ 300 bytes de mémoire suffisant pour calculer un algorythme de sécurité.'
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Composants et mémoires
+  - Sécurité et chiffrement
+  source: LLE 11/7/98
+
+- id: e0332
+  date: '1974'
+  annee: 1974
+  texte: '**Hewlett-Packard** annonce la **serie 3000**'
+  nature: machine
+
+- id: e0333
+  date: '1974'
+  annee: 1974
+  texte: '**Siemens** prend le contrôle de Telefunken Computer, filiale commune de AEG/Telefunken et Nixdorf.'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: Courrier Inform 23/07/74
+
+- id: e0334
+  date: '1974'
+  annee: 1974
+  texte: '**Intel** introduit le microprocesseur 8 bits **8080**, base de nombreux P.C. des 3 ans qui suivent.'
+  constructeurs:
+  - Intel
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: '[www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)'
+
+- id: e0335
+  date: '1974'
+  annee: 1974
+  texte: 'George J. Lauer (IBM) invente le premier **code à barre** destiné à la grande distribution : UPC. Il le
+    fait évoluer ensuite en code à 13 caractères standardisé sous le nom de EAN.'
+  constructeurs:
+  - IBM
+  nature: machine
+  source: '[http://www.laurerupc.com/](http://www.lauerupc.com) ou wikipedia'
+
+- id: e0336
+  date: '1974'
+  annee: 1974
+  texte: 'Premier micro-ordinateur à gros succès commercial : **Altair**, vendu en kit au prix d''environ 400 $.
+    Les i/o par switchs et voyants. Bill Gates et Paul Allen adaptent le langage **Basic**. pour ce micro Altair.
+    Ils feront de même pour d''autres micros par la suite.'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm)'
+
+- id: e0337
+  date: 1974 avril
+  annee: 1974
+  texte: Bull annonce les systèmes **niveau 61, 62, 64**. Le niveau 64, avec son Gcos64, est une réelle nouveauté
+    dans plusieurs de ses concepts, au point que son évolution, le DPS7 sous Gcos7 passera l'an 2000.
+  constructeurs:
+  - Bull
+  nature: machine
+  source: Système d' Informatique n°19
+
+- id: e0338
+  date: '1975'
+  annee: 1975
+  texte: Le système **MULTICS sur GE 645** est commercialisé aux USA
+  constructeurs:
+  - Bull
+  nature: machine
+  source: Itinér
+
+- id: e0339
+  date: '1975'
+  annee: 1975
+  texte: Vinton Cerf et Bob Kahn mettent au point le protocole de télécom. **TCP/IP** Il se répendra surtout avec
+    UNIX et les micros, et sera la base d'Internet
+  nature: machine
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  source: article LLB 6/99
+
+- id: e0340
+  date: '1975'
+  annee: 1975
+  texte: IBM présente l'architecture de réseau **SNA**
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: '[adresse masquée]'
+
+- id: e0341
+  date: '1975'
+  annee: 1975
+  texte: Commercialisation du micro ordinateur **ALTAIR 8800**, à 360 $
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Wikipedia
+
+- id: e0342
+  date: 1975 fev
+  annee: 1975
+  texte: '**BASIC** pour divers ordinateurs, premier produit "mondial" de **Microsoft** (Paul Allen et Bill Gates)'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: BG
+
+- id: e0343
+  date: 1975 avr
+  annee: 1975
+  texte: Paul Allen et Bill Gates fondent la **Cie Microsoft** .Ils commencent par adapter le **BASIC** à l' Altair.
+  constructeurs:
+  - Microsoft
+  themes:
+  - Entreprises
+  source: Ken Polssen
+
+- id: e0344
+  date: '1975'
+  annee: 1975
+  texte: '**R2E** accompagne son Micral d''un système d''exploitation et d''un langage, l''ensemble s''appelle le
+    **BAL**.'
+  themes:
+  - Logiciels et langages
+  source: Dossier 90/50, chap Prologue
+
+- id: e0345
+  date: '1975'
+  annee: 1975
+  texte: En France, Louis Pouzin et son équipe achèvent la mise au point du réseau inter-ordinateurs **Cyclades**,
+    inspiré de l'américain Arpanet, avec en plus la notion de "datagrammes".
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  source: Le Monde, 04/08/06
+
+- id: e0346
+  date: 1975 mai
+  annee: 1975
+  texte: Dissolution de **UNIDATA**
+  source: C des E
+
+- id: e0347
+  date: 1975, juin
+  annee: 1975
+  texte: IBM annonce le s**ystème 32**, qui sera suivi du **34** en 1977; petit syst. de gestion
+  nature: machine
+  source: IBM B50
+
+- id: e0348
+  date: 1975 nov
+  annee: 1975
+  texte: 'fusion de CII avec Honeywell Bull : **CII Honeywell Bull**'
+  constructeurs:
+  - Bull
+  themes:
+  - Entreprises
+  source: Itinér
+
+- id: e0349
+  date: '1976'
+  annee: 1976
+  texte: 'Le super-calculateur **Cray-I** est commercialisé par la société de S.Cray . Performance : 100 millions
+    d''opér. par sec .'
+  constructeurs:
+  - Cray
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: musée arts et métiers
+
+- id: e0350
+  date: '1976'
+  annee: 1976
+  texte: '**LEVEL 6** de Honeywell , commercialisé par Honeywell-Bull sous le nom "**Mini 6**"l'
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Itinér,
+
+- id: e0351
+  date: '1976'
+  annee: 1976
+  texte: Le Comité consultatif international téléphonique et télégraphique adopte à l'unanimité le **standard X25**
+    pour les communications internationales. Déjà expérimenté en France, il s'avéra supérieur au SNA utilisé par
+    IBM. En France, il s'appelle réseau **TRANSPAC**.
+  constructeurs:
+  - CCITT
+  themes:
+  - Réseaux et télécoms
+  source: Rémi Després, un des créateur de Transpac. cfr conférences CNAM, 3à oct 2014.
+
+- id: e0352
+  date: '1976'
+  annee: 1976
+  texte: IBM annonce l'**Office System 6** pour la bureautique.
+  constructeurs:
+  - IBM
+  nature: machine
+  source: IBM B50
+
+- id: e0353
+  date: '1976'
+  annee: 1976
+  texte: '**Tandem** , un nouveau constructeur qui présente le T/16, un système à tolérance de panne. Avant, il
+    n''y avait que des systèmes doublés.'
+  constructeurs:
+  - Tandem
+  nature: machine
+  source: '[www.cyberstreet.com/hcs/museum/chron.htm](http://www.cyberstreet.com/hcs/museum/chron.htm)'
+
+- id: e0354
+  date: '1976'
+  annee: 1976
+  texte: SABRE, première grande plateforme électronique de réservation dans l'aéronautique. Elle fut mise en place
+    par American Airlines et évolua jusqu'à son abandon en 2010.
+  source: Roland Lesuisse, séminaire du 7 avril organisé par le CNAM
+
+- id: e0355
+  date: '1976'
+  annee: 1976
+  texte: Shugart Associates fabrique le lecteur de **disquette** **5"1/4**. Les premières disquettes de ce type
+    sont faites par Dysan Corp. Simple face, 80 Kb.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: '[www.accurite.com/FloppyPrimer.html](http://www.accurite.com/FloppyPrimer.html)'
+
+- id: e0356
+  date: 1976 avril
+  annee: 1976
+  texte: 'Steve Jobs et Steve Wozniak fondent la **Cie Apple Computer**, leur premier produit : **Apple I** +**info**'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: Ken Polsson (4,2)
+
+- id: e0357
+  date: 1976 mai
+  annee: 1976
+  texte: Rank Xerox ferme son département informatique et en cède la maintenance à Honeywell I S
+  constructeurs:
+  - Bull
+  source: V de P
+
+- id: e0358
+  date: 1976 juin
+  annee: 1976
+  texte: Fusion de **Honeywell Bull et CII** (Compagnie Intern. pour l'Informatique).
+  constructeurs:
+  - Bull
+  themes:
+  - Entreprises
+  source: Contact
+
+- id: e0359
+  date: 1976 juill
+  annee: 1976
+  texte: '**Zilog** lance le micro-processeur **Z 80**, 8 bits, 2.5 Mhz'
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Ken Polsson
+
+- id: e0360
+  date: 1976 oct
+  annee: 1976
+  texte: IBM annonce la **série 1**
+  constructeurs:
+  - IBM
+  nature: machine
+  source: Markflash 03/80
+
+- id: e0361
+  date: '1977'
+  annee: 1977
+  texte: 'IBM se lance dans les grands systèmes avec les **3031, 3032, 3033** : la **serie 3000**.'
+  constructeurs:
+  - IBM
+  nature: machine
+  source: IBM B50
+
+- id: e0362
+  date: '1977'
+  annee: 1977
+  texte: 'CII Honetwell Bull définit un programme de convergence de ses produits GCOS 64, SIRIS 3 et 8, BS1000 :
+    **projet UNISYS**. Ce nom sera pris par la suite pour de la fusion Burroughs-Univac.'
+  constructeurs:
+  - Bull
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: Syst d!nform n°27
+
+- id: e0363
+  date: '1977'
+  annee: 1977
+  texte: 'Nicholas **Sheridon** de Xerox invente le concept de **papier électronique** : une feuille en sandwitch
+    contenant des micro sphères bicolores tournant sous l''effet d''un champ m.'
+  constructeurs:
+  - Xerox
+  nature: machine
+  source: '[www.automatesintelligents.com](http://www.automatesintelligents.com)'
+
+- id: e0364
+  date: '1977'
+  annee: 1977
+  texte: Première liaison téléphonique, à Chicago, utilisant la technique de la fibre optique
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: Wikipedia
+
+- id: e0365
+  date: 1977 avril
+  annee: 1977
+  texte: Apple, l'entreprise de Steve Jobs, sort l'**Apple II** qui aura un grand succès. 16 Kb de Rom, 4Kb de Ram
+  nature: machine
+  source: Le Soir 11/09/99
+
+- id: e0366
+  date: '1977'
+  annee: 1977
+  texte: CII-Honeywell **Bull** annonce la commercialisation dans son réseau du Mini 6, Miniordinateur de conception
+    Honeywell
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  source: Bureau 78
+
+- id: e0367
+  date: 1977 mars
+  annee: 1977
+  texte: 'CII-Honeywell **Bull** étend la **série niveaux 64** à 5 modèles : 64/20, 30, 40, 50, 60 et surtout annonce
+    la première version complète de GCOS64 : la 1C, avec TDS et IDSII'
+  constructeurs:
+  - Bull
+  nature: machine
+  source: Brochure Fortissimo mars 77
+
+- id: e0368
+  date: 1977 aout
+  annee: 1977
+  texte: Radio Shack , une division de **TANDY** Corp., annonce le **TRS-80**, un micro basé sur le Z80, avec 4KB
+    de Rom et 4 Kb de Ram, pour 300 $ Aura un grand succès
+  nature: machine
+  themes:
+  - Sécurité et chiffrement
+  source: Ken Polssen
+
+- id: e0369
+  date: '1978'
+  annee: 1978
+  texte: Mise en place en Belgique des réseaux **"Bancontact"** (BBL et KB) et "Mister Cash" (SGB et Créd Com) Bancontact
+    a choisi les appareils de Transac, qui sera réuni à Bull en 1983 Mister Cash a choisi les distributeurs IBM
+  constructeurs:
+  - IBM
+  - Bull
+  lieux:
+  - Belgique
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: GN + IBM B50
+
+- id: e0370
+  date: '1978'
+  annee: 1978
+  texte: 'Le premier tableur: **Visicalc**, créé par Dab Bricklin et Bob Frankston'
+  themes:
+  - Logiciels et langages
+  source: BG et Ken Polsson
+
+- id: e0371
+  date: '1978'
+  annee: 1978
+  texte: IBM annonce le **système 38**, avec DB relationelle !
+  constructeurs:
+  - IBM
+  nature: machine
+  source: IBM B50
+
+- id: e0372
+  date: '1978'
+  annee: 1978
+  texte: 'Philips et Sony sortent un nouveau support : le Compact Disc (CD)'
+  nature: machine
+
+- id: e0373
+  date: '1978'
+  annee: 1978
+  texte: 'Digital Equipment Co lance le VAX 11/780, premier miniordinateur en technologie 32 bits. Système opératoire
+    : VMS et UNIX.'
+  constructeurs:
+  - DEC
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  source: '[http://en.wikipedia.org/wiki/Digital\_Equipment\_Corporation](http://en.wikipedia.org/wiki/Digital_Equipment_Corporation)'
+
+- id: e0374
+  date: '1978'
+  annee: 1978
+  texte: Lancement aux USA de 4 satellites pour le système militaire **GPS**. Ce même système qui sera ouvert plus
+    tard au public, en version dégradée jusque 2000.
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: '[http://agirard.free.fr/GPS/](http://agirard.free.fr/GPS/)'
+
+- id: e0375
+  date: 1978 mai
+  annee: 1978
+  texte: Le Marketing de Digital Equipment Co aurait lancé le premier message publicitaire via télécommunication
+    à 400 personnes aux US. Cet événement est retenu comme le premier "SPAM" de l'histoire.
+  themes:
+  - Réseaux et télécoms
+  source: Wikipedia
+
+- id: e0376
+  date: 1978 juin
+  annee: 1978
+  texte: '**INTEL** introduit le micro-processeur 8086 à 16 bits de 4.77 Mhz, accès à 1 Mb!'
+  constructeurs:
+  - Intel
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Ken Polsson

@@ -1,0 +1,1350 @@
+# Evenements de la chronologie. C'est la version de reference : corrigez directement ici.
+# date : telle qu'affichee ; annee : nombre, sert au classement.
+# texte et source : Markdown (**gras**, [lien](adresse)).
+# constructeurs, lieux, themes : etiquettes. Les themes ont ete proposes par mots-cles et sont a relire.
+
+- id: e0477
+  date: 1991?
+  annee: 1991
+  texte: Apparition des premiers CD-ROM en utilisation support informatique. Leur large diffusion se fera vers 1995.
+  themes:
+  - Entreprises
+  source: GN
+
+- id: e0478
+  date: 1991déc
+  annee: 1991
+  texte: Université de Stanford, première page d'un premier site Web. Il donnait accès à une grande basr de données
+    scientifiques.
+  themes:
+  - Réseaux et télécoms
+  source: www.slac.stanford.edu/history/earlyweb
+
+- id: e0479
+  date: '1992'
+  annee: 1992
+  texte: '**Sun** SPARC Station 10, multiprocesseur. La majorité sous UNIX'
+  constructeurs:
+  - Sun
+  nature: machine
+  themes:
+  - Composants et mémoires
+  - Logiciels et langages
+  source: '[www.sun.com](http://www.sun.com)'
+
+- id: e0480
+  date: '1992'
+  annee: 1992
+  texte: Création de **Numerica** , spin-off de la VUB spécialisée dans les logiciels de simulation. Deviendra vite
+    la première européenne dans son domaine.
+  themes:
+  - Logiciels et langages
+  - Entreprises
+  source: LLB
+
+- id: e0481
+  date: '1993'
+  annee: 1993
+  texte: 'Digital Equipment Co lance la série ALPHA, miniordinateurs en technologie 32 bits. Système opératoire
+    : AXP, évolution de VMS, et UNIX.'
+  constructeurs:
+  - DEC
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+
+- id: e0482
+  date: '1993'
+  annee: 1993
+  texte: Al Gore, vice-président des USA, prend vigoureusement position en faveur des "autoroutes de l'information".
+    **Internet** est aussi lancé par le politique.
+  themes:
+  - Réseaux et télécoms
+  source: '[adresse masquée]'
+
+- id: e0483
+  date: '1993'
+  annee: 1993
+  texte: 'Premier **Pentium** d''**Intel** : 66 Mhz, éq transistors = 3,1 millions'
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: GN
+
+- id: e0484
+  date: '1993'
+  annee: 1993
+  texte: 'Premier navigateur sur le web en mode graphique : **Mosaic** créé par Marc Andreessen.'
+  themes:
+  - Réseaux et télécoms
+  source: LLB 16/10/2010 O.D.D.
+
+- id: e0485
+  date: '1993'
+  annee: 1993
+  texte: 'Le tableur **Excel 3.0** , conjoint avec Windows, s''impose sur la majorité des PC sous DOS ''Win étant
+    lui-même encore sous DOS). Ce n''est pas un hasard : la majorité des PC sont livrés avec Windows installé, et
+    les entreprises cherchent un standard international. Les autres tableurs disparaissent du marché, en attendant
+    les logiciels libres.'
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  source: GN
+
+- id: e0486
+  date: '1993'
+  annee: 1993
+  texte: 'Le langage de question - réponse développé par Boris Katz : **Start** est disponible "on-line", mais vite
+    dépassé par les systèmes Yahoo et Google.'
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  source: MIT review M6, may 2011
+
+- id: e0487
+  date: '1993'
+  annee: 1993
+  texte: Premier classement des **TOP 500 des ordinateurs les plus puissants**. A cette époque c'était le CM5/1024
+    du ministère de l'énergie US, avec 60 GFlops. (Cet ordi. apparait dans le film Jurassic Park.)
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: GN
+
+- id: e0488
+  date: '1993'
+  annee: 1993
+  texte: Première **Webcam** connectée sur Internet à l'université des sciences de Cambrige.
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+
+- id: e0489
+  date: 1993 avr
+  annee: 1993
+  texte: 'Jen-Hsun Huang crée à Santa Clara, en Californie, l''entreprise NVIDIA spécialisée en microprocesseurs.
+    Elle se fait une spécialité en microprocesseurs pour cartes graphiques : GPU, ensuite GeForce.'
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Wikipedia
+
+- id: e0490
+  date: 1993 dec
+  annee: 1993
+  texte: Premiers noms de domaines Internet en Belgique, dont Bull.be
+  lieux:
+  - Belgique
+  themes:
+  - Réseaux et télécoms
+  source: webarcheologie
+
+- id: e0491
+  date: '1994'
+  annee: 1994
+  texte: LINUX 1.0, 1 ère version complète de **LINUX** diponible.
+  nature: technique
+  themes:
+  - Logiciels et langages
+  source: '[http//mauricejl.chez.tiscali.fr/historique.html](http://www.sun.com)'
+
+- id: e0492
+  date: '1994'
+  annee: 1994
+  texte: 'Belgique : premier réseau de **téléphonie** mobile avec **GSM** ouvert par Proximus (ex-Belgacom) Nokia
+    est le premier fournisseur de GSM en Belgique.'
+  lieux:
+  - Belgique
+  themes:
+  - Réseaux et télécoms
+  source: Gn
+
+- id: e0493
+  date: '1994'
+  annee: 1994
+  texte: Fondation du World Wide Web Consortium (W3C). Le nombre de sites web atteint = 10.000
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  - Entreprises
+  source: MIT's Magazine oct 2004
+
+- id: e0494
+  date: '1994'
+  annee: 1994
+  texte: La société Toyota imagine pour se besoins internes un système de codage à deux dimensions dit "**Q.R**.".
+    Il sera accepté par ISO en 1999 et se répandra avec l'usage des tél. intelligents.
+  source: '[adresse masquée]'
+
+- id: e0495
+  date: '1994'
+  annee: 1994
+  texte: La société US **EMC** fournit un système capable de stocker pour la première fois un tra-octet.
+  source: LLB 29/06/06
+
+- id: e0496
+  date: 1994 jan
+  annee: 1994
+  texte: Yahoo! est une société de services en ligne créée aux USA par deux étudiants de Stanford, David Filo et
+    Jerry Yang,
+  source: Wikipedia
+
+- id: e0497
+  date: '1995'
+  annee: 1995
+  texte: 'Sun introduit l''outil **JAVA** pour le développement de site internet. Créateur de la première version
+    : Brenda Eich'
+  constructeurs:
+  - Java
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  source: '[www.sun.com](http://www.sun.com)'
+
+- id: e0498
+  date: '1995'
+  annee: 1995
+  texte: A la suite du CD, le DVD apparaît pour remplacer les cassettes video.
+  source: encyclopédie
+
+- id: e0499
+  date: '1995'
+  annee: 1995
+  texte: '**En Californie, Lynde Weinman et son mari Bruce Heavin** **c**réent le premier site Internet consacré
+    à " e-learning ", cad à l''éducation à distance via Internet. Ils le font dans différents domaines.'
+  themes:
+  - Réseaux et télécoms
+  source: Wikipedia
+
+- id: e0500
+  date: '1995'
+  annee: 1995
+  texte: '**Internet** commence à s''imposer au monde du business pour bientôt en déborder ! en novembre, on comptait
+    19.600 sites Internet dans le monde, surtout aux USA.'
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  source: Internetworldstats.com
+
+- id: e0501
+  date: 1995 jan
+  annee: 1995
+  texte: En Belgique, création de la société **Skynet**, qui sera reprise par Belgacom
+  lieux:
+  - Belgique
+  themes:
+  - Entreprises
+  source: LLB 07/10/99
+
+- id: e0502
+  date: '1995'
+  annee: 1995
+  texte: '**PALM Pilot**, le premier ordinateur de poche à connaître le succès. Il introduit le concept du Personal
+    Digital Assistant PDA.'
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: GN
+
+- id: e0503
+  date: 1995 fev
+  annee: 1995
+  texte: 'Banksys lance le porte-monnaie électronique en test dans deux villes belges : Leuven et Wavre. Nommé **"Proton"**,
+    basé sur la carte à puce Bull. Janvier 1999 le verra sur toutes les cartes de banque belges !'
+  constructeurs:
+  - Bull
+  lieux:
+  - Belgique
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: LLE 24/07/1999
+
+- id: e0504
+  date: 1995 juillet
+  annee: 1995
+  texte: Première version générale du navigateur sur Internet **Netscape**, connu aussi par sa mascotte "**Mozilla**",
+    successeur de Mosaic.
+  themes:
+  - Réseaux et télécoms
+  source: GN
+
+- id: e0505
+  date: 1995 sept
+  annee: 1995
+  texte: Première version du navigateur Internet Explorer que son créateur Microsoft intégrera à son OS Wiondows.
+    Il en assurera ainsi un succès qui culminera en 2012 avec 95% de part de marché !
+  constructeurs:
+  - Microsoft
+  themes:
+  - Réseaux et télécoms
+  source: Wikipedia
+
+- id: e0506
+  date: '1995'
+  annee: 1995
+  texte: En juillet, création du magasin en ligne Amazon.com aux USA. Il deviendra le leader mondial dans ce domaine.
+  themes:
+  - Entreprises
+
+- id: e0507
+  date: 1996 mars
+  annee: 1996
+  texte: Première mise en ligne de la messagerie **Twitter**. Une invention de Jack Dorsey qui consiste en échange
+    de messages de maximum 140 caractères (tweets). Succès quasi immédiat.
+  source: LL Entreprise 13/04/2013
+
+- id: e0508
+  date: '1996'
+  annee: 1996
+  texte: 'la première blockchain belge a été financée par BELSPO en 1996 dans le cadre du projet TIMESEC, un projet
+    en collaboration entre UCLouvain (proposé et dirigé par moi-même) et KULeuven (dirigé par Bart Preneel) pour
+    la partie fonctions de hash. L''inventeur de bitcoin, Satoshi Nakamoto, s''est souvient puisque c''est la 2e
+    référence du papier fondateur : merci à lui.'
+  lieux:
+  - Belgique
+  themes:
+  - Sécurité et chiffrement
+  source: J. J. Quisquater
+
+- id: e0509
+  date: '1997'
+  annee: 1997
+  texte: Zenith s'intègre dans **Packard-Bell** - NEC pour l'activité PC
+  constructeurs:
+  - Bull
+  themes:
+  - Ordinateurs et calculateurs
+  source: GN
+
+- id: e0510
+  date: '1997'
+  annee: 1997
+  texte: '**Compaq** rachète **Tandem**'
+  themes:
+  - Entreprises
+  source: GN
+
+- id: e0511
+  date: '1997'
+  annee: 1997
+  texte: '**Gould Computer** rachète **SEL**. **Les produits, toujours des minis temps réels, se prénomment Gould
+    Computers** .'
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: '[www.rogtronics.net](http://www.rogtronics.net)'
+
+- id: e0512
+  date: '1997'
+  annee: 1997
+  texte: '**Première banque belge à proposer un service bancaire par Internet (homebanking)** : **Cera (fusionera
+    avec KBC)**. **Utilisateur sous Windows 3.1**'
+  lieux:
+  - Belgique
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  - Entreprises
+  source: LLB 30/03/07
+
+- id: e0513
+  date: '1997'
+  annee: 1997
+  texte: '**SUN Microsystem** rachète les produits de l''ancienne Gould Cy. La série des 32/55, dont certains subsisteront
+    encore longtemps après l''an 2.000 à caus de leur intégration dans des systèmes stratégiques ou atomiques.'
+  themes:
+  - Entreprises
+  source: '[www.rogtronics.net](http://www.rogtronics.net)'
+
+- id: e0514
+  date: '1997'
+  annee: 1997
+  texte: l' IEEE définit la première norme pour le **WI-FI**. Mais c'est celle de 1999 (802.11b) qui verra ses premières
+    applications.
+  themes:
+  - Réseaux et télécoms
+  source: IT-Connect Cours et tutoriels
+
+- id: e0515
+  date: 1997 mars
+  annee: 1997
+  texte: Le premier **CD-RW** est commercialisé par Ricoh aux USA. Il coutait alors environ 500 $ !
+  nature: machine
+  source: ULB
+
+- id: e0516
+  date: 1997 avril
+  annee: 1997
+  texte: '**Internet** : on compte 1 million de sites dans le monde'
+  themes:
+  - Réseaux et télécoms
+  source: Internetworldstats.com
+
+- id: e0517
+  date: 1997 aou
+  annee: 1997
+  texte: Netflix est créé par Reed Hastings et Marc Randolph, en Californie. Société axée sur la diffusion des médias
+    de l'époque.
+  themes:
+  - Entreprises
+  source: Wikipedia Netflix
+
+- id: e0518
+  date: '1998'
+  annee: 1998
+  texte: 'Sergey Brin et Larry Page, étudiants passionnés de math et d''informatique **inventent un nouvel algorithme
+    de recherche "PageRank" : ce sera la base de Google** qu''ils vont fonder aux USA avec l''aide financière de
+    SUN'
+  constructeurs:
+  - Google
+  nature: technique
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+
+- id: e0519
+  date: '1998'
+  annee: 1998
+  texte: '**NCR** (ITT) s''oriente définitivement vers les logiciels et services informatiques.'
+  constructeurs:
+  - NCR
+  themes:
+  - Logiciels et langages
+  source: '[www.ncr.com](http://www.ncr.com) ....history'
+
+- id: e0520
+  date: 1998 jan
+  annee: 1998
+  texte: '**Compaq** rachète **Digital Equipment DEC** ! Les produits de DEC vont disparaître petit à petit.'
+  constructeurs:
+  - DEC
+  themes:
+  - Entreprises
+  source: GN
+
+- id: e0521
+  date: 1998 jan
+  annee: 1998
+  texte: Accord de Genève sur la **libéralisation des télécom**munications, signé par 70 pays
+  themes:
+  - Réseaux et télécoms
+  source: LLB 07/10/99
+
+- id: e0522
+  date: 1998 juil
+  annee: 1998
+  texte: Steve Jobs ayant repris la direction de **Apple**, au bord de la faillite, il lance le iMAC, au design
+    audacieux. Ce produit va sauver la Compagnie !
+  themes:
+  - Entreprises
+
+- id: e0523
+  date: 1998 dec
+  annee: 1998
+  texte: déjà 100 millions d'abonnés au GSM sur 120 pays !
+  themes:
+  - Réseaux et télécoms
+  source: '[www.privateline.com](http://www.privateline.com)'
+
+- id: e0524
+  date: 1998 dec
+  annee: 1998
+  texte: Définition finale du protocole Internet IP V6 destiné à remplacer IP V4. Capacité d'adressage portée de
+    32 à 128 bits. Possibilité de définr des chemeins d'acheminement. Mais incompatibilité entre les deux protocoles,
+    ce qui va postposer la mise en pratique de la V6 jusque vers 2017.
+  themes:
+  - Réseaux et télécoms
+  source: Wikipedia, UCL revue
+
+- id: e0525
+  date: '1999'
+  annee: 1999
+  texte: 'Premier **virus** introduit dans les PC par la lecture de mails : VBS.BubbleBoy'
+  themes:
+  - Ordinateurs et calculateurs
+  - Sécurité et chiffrement
+  source: Technique et Management avril 2001
+
+- id: e0526
+  date: '1999'
+  annee: 1999
+  texte: '**Intel** sort le **Pentium III**, fréquence de 500 Mhz. (9.5 millions de transistors !)'
+  nature: technique
+  themes:
+  - Composants et mémoires
+
+- id: e0527
+  date: '1999'
+  annee: 1999
+  texte: '**La société canadienne Research in Motion (RIM) lance le PDA** **BlackBerry** : **portable avec une messagerie
+    spécifique reliable à celle d''Internet**.'
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+
+- id: e0528
+  date: '1999'
+  annee: 1999
+  texte: '**Apple** est le premier à proposer un appareil fonctionnant avec la technologie **Wi-Fi** pour son iBook.'
+  constructeurs:
+  - Apple
+  themes:
+  - Réseaux et télécoms
+  source: Wikipedia Wi-Fi
+
+- id: e0529
+  date: '1999'
+  annee: 1999
+  texte: '**définition d''une norme ISO pour les** **codes QR** **qui vont alors se répandre partout, en parallèle
+    avec les codes à barre**.'
+
+- id: e0530
+  date: '1999'
+  annee: 1999
+  texte: Le chinois Jack Ma crée la société Alibaba, au départ centrée sur la vente en ligne. Le succès sera considérable.
+    Il sera n°1 en Chine, mais actif dans le monde entier. Dans la foulée sera créé en 2004 Alipay
+  constructeurs:
+  - Alibaba
+  source: Wikipedia
+
+- id: e0531
+  date: '1999'
+  annee: 1999
+  texte: '**Aux USA**, **Shawn Fanning** **crée le premier service ( Napster ) qui permet de télécharger très rapidement
+    des morceaux de musiques en format MP3. Les téléchargements se font entre utilisateurs, à travers le monde,
+    technique connue sous le nom de " peer to peer ou P2P "**.'
+
+- id: e0532
+  date: '1999'
+  annee: 1999
+  texte: '**En Belgique, les grandes banques d''alors (CGER, FORTIS, Bruxelles-Lambert,..) introduisent le "Phone
+    Banquing", qui subsistera jusqu''au succès de "home-banquing"**..'
+  lieux:
+  - Belgique
+  source: GN
+
+- id: e0533
+  date: 1999 juin
+  annee: 1999
+  texte: En Belgique, usage étendu à 43% de la population du **vote électronique**, pour les élections législatives.
+    Système mis au point par société Bull en B.
+  constructeurs:
+  - Bull
+  lieux:
+  - Belgique
+  source: LLB 28/08/2000
+
+- id: e0534
+  date: '2000'
+  annee: 2000
+  texte: '**Sun Microsystems** "ayant racheté en 1999 Staroffice (conçu pour Amstrad), il le développe en version
+    libre pour offrir une suite bureautique concurrente à celle de Microsoft. C''est " **Openoffice.org** " . Gros
+    succès, y compris dans les administrations vu sa gratuité. Son évolution parallèle à Microsoft Office demande
+    beaucoup d''efforts. L''avenir au delà de 2010 reste un point d''interrogation.'
+  constructeurs:
+  - Sun
+  themes:
+  - Entreprises
+  source: GN
+
+- id: e0535
+  date: '2000'
+  annee: 2000
+  texte: Le **virus** "I Love you" apparaît par ce message dans les mails de 55 millions d'ordinateurs ! Il en aurait
+    contaminé de 2,5 à 3 millions ! Avec lui, le grand public Internet prend conscience du danger.-
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  - Sécurité et chiffrement
+  source: Technique et Management avril 2001
+
+- id: e0536
+  date: 2000 june
+  annee: 2000
+  texte: Google indexe déjà 1 milliard d'URL !
+  constructeurs:
+  - Google
+  themes:
+  - Réseaux et télécoms
+
+- id: e0537
+  date: 2000 fév
+  annee: 2000
+  texte: Microsoft annonce **Windows 2000**, successeur de W. NT et chalenger UNIX, cela au moment où Microsoft
+    encaisse un procès anti-trust.
+  constructeurs:
+  - Microsoft
+  themes:
+  - Logiciels et langages
+  source: les journaux
+
+- id: e0538
+  date: 2000 ?
+  annee: 2000
+  texte: '**Microsoft** : nomination de Steve Ballmer comme CEO. Cela aura des conséquences plutôt favorables sur
+    la qualité des produits.'
+  constructeurs:
+  - Microsoft
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm)'
+
+- id: e0539
+  date: '2000'
+  annee: 2000
+  texte: '**IBM** lance la **série Z900**, nouveaux mainframes dont l''OS reste le successeur de l''OS/390, lui
+    -même héritier de l''OS/360'
+  constructeurs:
+  - IBM
+  nature: machine
+  source: Wikipedia IBM Modelss
+
+- id: e0540
+  date: '2000'
+  annee: 2000
+  texte: '**Google** indexe plus d''un milliard de pages web. En 2000, Google ajoute à l''anglais 10 langues supplémentaires.
+    Il est déjà devenu le premier des moteurs de recherche.'
+  themes:
+  - Réseaux et télécoms
+
+- id: e0541
+  date: '2000'
+  annee: 2000
+  texte: '**IBM** intègre les AS/400 dans une nouvelle famille qu''il nomme **System I**'
+  constructeurs:
+  - IBM
+  nature: machine
+  source: Wikipedia System\_I
+
+- id: e0542
+  date: 2000 fév
+  annee: 2000
+  texte: Début de l'implantation du **WAP** en Belgique
+  lieux:
+  - Belgique
+  nature: technique
+  source: GN
+
+- id: e0543
+  date: 2000 mars
+  annee: 2000
+  texte: Lernout & Hauspie rachète **Dictaphone**, la célèbre firme U.S. née en 1958
+  lieux:
+  - Belgique
+  themes:
+  - Entreprises
+  source: La Libre 09/03/2000
+
+- id: e0544
+  date: 2000 mai
+  annee: 2000
+  texte: Le président Bill Clinton libère l'accès à la navigation par réseau **satellite GPS Les sociétés US Garmin
+    et Navman seront les premières à équiper les autos de ce système de navigation**.
+  themes:
+  - Réseaux et télécoms
+  source: Bizz sept 2007
+
+- id: e0545
+  date: 2000 juil
+  annee: 2000
+  texte: Déjà près de 3 millions de **GSM** en Belgique
+  lieux:
+  - Belgique
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: La Libre 09/07/2000
+
+- id: e0546
+  date: 2000 nov
+  annee: 2000
+  texte: Les révélations du Wall Street Journal en octobre passé concernant **Lernaut&Hauspie** s'avèrent fondées.
+    L'avenir de la société est compromis. La liquidation effective aura lieu fin 2001.
+  lieux:
+  - Belgique
+  source: Journaux 09/11/2000
+
+- id: e0547
+  date: 2000 nov
+  annee: 2000
+  texte: Sous réserve de la loi anti-trust, GE rachète Honeywell
+  themes:
+  - Entreprises
+  source: Journaux
+
+- id: e0548
+  date: 2000 dec
+  annee: 2000
+  texte: Elections présidentielles aux USA. Contestations quand au résultat du vote dans l'Etat de Floride. On découvre
+    avec étonnement que l'on y emploie encore un **système de vote** à base de cartes 80 col pré-perforées.
+  themes:
+  - Cartes et mécanographie
+  source: Journaux
+
+- id: e0549
+  date: 2000 dec
+  annee: 2000
+  texte: On compte 25.675.000 sites web dans le monde.
+  themes:
+  - Réseaux et télécoms
+  source: MIT 's Magazine oct 2004
+
+- id: e0550
+  date: 2001 jan
+  annee: 2001
+  texte: 'Lancement de l''encyclopédie en ligne **Wikipedia**, qui remplace Nupedia qui était uniquement rédigée
+    par des professionnels. Wikipedia s''ouvre à tout contributeur volontaire, et est vérifié par ses utilisateurs.
+    Créateurs : Sanger et Wales. Gestion : Fondation Wikipedia. Revenus : donateurs'
+  constructeurs:
+  - Wikipedia
+  themes:
+  - Entreprises
+  source: Luc de Brabandère LLB 26/11/2022
+
+- id: e0551
+  date: 2001 mars
+  annee: 2001
+  texte: '**Dell** devient le premier fournisseur de P.C. au monde, (devant Compaq), grâce au succès de sa vente
+    de P.C. via le net qui lui permet d''économiser les marges des revendeurs et donc de pratiquer des prix compétitifs.'
+  constructeurs:
+  - Dell
+  nature: machine
+  source: Journaux
+
+- id: e0552
+  date: 2001 aout
+  annee: 2001
+  texte: '**IBM** installe en Californie l''ordinateur le plus puissant de ce début de siècle : Asci White peut
+    développer 12.300 milliards d''opérations par sec (12,3 téraflops). Il pèse 106 tonnes et mesure la taille de
+    deux terrains de basket ! Usage militaire....'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: La Libre 25/08/2001 FEB Actualités n°37
+
+- id: e0553
+  date: 2001 juil
+  annee: 2001
+  texte: '**Intel** fabrique des puces **Pentium 4** , cadencées à 2Ghz, et qui intègrent jusqu''à 42 millions de
+    transistors. 2 Ghz A quand le milliard de transistors ? 2007 ?'
+  constructeurs:
+  - Intel
+  themes:
+  - Composants et mémoires
+  source: La Dernière Heure 1/12/2001 Le Soir 27 janvier 2001 (annonce)
+
+- id: e0554
+  date: 2001 oct
+  annee: 2001
+  texte: Sortie du premier **iPOD**, baladeur musical, par Apple, qui le doit à son ingénieur Tony Fadell.
+  constructeurs:
+  - Apple
+  source: AFP
+
+- id: e0555
+  date: 2001 dec
+  annee: 2001
+  texte: Le groupe **Bull** est en quasi faillite. Pierre **Bonelli** est nommé à la D G et réussira l'impossible
+    pour redresser la situation.
+  constructeurs:
+  - Bull
+  source: GN
+
+- id: e0556
+  date: 2001 dec
+  annee: 2001
+  texte: Microsoft lance **Windows XP**, version totalement revue de son OS. L'édition familiale coûte 44 euros.
+  constructeurs:
+  - Microsoft
+  themes:
+  - Logiciels et langages
+  source: FEB actu n°37
+
+- id: e0557
+  date: 2001 jan
+  annee: 2001
+  texte: Lancement sur Internet de l'encyclopédie interactive de la **Wikipédia** Fundation, qui succède à Nupedia
+    créé un an plus tôt. Concept du à J. Wales et L. Simons.
+  themes:
+  - Réseaux et télécoms
+  source: site Wikipédia
+
+- id: e0558
+  date: '2002'
+  annee: 2002
+  texte: Premières installations en Europe, après les EU, de bornes "**WI-FI**", c'est à dire de points de connexion
+    à des réseaux Web sans fil et à haute vitesse , points situés dans des lieux publics.
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: '[www.wireless-fr.org](http://www.wireless-fr.org)'
+
+- id: e0559
+  date: '2002'
+  annee: 2002
+  texte: Le groupe **Bull** présente ses serveurs Escala IL-400R et 600R. Ils sont basé sur les processeurs Intel
+    Itanium
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: Jean Bellec Histoire Groupe Bull
+
+- id: e0560
+  date: 2002 jan
+  annee: 2002
+  texte: Il est généralement admis que l'on a atteint le milliard de **GSM** dans le monde.
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: La Presse fev 2002
+
+- id: e0561
+  date: 2002 avr
+  annee: 2002
+  texte: '**Earth Simulator** conçu par **NEC** entre en service au Japon. Avec 36 teraflops il est provisoirement
+    le calculateur le plus puissant au monde. Basé sur des microprocesseurs à gestion de données vectorielles. Logiciel
+    Super-UX, évolution de Unix.'
+  constructeurs:
+  - NEC
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Logiciels et langages
+  source: Site du Earth Simulation Center
+
+- id: e0562
+  date: 2002 mai
+  annee: 2002
+  texte: '**Hewlett Packard (HP)** prend le contrôle de Compaq , après des mois de fortes résistances de la part
+    d''une partie des actionnaires de HP. Cela lui coûte 25 milliards de $ !'
+  constructeurs:
+  - HP
+  source: Les journaux financiers
+
+- id: e0563
+  date: 2002 juin
+  annee: 2002
+  texte: Selon Gartner Dataquest, au 1 juillet l'industrie des **PC a livré un milliard** de machines, depuis le
+    fameux Altair basé sur Intel 8080 en 1977.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[http://appzone.intel.com/pressroom](http://appzone.intel.com/pressroom)'
+
+- id: e0564
+  date: 2002 dec
+  annee: 2002
+  texte: Offensive publicitaire des opérateurs de mobilophonie en Europe pour placer les nouveaux **GSM** qui prennent
+    les photos couleurs et les transmettent.
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: La publicité
+
+- id: e0565
+  date: 2002 dec
+  annee: 2002
+  texte: Abandon par **IBM** de son labo de San Jose, spécialisé dans la conception de disques magnétiques depuis
+    les années 1950. C'est **Hitachi** qui reprend la division disque d'IBM.
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Marc Olante (dossier doc histor)
+
+- id: e0566
+  date: '2003'
+  annee: 2003
+  texte: '**IBM** et **Cornice** commercialisent des micro-disques de près d''un pouce et qui ont une capacité de
+    plus d''un Gb .'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Gn
+
+- id: e0567
+  date: '2003'
+  annee: 2003
+  texte: Kevin Ashton introduit le concept d'**Internet des Objets** dans un célèbre article paru dans une revue
+    du RFID.
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  source: Wikipedia
+
+- id: e0568
+  date: '2003'
+  annee: 2003
+  texte: '**L''offre des opérateurs de téléphonie** évolue fortement : Des GSM peuvent prendre et transmettre des
+    photos couleur, deviennent des consoles de jeux et des notes-books, se connectent à Internet ! Pour maintenir
+    la téléphonie fixe, une terrible promotion de Internet haute vitesse est maintenue et en fin d''année Belgacom
+    (Belgique) complète le téléphone fixe par une mini-camera et un écran où les interlocuteurs peuvent se voir.'
+  nature: technique
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  source: Gn
+
+- id: e0569
+  date: 2003 sept
+  annee: 2003
+  texte: Niklas Zennstöm et Janus Friis (Suédois) inventent et fondent **Skype** , système d'échange télévisuel
+    entre utilisateurs d'Internet.
+  constructeurs:
+  - Skype
+  themes:
+  - Réseaux et télécoms
+  - Entreprises
+  source: LLB 14/05/2011 Zennström
+
+- id: e0570
+  date: '2003'
+  annee: 2003
+  texte: Avec sa version 2003, le logiciel de base de donnée **Postgres SQL** atteint un grand niveau de fiabilité
+    et ses fonctionnalités sont proches de celles d'Oracle.
+  themes:
+  - Logiciels et langages
+  source: site Wikipédia
+
+- id: e0571
+  date: '2003'
+  annee: 2003
+  texte: '**LinkedIn** ,(Linked In), réseau social professionnel en ligne créé en 2003 à Mountain View (Californie).
+    LinkedIn est un service en ligne qui permet de construire et d’agréger son réseau professionnel. Il se définit
+    comme un réseau de connaissances qui facilite le dialogue entre professionnels. Pour ses membres, c''est aussi
+    un outil de gestion de réputation en ligne et de "marketing personnel"'
+  constructeurs:
+  - LinkedIn
+  themes:
+  - Réseaux et télécoms
+
+- id: e0572
+  date: '2003'
+  annee: 2003
+  texte: Palantir est une société fondée par Alex karp et Peter Thiel en 2003. Créée suite à l'effondrement des
+    tours de manhattan le 11 septembre 2001, alors que les autorités avaient été incapapbles de traiter toutes les
+    données accumulées. Outil au service de nombreuses administrations US et d'autres dans le monde. Mais extrêmemnt
+    intrusive quant à la protection de la vie privée.
+  constructeurs:
+  - Palantir
+  source: LLB avril 2026
+
+- id: e0573
+  date: 2003 mars
+  annee: 2003
+  texte: '**Intel** lance le **Centrino**, premier d''un nouveau concept de chip destiné aux portables. Il consomme
+    moins et intègre la fonction Wi-Fi.'
+  constructeurs:
+  - Intel
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: MIT techn review , feb 2005
+
+- id: e0574
+  date: 2003 juin
+  annee: 2003
+  texte: L'offre **disques durs pour PC** se complète avec des unités de 120 Gb. Les moniteurs plats devienent abordables
+    par tous. **Windows XP** est devenu la version la plus répandue. 256 Mb de Ram est le minimum.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Logiciels et langages
+  source: Gn
+
+- id: e0575
+  date: 2003 dec
+  annee: 2003
+  texte: 'Le bilan de l''année 2003 comprend hélas le sommet en matière d''**attaques de virus informatiques** :
+    en particulier Sobig et MSBIast.'
+  themes:
+  - Sécurité et chiffrement
+  source: '[http://www.histoos.fr.st](http://duffet.com/technique.htm)'
+
+- id: e0576
+  date: 2003 dec
+  annee: 2003
+  texte: On compte en 2003 0 millions de SMS échangés dans le monde.
+  source: Feb Actalités n° 46
+
+- id: e0577
+  date: 2004 fev
+  annee: 2004
+  texte: Mark Zuckerberg crée sur Internet une sorte de Trombinoscope des étudiants de l'Université de Columbia.
+    Ce projet déborde vite de l'université et devient le réseau social "**Facebook**".
+  constructeurs:
+  - Facebook
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+
+- id: e0578
+  date: '2004'
+  annee: 2004
+  texte: Les recherches des laboratoires IBM, Spintec, et autres sont près d'aboutir à la mise au point de la fabrication
+    de mémoires MRAM (Magnetic Random Access Memory). Capacité promise 10 Mb/mm², permanence de l'information, faible
+    consommation d'énergie.
+  nature: technique
+  themes:
+  - Composants et mémoires
+  source: '[http://extranet.ubiquando.com/spintec/](http://extranet.ubiquando.com/spintec/)'
+
+- id: e0579
+  date: '2004'
+  annee: 2004
+  texte: Aux Etats-Unis débute le succès mondial du portable de poche "**Blackberry**", le PDA qui permet le traitement
+    des mails Internet. Europe suit en 2005.
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  source: GN
+
+- id: e0580
+  date: '2004'
+  annee: 2004
+  texte: La téléphonie via Internet commence à se répandre. (VoIP)
+  themes:
+  - Réseaux et télécoms
+  source: GN
+
+- id: e0581
+  date: '2004'
+  annee: 2004
+  texte: '**Google** indexe plus de 8 milliars de pages web.'
+  constructeurs:
+  - Google
+  themes:
+  - Réseaux et télécoms
+  source: Google
+
+- id: e0582
+  date: '2004'
+  annee: 2004
+  texte: 'Adoption du premier standard de reconnaissance à distance de puces électroniques : **RFID**..'
+  themes:
+  - Composants et mémoires
+  source: GN
+
+- id: e0583
+  date: '2004'
+  annee: 2004
+  texte: Création du site de paiement en ligne Alipay, dépendant du groupe Alibaba. Ce site va brasser des fonds
+    considérables. . Il devancera son concurrent US Paypal.
+  constructeurs:
+  - Alibaba
+  themes:
+  - Entreprises
+
+- id: e0584
+  date: '2004'
+  annee: 2004
+  texte: '**Mozilla Firefox** 1.0 remplace le navigateur internet Netscape devenu obsolete. Mozilla est construit
+    en code "open source". Bien conçu, en évolution constante, il aura beaucoup de succès.'
+  themes:
+  - Réseaux et télécoms
+  source: site Mozilla
+
+- id: e0585
+  date: '2004'
+  annee: 2004
+  texte: Le graphène a été identifié pour la première fois par l'équipe d'Andre Geim à l'université de Manchester
+    en Angleterre. Cette découverte lui a valu, lui et son collaborateur Konstantin Novoselov, le prix Nobel de
+    physique en octobre 2010. La structure du graphène constitue un "cas d'école" dans les structures de bandes
+    électroniques. Cete structure est particulièrement bonne conductrice électrique. Depuis des applications multiples
+    sont à l'étude, dont l'électronique.
+  themes:
+  - Composants et mémoires
+  source: Wikipédia
+
+- id: e0586
+  date: '2004'
+  annee: 2004
+  texte: M. Moskovitz et Mark Zuckerberg de l'université Harvard fondent le site d'échange **Facebook**. Le site
+    installé à Palo Alto comptera près de 100 millions d'inscrits en 2008 !
+  themes:
+  - Réseaux et télécoms
+  - Entreprises
+  source: LLB 07/10/08
+
+- id: e0587
+  date: '2004'
+  annee: 2004
+  texte: 'Le virus Sasser innove et fait des dégâts : il exploite une faille de sécurité de Microsoft, sans utiliser
+    de courriel !'
+  themes:
+  - Sécurité et chiffrement
+  source: Wikipedia
+
+- id: e0588
+  date: 2004 jan
+  annee: 2004
+  texte: Début en Europe (BBC) de la HDTV qui propose définition 5 X plus que la TV classique. (norme 1080i 50 hz)
+  nature: technique
+  source: LLB 31/12/03
+
+- id: e0589
+  date: 2004 mars
+  annee: 2004
+  texte: Harold Goddijn, CEO et fondateur de TomTom lance le premier **GPS** portable et sans clavier. Sa société
+    hollandaise va vite dominer le marché européen de ce genre d'engin.
+  source: Bizz sept 2007
+
+- id: e0590
+  date: 2004 mai
+  annee: 2004
+  texte: 'Internet : on compte 50 millions de sites Internet dans le monde'
+  themes:
+  - Réseaux et télécoms
+  source: Internetworldstats.com
+
+- id: e0591
+  date: 2004 nov
+  annee: 2004
+  texte: Le grand constructeur chinois de PC, **Lenovo** (ex Legend) rachète le division PC d'IBM , division devenue
+    déficitaire, même si la fabrication était déjà délocalisée.
+  constructeurs:
+  - IBM
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: Toute la presse 08/12/04
+
+- id: e0592
+  date: 2004 nov
+  annee: 2004
+  texte: Le Groupe Bull quitte définitivement le site de Louveciennes, héritage de CII.. Il centre ses activités
+    au Clays-sous-bois.
+  constructeurs:
+  - Bull
+  source: Gn
+
+- id: e0593
+  date: '2005'
+  annee: 2005
+  texte: On peu considérer cette année comme celle du début de la généralisation de l'utilisation de la technique
+    **Wi-Fi** pour les liaisons courtes entre PC et modem, ou entre PC et périphériques.
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  source: Gn
+
+- id: e0594
+  date: '2005'
+  annee: 2005
+  texte: Microsoft lance à grand bruit sa console de jeu Xbox 360, pour contrer sa rivale PS3.
+  constructeurs:
+  - Microsoft
+
+- id: e0595
+  date: '2005'
+  annee: 2005
+  texte: IBM lance la **série Z**, mainframes faisant suite à la série Z900.
+  constructeurs:
+  - IBM
+  source: Wikipedia Systèmes IBM
+
+- id: e0596
+  date: 2005 fev
+  annee: 2005
+  texte: 'Chad Hurley et Steve Chen lancent **YouTube**, un site d''échange videos pour amateurs. Le succès vient
+    très rapidement : après l''échange photos, c''est au tour de la video !'
+  source: Gn
+
+- id: e0597
+  date: 2005 fev
+  annee: 2005
+  texte: Démarrage de Google Maps :plans, itinéraires et images satellites
+  constructeurs:
+  - Google
+  themes:
+  - Réseaux et télécoms
+
+- id: e0598
+  date: 2005 juil
+  annee: 2005
+  texte: Lancement en Belgique de la télévision numérique par câble et de la télévision numérique via ligne ADSL
+    (Telenet, Belgacom)
+  lieux:
+  - Belgique
+  source: Gn
+
+- id: e0599
+  date: 2005 aout
+  annee: 2005
+  texte: Google rachète **Android**, petite société ayant développé un bon logiciel pour les téléphones intelligents
+    "smartphones". Prélude à l'entrée de Google sur ce marché en 2009.
+  constructeurs:
+  - Google
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  - Entreprises
+  source: wikipedia
+
+- id: e0600
+  date: 2005 aout
+  annee: 2005
+  texte: 'Annonce de la nouvelle version système d''exploitation Microsoft : **VISTA**'
+  constructeurs:
+  - Microsoft
+  themes:
+  - Logiciels et langages
+  source: La presse
+
+- id: e0601
+  date: 2005,sept
+  annee: 2005
+  texte: Le laboratoire IBM Zurich annonce la mise au point du module **TREC**, destiné à équiper les containers
+    utilisés pour les transports. (voir TREC dans lexique. ) L'utilisation débutera en 2007.
+  constructeurs:
+  - IBM
+  source: IBM
+
+- id: e0602
+  date: 2005 oct
+  annee: 2005
+  texte: Aujourd'hui on a des mémoires DRAM à 1 Gbit (à 1 tr /bit) à 1 milliard de transistors. Samsung vient d'annoncer
+    une mémoire Flash à 16 Gbits (avec 2 bits par transistors).
+  nature: technique
+  themes:
+  - Composants et mémoires
+  source: J. Bellec
+
+- id: e0603
+  date: 2005 nov
+  annee: 2005
+  texte: Apparition de la technologie **HSDPA** qui permet d'alimenter les GSM avec très haut débit.
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  source: LLB 14/02/06
+
+- id: e0604
+  date: 2005 nov
+  annee: 2005
+  texte: Livraison par Bull du super-calculateur Novascale Tera 10
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Gn
+
+- id: e0605
+  date: '2006'
+  annee: 2006
+  texte: Création à San Francisco du réseau social de minis blogs **Twitter**, qui va connaître un succès semblable
+    à celui de Facebook.
+  themes:
+  - Réseaux et télécoms
+  source: LLB 14/05/10
+
+- id: e0606
+  date: 2006 jun
+  annee: 2006
+  texte: La société US **EMC** annonce un système de stockage de données qui atteint pour la première fois le Péta-octet
+    (Pb).
+  source: LLB 29/06/06
+
+- id: e0607
+  date: 2006 jun
+  annee: 2006
+  texte: Commercialisation des premiers combinés **GSM-Appareil photo de qualité** valable (objectifs Zeiss).
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: Chasseur d'Images 07/06
+
+- id: e0608
+  date: 2006 jun
+  annee: 2006
+  texte: Faute de clients suffisants, fin du service "**sémaphone**" en B. Ce service fut ouvert en 1966.
+  nature: machine
+  source: Les journaux
+
+- id: e0609
+  date: 2006 juil
+  annee: 2006
+  texte: '**Twitter** a été lancé à San-Francisco au sein de la startup Odeo fondée par Noah Glass et Evan Williams.
+    C''est un outil de réseau social qui permet à un utilisateur d’envoyer gratuitement de brefs messages, des microblogs,
+    appelés *tweets* (« gazouillis »), sur l''internet, par messagerie ou par SMS. Ces messages sont limités à 140
+    caractères'
+  themes:
+  - Réseaux et télécoms
+  source: Wikipedia
+
+- id: e0610
+  date: 2006 sept
+  annee: 2006
+  texte: Lancement du disque Blue-Ray, bien adapté pour diffuser des films. Mais il sera concurrencé par le téléchargement
+    de films.
+  themes:
+  - Composants et mémoires
+  source: LLB 31/12/2010
+
+- id: e0611
+  date: '2006'
+  annee: 2006
+  texte: Premiers pas de la télévision numérique en Belgique via ADSL ou Cable. Premières applications de la VOD.
+  lieux:
+  - Belgique
+  source: GN
+
+- id: e0612
+  date: 2006 oct
+  annee: 2006
+  texte: 'Rachat de **YouTube** par **Google** pour 1.65 milliards $:'
+  themes:
+  - Réseaux et télécoms
+  source: La presse
+
+- id: e0613
+  date: 2006 nov
+  annee: 2006
+  texte: '**Internet** : on compte 100 millions de sites Internet dans le monde, dont la moitié seraient réellement
+    actifs.'
+  themes:
+  - Réseaux et télécoms
+  source: Internetworldstats.com
+
+- id: e0614
+  date: 2006 nov
+  annee: 2006
+  texte: '**Hewlet Packard** devient le premier groupe mondial informatique, en CA. Il dépasse ainsi IBM, et dans
+    le domaine des PC, il dépasse Dell.'
+  constructeurs:
+  - HP
+  themes:
+  - Ordinateurs et calculateurs
+  source: LLB 18/11/06
+
+- id: e0615
+  date: 2006 no
+  annee: 2006
+  texte: '**Google** aurait accumulé à cette date 60 millions de Gb de données répartis sur 200.000 serveurs !'
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  source: J. C.V. dans "Le Vif" 06/04/07
+
+- id: e0616
+  date: 2006 dec
+  annee: 2006
+  texte: Bull vend au Centre de Calcul Recherche et Technique un super calculateur **Novascale** d'une puissance
+    de 43 teraflops.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '[www.bull.com](http://www.bull.com)'

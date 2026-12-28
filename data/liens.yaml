@@ -1,0 +1,253 @@
+# Page Liens. langue : fr, nl, en, de, ca. Une adresse qui ne répond plus est redirigée par liens_archives.yaml.
+- groupe: Musées en français
+  liens:
+  - titre: Computer Museum NAM-IP, Namur
+    url: https://www.nam-ip.be/
+    texte: Il accueille la collection Bull-FEBB et, depuis 2016, celle du Computer Museum Unisys de Bruxelles (Jacques Laffut). [Présentation sur ce site](/musee/nam-ip/).
+    langue: fr
+  - titre: Fédération des Équipes Bull, France
+    url: http://www.feb-patrimoine.com
+    texte: L'ancien site de la fédération. Son musée d'Angers a dû fermer en 2012 et ses collections ont été stockées. Voir aussi son [catalogue des collections](http://www.feb-patrimoine.com/catalogue/collections_catalog.htm).
+    langue: fr
+  - titre: Notre patrimoine historique, Eviden
+    url: https://eviden.com/fr-fr/groupe-eviden/notre-patrimoine-historique
+    texte: Le site de la Fédération des Équipes Bull en France, abrité par Atos-Eviden depuis 2025.
+    langue: fr
+  - titre: PB2I, Belfort
+    url: https://pb2i-belfort.fr/index.html
+    texte: Patrimoine belfortain de l'industrie informatique (ex-Bull Belfort).
+    langue: fr
+  - titre: Musée du Centre de calcul de l'IN2P3, Lyon
+    url: https://cc.in2p3.fr/musee/
+    texte: Très belle ligne du temps. Espace visitable sous conditions.
+    langue: fr
+  - titre: MO5
+    url: https://mo5.com/
+    texte: Conservation du patrimoine du jeu vidéo, animé par Philippe Dubois.
+    langue: fr
+  - titre: ACONIT
+    url: https://www.aconit.org/spip/
+    texte: 'Association pour un conservatoire de l''informatique et de la télématique : base de données et fiches sur sa nombreuse collection. Sa [galerie virtuelle](https://db.aconit.org/dbgalerie/) vaut la visite.'
+    langue: fr
+  - titre: Computarium, Diekirch
+    url: https://computarium.lcd.lu/expoinfo/museevirtuel.html
+    texte: Musée virtuel du lycée classique de Diekirch. Riche surtout en petits éléments, très clair.
+    langue: fr
+  - titre: Musée de l'Informatique et du Numérique
+    url: http://www.musee-informatique-numerique.fr/
+    texte: Musée collaboratif en projet en France.
+    langue: fr
+  - titre: Répertoire de musées informatiques
+    url: http://www.thocp.net/reference/museum/museums.htm
+    texte: Europe et États-Unis. Utile mais pas à jour.
+    langue: en
+- groupe: Musées aux Pays-Bas
+  liens:
+  - titre: Computer Museum, Zwolle
+    url: https://computermuseum.nl/bonami/museum/
+    texte: Très grand musée consacré aux jeux interactifs sur anciens et plus récents ordinateurs.
+    langue: nl
+  - titre: HomeComputerMuseum, Helmond
+    url: https://www.homecomputermuseum.nl/
+    texte: Histoire des ordinateurs personnels ; les visiteurs ont accès à beaucoup des machines exposées.
+    langue: nl
+  - titre: Collection Wang de Jan van de Veen, Nijkerk
+    url: http://home.wxs.nl/%7Ejanvdv/wang/wangmuseum.htm
+    texte: Belle collection de machines à calculer et d'équipement ancien Wang.
+    langue: en
+- groupe: Musées en allemand
+  liens:
+  - titre: Heinz Nixdorf MuseumsForum, Paderborn
+    url: https://www.hnf.de/home.html
+    texte: Un des plus grands musées informatiques du monde (6000 m²).
+    langue: de
+  - titre: Deutsches Museum, Munich
+    url: https://www.deutsches-museum.de/
+    texte: L'énorme musée technique de Munich.
+    langue: de
+  - titre: Computermuseum de l'université de Stuttgart
+    url: https://www.f05.uni-stuttgart.de/informatik/fachbereich/computermuseum/
+    langue: de
+  - titre: FEB Deutschland
+    url: http://www.feb-d.de/index.htm
+    texte: Le site de nos collègues allemands.
+    langue: de
+  - titre: Technikum29
+    url: https://www.technikum29.de/en/
+    texte: Riche de divers ancêtres, dont de rares machines Wang et des machines Bull, en collaboration avec FEB Deutschland.
+    langue: en
+  - titre: Zuse-Computer-Museum, Hoyerswerda
+    url: https://zuse-computer-museum.com/
+    texte: Ouvert en 2017.
+    langue: de
+  - titre: Arithmeum, Bonn
+    url: https://www.arithmeum.uni-bonn.de/
+    texte: Très beau musée de l'histoire du calcul, au centre de Bonn.
+    langue: de
+  - titre: Oldenburger Computer-Museum
+    url: https://computermuseum-oldenburg.de/
+    texte: Ordinateurs personnels et jeux électroniques, en Basse-Saxe.
+    langue: de
+  - titre: Internetmuseum, Berlin
+    url: http://www.internetmuseum.berlin/
+    texte: Premier musée de l'Internet, annoncé pour 2016.
+    langue: de
+- groupe: Musées et histoire, en anglais
+  liens:
+  - titre: Computer History Museum, Mountain View
+    url: https://computerhistory.org/
+    texte: Anciennement à Boston. Riches collections, dont un PDP-1 et un IBM 350 Ramac, et une section originale sur l'histoire des logiciels. Peut-être un peu trop marqué par ses sponsors, Google et Microsoft.
+    langue: en
+  - titre: Bletchley Park
+    url: https://www.bletchleypark.org.uk/
+    texte: Ancien site des services secrets britanniques et lieu de mémoire d'Alan Turing, au nord de Londres. Incontournable !
+    langue: en
+  - titre: Rhode Island Computer Museum
+    url: https://www.ricomputermuseum.org
+    texte: D'intéressantes collections, bien documentées.
+    langue: en
+  - titre: Computer Conservation Society
+    url: http://www.computerconservationsociety.org/links.htm
+    texte: Conservation d'ordinateurs britanniques et de leurs logiciels.
+    langue: en
+  - titre: Russian Virtual Computer Museum
+    url: https://www.computer-museum.ru/english/m2.htm
+    texte: Détaille d'anciens ordinateurs soviétiques, forcément très peu connus.
+    langue: en
+  - titre: Chronologie de Mark Brader
+    url: http://www.davros.org/misc/chronology.html
+    texte: Les machines à calculer numériques jusqu'en 1952. Une des [sources](/sources/) de la chronologie.
+    langue: en
+  - titre: The Most Important Software Innovations
+    url: https://dwheeler.com/innovation/innovation.html
+    texte: David A. Wheeler y donne l'histoire de beaucoup des concepts et logiciels utilisés depuis 1837.
+    langue: en
+  - titre: Histoire de la carte perforée
+    url: http://www.cs.uiowa.edu/%7Ejones/cards/history.html
+    texte: Par D. W. Jones, université de l'Iowa.
+    langue: en
+  - titre: Histoire d'IBM
+    url: http://www-03.ibm.com/ibm/history/history/history_intro.html
+    texte: Les événements clés de l'histoire d'IBM, par IBM.
+    langue: en
+  - titre: 'IBM System/360 et System/3 : inventaire mondial'
+    url: http://www.ibmsystem3.nl/System360/index.html
+    texte: Relève les musées et collections possédant au moins un système 3 ou un système 360.
+    langue: en
+  - titre: Histoire de Digital Equipment (DEC)
+    url: http://www.accreditedonlinecolleges.net/history-of-the-digital-equipment-corporation-dec/
+    texte: Un résumé et d'intéressantes références.
+    langue: en
+  - titre: History of Computing, IT Rentals
+    url: http://www.itrentals.com/historyofcomputing/
+    texte: Ligne du temps illustrée depuis 1935, vue du Royaume-Uni. Très pédagogique !
+    langue: en
+  - titre: 50 Years of Information Technology
+    url: http://onlineitdegree.net/
+    texte: Site de Jacinda Frost, qui donne un grand nombre de références utiles.
+    langue: en
+  - titre: The Apple Museum
+    url: http://www.theapplemuseum.com/
+    texte: Toute l'histoire d'Apple et de ses produits.
+    langue: en
+  - titre: Les femmes dans l'histoire des ordinateurs
+    url: https://training.certstaff.com/News/36/History-of-Women-and-Computers
+    texte: Une liste de sites sur des femmes importantes dans l'histoire des ordinateurs.
+    langue: en
+- groupe: Collections
+  liens:
+  - titre: Musée Bolo, Lausanne
+    url: http://www.bolo.ch
+    texte: Impressionnant musée du PC constitué par Yves Bolognini, sur le site de l'École polytechnique fédérale de Lausanne.
+    langue: fr
+  - titre: Computissimo
+    url: https://www.computissimo.ch/v-fran/index.htm
+    texte: Belle collection de PC de Philippe Marmy.
+    langue: fr
+  - titre: System.cfg
+    url: https://www.system-cfg.com/
+    texte: Un collectionneur de PC en Provence.
+    langue: fr
+  - titre: SysIPL
+    url: https://www.sysipl.com/
+    texte: Un collectionneur près d'Aix-en-Provence, qui a entre autres quelques machines IBM intéressantes.
+    langue: fr
+  - titre: WDA
+    url: https://wda-fr.org/
+    texte: Association parisienne pour la préservation du patrimoine numérique ; site plein de renseignements, y compris historiques.
+    langue: fr
+  - titre: Informàtica històrica
+    url: http://www.informatica-historica.es
+    texte: Un collectionneur catalan de PC et d'imprimantes, spécialiste du Minitel. Machines peu connues ; site rédigé en catalan.
+    langue: ca
+  - titre: Calculatrices de bureau et de poche
+    url: http://www.devidts.com/be-calc/
+    texte: Un travail très complet.
+    langue: en
+  - titre: Oldcomputers.net
+    url: http://www.oldcomputers.net/
+    texte: Tout ce qui concerne les vieux PC.
+    langue: en
+  - titre: Silicium
+    url: https://oldskool.silicium.org/
+    texte: Des informations intéressantes sur un grand nombre d'anciens PC.
+    langue: fr
+  - titre: Collectiana
+    url: https://www.collectiana.org/index.html
+    texte: Fondation belge pour l'étude et le développement des collections d'art et de culture.
+    langue: fr
+  - titre: Collection Claude Chevillet, Auterive
+    texte: Collection privée orientée Bull, en Haute-Garonne. Pas de site connu.
+    langue: fr
+  - titre: Machines à calculer de Fabrice Lété, Mons
+    texte: La page se trouvait sur Google+, service fermé depuis.
+    langue: fr
+- groupe: Autres sites sur l'histoire de l'informatique
+  liens:
+  - titre: Histoire de l'informatique, Serge Rossi
+    url: http://histoire.info.online.fr/
+    texte: Avec une [chronologie illustrée des ordinateurs](http://histoire.info.online.fr/ordinateurs.html).
+    langue: fr
+  - titre: Histoire des systèmes d'exploitation sur PC
+    url: http://bruno.duffet.free.fr/technique/chrono.html
+    texte: Par Bruno Duffet.
+    langue: fr
+  - titre: Une histoire de GCOS
+    url: https://www.feb-patrimoine.com/PROJET/gcos8/large_systems.htm
+    texte: Par Jean Bellec.
+    langue: en
+  - titre: L'évolution de l'informatique, Jean Bellec
+    url: http://perso.wanadoo.fr/jeanbellec
+    texte: Pour une étude poussée.
+    langue: fr
+  - titre: « Mais qui a inventé l'ordinateur ? »
+    url: http://mapage.noos.fr/fholvoet/index.htm
+    langue: fr
+  - titre: Musée de François Guiller
+    url: https://www.histoire-informatique.org/musee/
+    texte: Très riche en illustrations et informations inédites.
+    langue: fr
+  - titre: Histoire illustrée de P. Boursin
+    url: http://pboursin.club.fr/bonus4b.htm
+    texte: Voir surtout la partie 1980 à 1999.
+    langue: fr
+  - titre: Les premiers ordinateurs
+    url: http://www.inter-dev.ch/histinformatique/88-les-premiers-ordinateurs.html
+    texte: Bon résumé illustré.
+    langue: fr
+  - titre: Liens vers les « ordinosaures »
+    url: http://pichotjm.free.fr/LiensSitesOrdinosaures.html
+    texte: Une liste de liens bien organisée.
+    langue: fr
+  - titre: Vieux connecteurs
+    url: http://www.libellules.ch/interfaces_connecteurs_ext.php
+    texte: Pour s'y retrouver dans les interfaces et connecteurs.
+    langue: fr
+  - titre: TOP500
+    url: https://top500.org/
+    texte: 'Une curiosité actuelle : les machines les plus performantes du monde.'
+    langue: en
+  - titre: Mémoires utilisées en informatique
+    url: https://www.financialforce.com/library/cloud-computing-software/
+    texte: Liste en anglais.
+    langue: en

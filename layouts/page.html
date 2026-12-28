@@ -1,0 +1,11 @@
+{{ define "main" }}{{ $slug := path.Base .RelPermalink }}
+<p class="fil"><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a>{{ with .Params.groupe }} › {{ . }}{{ end }}</p>
+<h1>{{ .Title }}</h1>{{ with .Params.resume }}<p class="chapo">{{ . }}</p>{{ end }}
+{{ if ge (len (findRE `<h2` .Content)) 4 }}<details class="sommaire"><summary>Sommaire</summary>{{ .TableOfContents }}</details>{{ end }}
+<article class="texte"{{ with .Params.langue }} lang="{{ . }}"{{ end }}>{{ .Content }}</article>
+{{ with .Params.droits }}<p class="meta">© {{ . }}</p>{{ end }}
+{{ with .Params.machines }}<section><h2>Les machines concernées</h2><ul class="cartes">{{ range . }}{{ with site.GetPage (printf "/machines/%s" .) }}{{ partial "carte.html" . }}{{ end }}{{ end }}</ul></section>{{ end }}
+{{ $ev := partialCached "index-evenements.html" . }}{{ with .Params.evenements }}<section><h2>Dans la chronologie</h2><ol class="frise simple">{{ range . }}{{ with index $ev . }}<li class="annee"><h3>{{ .annee }}</h3><ul>{{ partial "evenement.html" . }}</ul></li>{{ end }}{{ end }}</ol></section>{{ end }}
+{{ $g := .Parent.RegularPages.ByWeight }}{{ with .Params.groupe }}{{ $g = where $g "Params.groupe" . }}{{ end }}{{ $moi := 0 }}{{ range $i, $p := $g }}{{ if eq $p $ }}{{ $moi = $i }}{{ end }}{{ end }}
+<nav class="suite" aria-label="Pages voisines">{{ if gt $moi 0 }}{{ with index $g (sub $moi 1) }}<a href="{{ .RelPermalink }}"><small>Précédent</small>{{ .Title }}</a>{{ end }}{{ end }}{{ with index $g (add $moi 1) }}<a class="apres" href="{{ .RelPermalink }}"><small>Suivant</small>{{ .Title }}</a>{{ end }}</nav>
+{{ end }}

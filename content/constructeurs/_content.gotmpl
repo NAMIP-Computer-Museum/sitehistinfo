@@ -1,0 +1,8 @@
+{{/* Une page par constructeur cité au moins deux fois. */}}
+{{ $n := newScratch }}
+{{ range hugo.Data.evenements }}{{ range . }}{{ range .constructeurs }}{{ $n.Add . 1 }}{{ end }}{{ end }}{{ end }}
+{{ range $nom, $nb := $n.Values }}
+  {{ if and (ge $nb 2) (ne $nom "Bull") }}
+    {{ $.AddPage (dict "kind" "page" "path" ($nom | urlize) "title" $nom "params" (dict "constructeur" $nom "nombre" $nb)) }}
+  {{ end }}
+{{ end }}

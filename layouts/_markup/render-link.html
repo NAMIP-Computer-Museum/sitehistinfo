@@ -1,0 +1,3 @@
+{{- $u := .Destination }}{{ $ext := strings.HasPrefix $u "http" }}{{ if strings.HasPrefix $u "/" }}{{ with site.GetPage (strings.TrimSuffix "/" $u) }}{{ $u = .RelPermalink }}{{ else }}{{ errorf "Lien interne casse : %s" $u }}{{ end }}{{ else if not $ext }}{{ with .PageInner.Resources.Get $u }}{{ $u = .RelPermalink }}{{ end }}{{ end -}}
+{{ $arch := hugo.Data.liens_archives }}{{ if isset $arch $u }}{{ with index $arch $u }}<a href="{{ . }}" rel="noopener">{{ $.Text }}</a> <small>(archive)</small>{{ else }}{{ .Text }}{{ end }}{{ else }}<a href="{{ $u }}"{{ if $ext }} rel="noopener"{{ end }}>{{ .Text }}</a>{{ end }}
+{{- /* */ -}}

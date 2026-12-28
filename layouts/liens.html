@@ -1,0 +1,4 @@
+{{ define "main" }}{{ $p := . }}{{ $langues := dict "fr" "français" "nl" "néerlandais" "en" "anglais" "de" "allemand" "ca" "catalan" }}<h1>{{ .Title }}</h1><div class="chapo">{{ .Content }}</div>
+<p>« (archive) » signale un site disparu ou modifié : le lien ouvre une ancienne copie conservée par l'Internet Archive.</p>
+{{ range hugo.Data.liens }}<section><h2>{{ .groupe }}</h2><ul class="sites">{{ range .liens }}<li>{{ if .url }}{{ $p.RenderString (printf "[%s](%s)" .titre .url) }}{{ else }}{{ .titre }}{{ end }}{{ if ne .langue "fr" }} <small>en {{ index $langues .langue }}</small>{{ end }}{{ with .texte }}<p>{{ $p.RenderString . }}</p>{{ end }}</li>
+{{ end }}</ul></section>{{ end }}{{ end }}

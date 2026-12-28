@@ -1,0 +1,23 @@
+{{/* evs : événements ; machines : pages ; filtres : booléen. Regroupe tout par année. */}}
+{{ $evs := .evs }}{{ $machines := .machines }}{{ $an := slice }}{{ $themes := slice }}
+{{ range $evs }}{{ if and .annee (not .prevision) }}{{ $an = $an | append (int .annee) }}{{ end }}{{ range .themes }}{{ $themes = $themes | append . }}{{ end }}{{ end }}
+{{ range $machines }}{{ with .Params.annee }}{{ $an = $an | append (int .) }}{{ end }}{{ end }}
+{{ if .filtres }}
+<form class="filtres" id="filtres">
+<fieldset><legend>Montrer</legend>
+<label><input type="radio" name="vue" value="" checked><span>Tout</span></label><label class="b"><input type="radio" name="vue" value="bull"><span>Bull</span></label><label><input type="radio" name="vue" value="belgique"><span>Belgique</span></label></fieldset>
+<label class="champ">Thème<select name="theme"><option value="">Tous les thèmes</option>{{ range $themes | uniq | sort }}<option>{{ . }}</option>{{ end }}</select></label>
+<label class="champ">Mot-clé<input type="search" name="q"></label>
+<p id="compte" aria-live="polite"></p></form>
+{{ end }}
+<ol class="frise">
+{{ range $an | uniq | sort }}{{ $a := . }}
+<li class="annee"><h2>{{ if lt $a 0 }}{{ sub 0 $a }} av. J.-C.{{ else }}{{ $a }}{{ end }}</h2><ul>
+{{ range where $machines "Params.annee" $a }}{{ partial "frise-machine.html" . }}{{ end }}
+{{ range $evs }}{{ if and .annee (not .prevision) }}{{ if eq (int .annee) $a }}{{ partial "evenement.html" . }}{{ end }}{{ end }}{{ end }}
+</ul></li>{{ end }}
+{{ $sans := where $evs "annee" "eq" nil }}{{ $msans := slice }}{{ range $machines }}{{ if not .Params.annee }}{{ $msans = $msans | append . }}{{ end }}{{ end }}
+{{ if or $sans $msans }}<li class="annee"><h2>Sans date</h2><ul>{{ range $msans }}{{ partial "frise-machine.html" . }}{{ end }}{{ range $sans }}{{ if not .prevision }}{{ partial "evenement.html" . }}{{ end }}{{ end }}</ul></li>{{ end }}
+</ol>
+{{ $prev := where $evs "prevision" true }}{{ with $prev }}
+<section class="previsions"><h2>Événements possibles</h2><p>Prévisions de l'auteur, à lire avec leur date d'écriture en tête.</p><ol class="frise"><li class="annee"><h3></h3><ul>{{ range . }}{{ partial "evenement.html" . }}{{ end }}</ul></li></ol></section>{{ end }}

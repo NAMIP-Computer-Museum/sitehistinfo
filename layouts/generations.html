@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{ $m := (site.GetPage "/machines").RegularPages }}{{ $ev := partialCached "index-evenements.html" . }}
+<h1>{{ .Title }}</h1><div class="chapo">{{ .Content }}</div>
+<ol class="periodes">{{ range hugo.Data.generations }}{{ $g := . }}{{ $n := 0 }}{{ range $m }}{{ if eq (string .Params.generation) $g.code }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+<li><a href="#g{{ .code }}"><span>{{ .dates }}</span><b>{{ .technologie }}</b><small>{{ if $n }}{{ $n }} fiches{{ else }}aucune machine{{ end }}</small></a></li>{{ end }}</ol>
+{{ range hugo.Data.generations }}{{ $g := . }}
+<section id="g{{ .code }}"><h2>{{ .nom }} : {{ .technologie | lower }}</h2><p class="texte">{{ .texte }}</p>
+<h3>Quelques jalons</h3><ol class="frise simple">{{ range .evenements }}{{ with index $ev . }}<li class="annee"><h3>{{ .annee }}</h3><ul>{{ partial "evenement.html" . }}</ul></li>{{ end }}{{ end }}</ol>
+{{ $l := slice }}{{ range $m.ByParam "annee" }}{{ if eq (string .Params.generation) $g.code }}{{ $l = $l | append . }}{{ end }}{{ end }}
+{{ with $l }}<h3>Les machines</h3><ul class="cartes">{{ range . }}{{ partial "carte.html" . }}{{ end }}</ul>{{ end }}</section>{{ end }}
+{{ $l := slice }}{{ range $m.ByParam "annee" }}{{ if eq (string .Params.generation) "?" }}{{ $l = $l | append . }}{{ end }}{{ end }}
+{{ with $l }}<section id="a-classer"><h2>À classer</h2><p class="texte">Les fiches ne permettent pas de trancher, ou la machine se situe entre deux générations.</p><ul class="cartes">{{ range . }}{{ partial "carte.html" . }}{{ end }}</ul></section>{{ end }}
+{{ end }}

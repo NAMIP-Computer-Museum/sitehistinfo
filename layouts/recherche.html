@@ -1,0 +1,17 @@
+{{ define "main" }}{{ $l := slice }}
+{{ range where site.RegularPages "Layout" "not in" (slice "recherche" "contact" "glossaire" "generations") }}{{ if not (in (slice "periodes" "parcours" "constructeurs") .Section) }}
+{{ $t := .Plain }}{{ if eq .Layout "liens" }}{{ range hugo.Data.liens }}{{ range .liens }}{{ $t = printf "%s %s. %s" $t .titre (.texte | default "" | $.RenderString | plainify) }}{{ end }}{{ end }}{{ end }}
+{{ if eq .Layout "sources" }}{{ range hugo.Data.sources }}{{ range .refs }}{{ $t = printf "%s %s : %s." $t .abrege (.reference | $.RenderString | plainify) }}{{ end }}{{ end }}{{ end }}
+{{ if eq .Layout "inventaire" }}{{ range hugo.Data.inventaire }}{{ $t = printf "%s %s %s %v %s." $t .genre (.modele | default "") (.annee | default "") (.marque | default "") }}{{ end }}{{ end }}
+{{ $k := cond (eq .Section "machines") "Machines" (cond (eq .Section "dossiers") "Dossiers" "Musée et pages") }}
+{{ $l = $l | append (dict "k" $k "t" .Title "u" .RelPermalink "x" (printf "%s %s" (.Params.resume | default "") $t | htmlUnescape | strings.TrimSpace)) }}{{ end }}{{ end }}
+{{ range slice "/parcours" "/periodes" }}{{ range (site.GetPage .).RegularPages }}{{ $l = $l | append (dict "k" "Musée et pages" "t" .Title "u" .RelPermalink "x" (.Plain | htmlUnescape)) }}{{ end }}{{ end }}
+{{ $u := (site.GetPage "/generations").RelPermalink }}{{ range hugo.Data.generations }}{{ $l = $l | append (dict "k" "Musée et pages" "t" (printf "Générations : %s" .nom) "u" $u "x" (.texte | default "" | $.RenderString | plainify | htmlUnescape)) }}{{ end }}
+{{ range (site.GetPage "/periodes").RegularPages }}{{ $u := .RelPermalink }}{{ range index hugo.Data.evenements (printf "p%d" (int .Params.numero)) }}{{ $l = $l | append (dict "k" "Chronologie" "t" (string (.date | default .annee)) "u" (printf "%s#%s" $u .id) "x" (.texte | $.RenderString | plainify | htmlUnescape)) }}{{ end }}{{ end }}
+{{ $u = (site.GetPage "/glossaire").RelPermalink }}{{ range hugo.Data.glossaire }}{{ $l = $l | append (dict "k" "Glossaire" "t" .terme "u" (printf "%s#%s" $u .id) "x" (.sens | $.RenderString | plainify | htmlUnescape)) }}{{ end }}
+{{ $r := $l | jsonify | resources.FromString "recherche.json" | fingerprint }}
+<h1>{{ .Title }}</h1>
+<form id="cherche" class="cherche" role="search" data-index="{{ $r.RelPermalink }}"><label for="q">Machine, personne, sigle, année…</label><input id="q" type="search" name="q"><button>Rechercher</button></form>
+<p id="bilan" class="compte" aria-live="polite"></p><nav id="types" class="lettres" aria-label="Types de résultats"></nav><div id="resultats"></div>
+<noscript><p>La recherche a besoin de JavaScript. Vous pouvez aussi parcourir la <a href="{{ "periodes/" | relURL }}">chronologie</a> ou le <a href="{{ "glossaire/" | relURL }}">glossaire</a>.</p></noscript>
+{{ end }}

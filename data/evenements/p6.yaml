@@ -1,0 +1,1768 @@
+# Evenements de la chronologie. C'est la version de reference : corrigez directement ici.
+# date : telle qu'affichee ; annee : nombre, sert au classement.
+# texte et source : Markdown (**gras**, [lien](adresse)).
+# constructeurs, lieux, themes : etiquettes. Les themes ont ete proposes par mots-cles et sont a relire.
+
+- id: e0617
+  date: '2007'
+  annee: 2007
+  texte: Netflix devient le principal acteur pour la diffusion de vidéos à la demande sur ordinateurs et périphériques
+    divers; Sa progression devient fulgurante. En 2020, Netflix comptait plus de 200.000 abonnés !
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: Wikipedia Netflix
+
+- id: e0618
+  date: 2007 fev
+  annee: 2007
+  texte: '**Intel lance les transistors** ultra-miniaturisés, gravés en 45 nanometres (nm) . Ses nouveaux processeurs
+    de la série "Intel Core 2" en comporteront des centaines de millions. Le 3 Ghz sont atteints pour les cycles
+    PC.'
+  constructeurs:
+  - Intel
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: '[www.intel.com](http://www.intel.com)'
+
+- id: e0619
+  date: 2007 avril
+  annee: 2007
+  texte: 'Les **micros-disques magnétiques portables** s''imposent : LaCie offre par ex une unité de 130\*112\*20
+    mm de plus de 100 Gb au prix de 140 $. L''ali via la connexion USB suffit !'
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: Bizz Magazine
+
+- id: e0620
+  date: 2007 mai
+  annee: 2007
+  texte: Les **reconnaissance vocale devient pratique** pour un utilisateur non averti, du moins en usage dictée
+    vers Microsoft Word, grâce à la version 9 du logiciel "Dragon Naturaly Speaking"(disponible en Français) 140
+    €
+  themes:
+  - Logiciels et langages
+  source: Nuance Fr & B
+
+- id: e0621
+  date: 2007 mai
+  annee: 2007
+  texte: '**Facebook (f8)** devient une plateforme accessible à des applicatifs divers. Dès lors, la croissance
+    du réseau croit environ d''''un milliard d''utilisateurs sur 5 ans. Les publicitaires nourrissent le système.
+    50 millions d''utilisateurs à cette date ?'
+  constructeurs:
+  - Facebook
+  themes:
+  - Réseaux et télécoms
+  source: LL Entreprise 22/6/2019
+
+- id: e0622
+  date: 2007 oct
+  annee: 2007
+  texte: 'NEC lance le super calculateur le plus puissant du moment : le **NEC SX-9**. Il atteindra les 839 teraflops'
+  constructeurs:
+  - NEC
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: Entreprises 26/10/07
+
+- id: e0623
+  date: '2007'
+  annee: 2007
+  texte: Création par Houston du système **Dropbox** d'abord destiné aux iPhones d'Apple.
+  source: MIT revue sept 2012
+
+- id: e0624
+  date: 2007 nov
+  annee: 2007
+  texte: Décision sur le financement du système européen **Gallileo** destiné à concurrencer le système GPS.
+  source: la presse
+
+- id: e0625
+  date: 2007 nov
+  annee: 2007
+  texte: 'Lancement de l'' **IPhone**, le premier système portable à usage universel : téléphone, lecteur MP3, Internet,
+    ...Ce concept de Steve Job aura un succès universel.'
+  constructeurs:
+  - Apple
+  nature: machine
+  themes:
+  - Réseaux et télécoms
+  source: la presse
+
+- id: e0626
+  date: 2007 nov
+  annee: 2007
+  texte: Le constructeur de Taïwan **ASUS** lance la première fabrication à grande échelle de l'**EeePC**, un petit
+    PC portable avec mémoire SSD de 4Gb, 3 ports USB . Diffusé avec soft Linux. Prix à partir de 350 euros.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Logiciels et langages
+  source: LLB Economique 10/05/08
+
+- id: e0627
+  date: 2007 nov
+  annee: 2007
+  texte: A cette date il n'y a pratiquement plus de stations de travail en **RISC / UNIX**, elles fonctionnent sur
+    base de **X64** avec **Windows ou Linux**
+  themes:
+  - Logiciels et langages
+
+- id: e0628
+  date: '2008'
+  annee: 2008
+  texte: Le réseau TOR est déployé; c'est un réseau du type Internet, mais totalement privé, oùles sites ne sont
+    pas accessibles par les moteurs de recherche. Ils servent aux échanges entre organisations soucieuses des droits
+    de l'homme et de la libre information. Ils servent aussi aux organisations mafieuses et à leurs échanges en
+    cryptomonaies. Mieux connu sous le nom de DARKNET.
+  themes:
+  - Réseaux et télécoms
+  - Sécurité et chiffrement
+  source: Charlotte de Condé dans La Libre Eco 10/12/23
+
+- id: e0629
+  date: 2008 fev
+  annee: 2008
+  texte: Le standard **Blu-Ray** s'impose définitivement sur HD-DVD. Le marché des disques optiques à haute capacité
+    s'ouvre au grand public, mais démarre doucement.
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: lse, Wikipedia
+
+- id: e0630
+  date: 2008 fev
+  annee: 2008
+  texte: La Chine devient le premier utilisateur mondial du **WEB** avec 220 millions d'internautes, devançant USA
+    et Japon.
+  themes:
+  - Réseaux et télécoms
+  source: lPh. Paquet LLB 31/03/09
+
+- id: e0631
+  date: 2008 sept
+  annee: 2008
+  texte: Google lance **Android** 1.0, un système opératoire destiné aux petits portables et aux "téléphones intelligents".
+    Bien vu, car ce dernier marché va se développer à grande vitesse.
+  constructeurs:
+  - Google
+  themes:
+  - Réseaux et télécoms
+  source: Google
+
+- id: e0632
+  date: 2008 oct
+  annee: 2008
+  texte: Le service de sondage et de synchronisation Doodle.com est mis en serviice per deux Suisses. Appartient
+    depuis 2014 au groupe de presse zurichois Temedia.
+  constructeurs:
+  - Doodle
+  source: 'Wikipedia : doodle.com'
+
+- id: e0633
+  date: 2008 dec
+  annee: 2008
+  texte: '**WEB** : Le milliard d''Internautes inscrits est dépassé ! (évaluation)'
+  themes:
+  - Réseaux et télécoms
+  source: la presse
+
+- id: e0634
+  date: 2008 dec
+  annee: 2008
+  texte: Première version de Google Chrome, basé sur le logiciel libre Chromium. Dès 2012 il sera le navigateur
+    le plus utilisé dans le monde ! Il propose déjà la traduction de plus de 50 langues. Mais des phrases simples.
+  constructeurs:
+  - Google
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  source: Wikipedia
+
+- id: e0635
+  date: 2009 jan
+  annee: 2009
+  texte: La grande **crise financière et économique** entraîne des chutes de production et des licenciements chez
+    tous les acteurs de l'informatique, surtout les constructeurs. En particulier NEC.
+  source: la presse
+
+- id: e0636
+  date: '2009'
+  annee: 2009
+  texte: 'Encore des progrès en disques durs grand public : 2 Téraoctets pour 100 euros ! 40 Gb sur clé usb'
+  themes:
+  - Composants et mémoires
+  source: LLB 31/12/2010
+
+- id: e0637
+  date: '2009'
+  annee: 2009
+  texte: Brian Acton et Jan Koum créent **WhatsApp**, système simple d'échange entre smartphones. Appelé à un grand
+    succès dans le continet américain.
+  themes:
+  - Réseaux et télécoms
+
+- id: e0638
+  date: '2009'
+  annee: 2009
+  texte: Microsoft met à disposition une encyclopédie disponible d'abord sur CD, puis DVD et sur le Web. Sera abandonné
+    en fin octobre 2009 car complètement submergé par le succès de Wikipédia.
+  constructeurs:
+  - Microsoft
+  themes:
+  - Réseaux et télécoms
+  source: Wikipedia
+
+- id: e0639
+  date: '2009'
+  annee: 2009
+  texte: Google a conçu le langage **Go** destiné à faciliter à ses programmeurs la gestion des systèmes multitâches
+    et multiprocesseurs. Go est mis en logiciel libre.
+  constructeurs:
+  - Google
+  themes:
+  - Composants et mémoires
+  - Logiciels et langages
+  - Réseaux et télécoms
+  source: Courrier International sept 2015
+
+- id: e0640
+  date: '2009'
+  annee: 2009
+  texte: 'Lancés depuis le Japon par un inconnu : **Bitcoin**, un système de monnaie virtuelle qui aura des hauts
+    et des bas. Utilise un système **Blockchain** ou grand livre crypté gérant et stockant les transactions financières
+    entre partenaires. Inconvénient ; il n''y a pas d''arbitre.'
+  themes:
+  - Sécurité et chiffrement
+  source: LLB Entreprise 30/4/2016
+
+- id: e0641
+  date: 2009 mar
+  annee: 2009
+  texte: '**NEC** décide de quitter la commercialisation de ses ordinateurs hors du Japon, pour cause de non rentabilité.'
+  themes:
+  - Ordinateurs et calculateurs
+  source: TT Hardware
+
+- id: e0642
+  date: 2009 avr
+  annee: 2009
+  texte: '**Intel** lance deux nouveau processeur : **Xeon 3500 et 5500**, basés sur une architecture dite "Nehalem
+    et comportent 4 coeurs. Intérêt : consomme que 10 w au repos. La cadence peut atteindre respectivement 1,86
+    et 3,2 Ghz.'
+  constructeurs:
+  - Intel
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: www.cublic.com
+
+- id: e0643
+  date: 2009 jun
+  annee: 2009
+  texte: Rachat de **Sun Microsystems** par **Oracle**. Oracle, très grand éditeur de logiciels de gestion et d'une
+    base de donnée réputée. Sun à qui appartient le langage Java, utilisé entre autre dans des produits de Oracle.
+    De plus Sun est connu par ses serveurs de réseau.
+  constructeurs:
+  - Oracle
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  - Réseaux et télécoms
+  source: Communiqué AFP 21/04/09
+
+- id: e0644
+  date: 2009 jun
+  annee: 2009
+  texte: Bull annonce sa nouvelle série de supercalculateurs de très haute puissance Bullx, du domaine des "HPC"
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: '"La recherche" juillet/aout'
+
+- id: e0645
+  date: 2009 jul
+  annee: 2009
+  texte: '**Google** annonce son OS Chrome, au départ destiné aux petits PC portables.'
+  constructeurs:
+  - Google
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  source: la presse
+
+- id: e0646
+  date: 2009 jul
+  annee: 2009
+  texte: Microsoft annonce une version "on-line" de sa suite Office
+  constructeurs:
+  - Microsoft
+
+- id: e0647
+  date: 2009 aout
+  annee: 2009
+  texte: Microsoft signe un accord de coopération avec Yahoo, afin de contrer Google
+  constructeurs:
+  - Microsoft
+  themes:
+  - Réseaux et télécoms
+  source: la presse
+
+- id: e0648
+  date: 2009 sep
+  annee: 2009
+  texte: 'Bull a un nouvel actionnaire à majorité de plus de 5% : Mn Service NV, de droit néerlandais.'
+  constructeurs:
+  - Bull
+  source: CercleFinance.com
+
+- id: e0649
+  date: 2009 sep
+  annee: 2009
+  texte: le réseau social "**Facebook**" a 5 ans et compte plus de 200 millions de membres actifs ! .
+  constructeurs:
+  - Facebook
+  themes:
+  - Réseaux et télécoms
+  source: Olivier Bogaert (Classic 21)
+
+- id: e0650
+  date: 2009 sep
+  annee: 2009
+  texte: '**Xerox** rachète très cher la société de service US "**ACS**", pour devenir la première en gestion de
+    documents professionnels. Xerox saura-t-il digérer ce gros morceau ?'
+  constructeurs:
+  - Xerox
+  themes:
+  - Entreprises
+  source: LLB 29/09/09
+
+- id: e0651
+  date: 2009 oct
+  annee: 2009
+  texte: 'Google met au point son nouvel algorithme de recherche : "Caffeine", qui fonctionne dans le même contexte
+    que l''ancien.'
+  constructeurs:
+  - Google
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  source: Gn 13/08/09
+
+- id: e0652
+  date: 2009 nov
+  annee: 2009
+  texte: Internet Service Provider of Belgium déclare que le nombre de 3 millions d'**internautes** est atteint
+    en B.
+  lieux:
+  - Belgique
+  themes:
+  - Réseaux et télécoms
+  source: '[www.ispa.be](http://www.ispa.be)'
+
+- id: e0653
+  date: 2009 dec
+  annee: 2009
+  texte: '**Thianhe-1**, premier super calculateur chinois : environ 0,5 petaflops'
+  themes:
+  - Ordinateurs et calculateurs
+  source: MIT tech review
+
+- id: e0654
+  date: 2009 dec
+  annee: 2009
+  texte: Le succès des réseaux sociaux est énorme. Plus de 100 millions de personnes utilisent **Twitter**. Barak
+    Obama l'utilisa cette année pour sa campagne électorale. De son côté **Facebook** déclare 250 millions d'utilisateurs.
+  themes:
+  - Réseaux et télécoms
+  source: sources Twitter et Facebook
+
+- id: e0655
+  date: '2010'
+  annee: 2010
+  texte: 'Entreprise belge créée par Fabien Pinckaers. Recioir en 2010 un prix "Young Innovator". Odoo va rapidement
+    se faire une place internationalement dans l''édition de logiciels de gestion d''entreprise.(ERP). Concurrents
+    importants: Oracle, SAP, SAGE : . Avantage : Open Source'
+  constructeurs:
+  - Odoo
+  lieux:
+  - Belgique
+  themes:
+  - Logiciels et langages
+  source: https://fr.wikipedia.org/wiki/Liste\_de\_progiciels\_de\_gestion\_intégrés https://www.odoo.com/fr\_FR/
+
+- id: e0656
+  date: '2010'
+  annee: 2010
+  texte: Le **virus Stuxnet** est crée par les USA et les Israéliens pour pirater les installations d'enrichissement
+    d'uranium de l'Iran. Mais il va se répandre sur tout un ensemble de systèmes industriels, surtout en Iran !
+  themes:
+  - Sécurité et chiffrement
+  source: '[http://www.slate.fr/story/30471/stuxnet-virus-programme-nucleaire-iranien](http://www.slate.fr/story/30471/stuxnet-virus-programme-nucleaire-iranien)'
+
+- id: e0657
+  date: 2010 oct
+  annee: 2010
+  texte: Le jeu Pokémon fut inventé par le japonais Satoshi Tajiri en 1996. Nitendo en fit une version à succès
+    à partir de cette date pour sa console de jeux.
+  constructeurs:
+  - Nitendo
+  source: Wikipedia
+
+- id: e0658
+  date: '2010'
+  annee: 2010
+  texte: 'Apple lance la tablette **iPAD**. Ce n''est pas la première du genre, mais c''est elle qui sera à la base
+    du succès extraordinaire des **tablettes numériques** en seulement 3 ans de temps ! Sur Wikipedia on peut cependant
+    lire une alerte santé relative à ce type de produit : il induit des positions corporelles néfastes.'
+  constructeurs:
+  - Apple
+  nature: machine
+  source: Wikipedia
+
+- id: e0659
+  date: 2010 jan
+  annee: 2010
+  texte: Google annonce un nouveau téléphone intelligent dont le matériel est fourni par son partenaire Tawainais
+    HTC et le logiciel Android 2.1 de Google. Troisième tentative de Google de percer sur ce marché très concurrentiel.
+    (Quoiqu'Android équipe déjà plusieurs "smartphones").
+  constructeurs:
+  - Google
+  nature: machine
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  source: la presse
+
+- id: e0660
+  date: 2010 jan
+  annee: 2010
+  texte: 'Bull a un nouveau partenaire, majoritaire : **CRESCENDO INDUSTRIES**, dont la division AMESYS est spécialisée
+    dans les systèmes sécurisés.'
+  constructeurs:
+  - Bull
+  themes:
+  - Sécurité et chiffrement
+  source: Bull Ass Gen et site internet
+
+- id: e0661
+  date: 2010 mai
+  annee: 2010
+  texte: '**SAP**, spécialiste des logiciels de gestion, rachète Sybase (US) spécialiste en bases de donnée et concurrent
+    d''Oracle.'
+  constructeurs:
+  - SAP
+  themes:
+  - Logiciels et langages
+  - Entreprises
+  source: la presse (AFP)
+
+- id: e0662
+  date: 2010 mai
+  annee: 2010
+  texte: 'Des mémoires internes ou externes pour PC de 1.000 Gb **(un Tb)** sont désormais accessibles à un prix
+    très abordable : 80 euros et deviennet vite un standard dans les offres.'
+  nature: technique
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: catalogues PC
+
+- id: e0663
+  date: 2010 aout
+  annee: 2010
+  texte: Début de ce mois, Apple livre son IPOD 4, appareil 3G. En 8 jours il écoule 4 millions d'exemplaires dans
+    le monde ! Des files parfois surprenante à la porte des magasins pour être les premiers à en avoir. Pourtant
+    un léger problème de réception oblige Apple à livrer une petite housse "qui va avec" et résoud le problème.
+  constructeurs:
+  - Apple
+  nature: machine
+  source: la presse
+
+- id: e0664
+  date: 2010 jul
+  annee: 2010
+  texte: '**zEnterprise** 196, le premier de la nouvelle gamme de **Mainframe IBM**, devrait être commercialisé
+    à partir de ce trimestre, avec des prix commençant à 1 million de dollars. Les spécifications de la machine
+    justifient selon IBM l''appellation « *datacenter dans un boîtier* » ou c« *loud dans un boîtier* ». Avec 96
+    processeurs de dernière génération à 5,2 GHz, la puissance de calcul permet des transactions en temps réel,
+    et le système supporte jusqu''à 100 000 images virtuelles. « *Personne au cours de cette décennie* » n''offrira
+    ce niveau de virtualisation, selon Mills.'
+  constructeurs:
+  - IBM
+  nature: machine
+  themes:
+  - Composants et mémoires
+  source: IBM comm presse
+
+- id: e0665
+  date: 2010 jul
+  annee: 2010
+  texte: L'Etat-major de Bull quitte Les Clayes et va à Issy les Moulinaux. Il laisse la place à un très puissant
+    centre de traitement.
+  constructeurs:
+  - Bull
+  source: FEB Actualité n°71
+
+- id: e0666
+  date: 2010 jul
+  annee: 2010
+  texte: '**Facebook** déclare avoir atteint les 500 millions d''utilisateurs.'
+  constructeurs:
+  - Facebook
+  themes:
+  - Réseaux et télécoms
+  source: la presse spécialisée
+
+- id: e0667
+  date: 2010 aout
+  annee: 2010
+  texte: '**Intel** rachète l''éditeur de logiciels anti-virus **McAfee**. Ceci marque l''entrée des anti-virus
+    dans le hardware : puces silicium et disques. C''est rendu nécessaire pour empêcher les virus de pénétrer les
+    logiciels qui leur font face !'
+  constructeurs:
+  - Intel
+  themes:
+  - Composants et mémoires
+  - Logiciels et langages
+  - Entreprises
+  - Sécurité et chiffrement
+  source: la presse spécialisée
+
+- id: e0668
+  date: 2010 oct
+  annee: 2010
+  texte: '**Internet haut débit** : les 100 Mbs peuvent maintenant être atteint dans certaines circonstances, avec
+    fibres optiques. Mais 30 Mbs sont déjà offerts entre autre par Belgacom sur ligne téléphonique de moins de 400
+    m de long jusqu''au central proche.'
+  themes:
+  - Réseaux et télécoms
+  source: la presse spécialisée
+
+- id: e0669
+  date: 2010 oct
+  annee: 2010
+  texte: 'Apparition des premières applications des étiquettes de très petit format qui peuvent s''intégrer à l''emballage
+    des produits ou à la peau d''aniamux pour en assurer le suivi par radio-fréquence : les " **radio-dusts** ".
+    Même principe que les RFID.'
+  source: Trends nov 2010
+
+- id: e0670
+  date: 2010 nov
+  annee: 2010
+  texte: Bull a franchi, avec son supercalculateur **TERA 100** la barre du Pétaflop . Une performance partagée
+    avec son partenaire CEA.
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Ordinateurs et calculateurs
+  source: '[http://www.wcm.bull.com/internet/pr/new\_rend.jsp?DocId=611487&lang=fr](http://www.wcm.bull.com/internet/pr/new_rend.jsp?DocId=611487&lang=fr)'
+
+- id: e0671
+  date: 2010 déc
+  annee: 2010
+  texte: l'encyclopédie en ligne **Wikipédia** compterait 400 millions d'utilisateurs !
+  source: LLB 31/12/2010
+
+- id: e0672
+  date: 2011 jan
+  annee: 2011
+  texte: 'Banque belges et OTP : Généralisation progressive pour le home-banking de lecteurs/codeurs de cartes (ordinaires
+    ou de crédit) bancaires. Ceci en vue de crypter les échanges entre le terminal utilisateur et le système de
+    la banque en ligne.'
+  lieux:
+  - Belgique
+  nature: machine
+  themes:
+  - Sécurité et chiffrement
+  source: Avis de banque ING et BNP PB Fortis
+
+- id: e0673
+  date: 2011 mars
+  annee: 2011
+  texte: premières camera **3 D**, vision sans lunettes. Résultat encore très moyen; Image apparait comme si elle
+    était derrière l'écran. Côté TV 3 D avec lunettes, satisfaisant mais cher et peu d'émissions.
+  constructeurs:
+  - 3 D
+  nature: machine
+  source: GN
+
+- id: e0674
+  date: 2011 mars
+  annee: 2011
+  texte: 'Tremblement de terre au Japon le 11/3, suivi d''un tsunami. Conséquence pour l''industrie informatique
+    : une pénurie de composants pour l''industrie automobile va suivre. !'
+  source: informations fin 2011
+
+- id: e0675
+  date: 2011 avril
+  annee: 2011
+  texte: '**Intel** annonce un nouveau type d''architecture pour ses microprocesseurs Core I3,I5, I7 : le multicouche,
+    qui a pour but de très bien s''adapter aux applications multimédia types vidéos.'
+  constructeurs:
+  - Intel
+  themes:
+  - Composants et mémoires
+  source: la presse spécialisée
+
+- id: e0676
+  date: 2011 mai
+  annee: 2011
+  texte: Microsoft rachète **Skype** à Ebay, lequel l'avait acheté à son fondateur en oct 2005. Microsoft a payé
+    8.5 milliards de dollars, trois fois le prix payé par Ebay.
+  constructeurs:
+  - Skype
+  themes:
+  - Entreprises
+  source: LLB 14/05/2011
+
+- id: e0677
+  date: 2011 mai
+  annee: 2011
+  texte: 'Le concepteur de logiciels de gestion **SAP** rachète la société spécialisée dans les bases de données
+    : **Sybase**.'
+  constructeurs:
+  - SAP
+  themes:
+  - Logiciels et langages
+  - Entreprises
+  source: la presse spécialisée
+
+- id: e0678
+  date: 2011 juin
+  annee: 2011
+  texte: '**Google +** est mis en place par Google pour concurrencer Facebook. Il veut faire mieux, en intégrant
+    ses services, tels Google Earth. Le succès ne sera pas au rendez-vous. Abandon en avril 2019.'
+  constructeurs:
+  - Google
+  themes:
+  - Réseaux et télécoms
+  source: annonce Google
+
+- id: e0679
+  date: 2011 juillet
+  annee: 2011
+  texte: La société de service française **ATOS** rachète la filiale SIS de **Siemens** IT Solution and Services.
+    Elle récupère ainsi de gros clients allemands présents aussi aux USA.
+  constructeurs:
+  - Atos
+  themes:
+  - Entreprises
+  source: Le Figaro
+
+- id: e0680
+  date: 2011 aout
+  annee: 2011
+  texte: 'Le constructeur **HP** avait jusqu''ici environ 17 % de part du marché des PC. Il décide cependant de
+    revendre cette division ainsi que celle de sa tablette TouchPad. Réorientation marquée dans le secteur des services,
+    plus rentable. Pour les PC, restent parmi les grands : Acer, Asus, Dell, Lenovo.'
+  constructeurs:
+  - HP
+  themes:
+  - Ordinateurs et calculateurs
+  source: LLB 20/08/2011
+
+- id: e0681
+  date: 2011 aout
+  annee: 2011
+  texte: Le groupe **Google** a racheté Motorola et tous ses brevets en téléphonie portable pour 12 milliards de
+    dollars. Il s'assure ainsi sa présence dans ce segment de marché.
+  constructeurs:
+  - Google
+  themes:
+  - Réseaux et télécoms
+  - Entreprises
+  source: la presse spécialisée
+
+- id: e0682
+  date: 2011 oct
+  annee: 2011
+  texte: Inondations en Thaïlande, en particulier région de Bankok. Or la majorité e la production de **disques
+    durs pour P**C vient de là. S'en suivra 3 mois de pénurie mondiale des stocks et la première hausse des prix
+    dans ce genre de produit.
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: GN
+
+- id: e0683
+  date: 2011 nov
+  annee: 2011
+  texte: Le **superordinateur japonais "K"** (Kioto) passe le premier la barre des 10 pétaflops. Il est destiné
+    à diverses applications scientifiques au Japon.
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  source: la presse spécialisée
+
+- id: e0684
+  date: 2011 nov
+  annee: 2011
+  texte: Le groupe Bull acquiert ***Time Reversal Communications**, qui* **possède une expertise unique dans le
+    domaine des communications sans fil et des appareils portatifs sécurisés**
+  constructeurs:
+  - Bull
+  themes:
+  - Entreprises
+  - Sécurité et chiffrement
+  source: Communiqué Bull
+
+- id: e0685
+  date: 2011 dec
+  annee: 2011
+  texte: 'Millenniata, petite société US alliée au coréen **LG** propose un nouveau format de disque optique , le
+    **M-Disc**, conçu pour durer très longtemps: Sa gravure se fait avec un puissant laser. Lisible par un lecteur
+    DVD traditionnel, il ne propose cependant que la capacité encore limitée à 4.7 GB du DVD classique. Un graveur
+    spécial est nécessaire.'
+  nature: machine
+  themes:
+  - Composants et mémoires
+
+- id: e0686
+  date: '2012'
+  annee: 2012
+  texte: 'Cette année est marquée par la diffusion d''offres "**cloud computing** " **aux particuliers** : Amazon
+    avec **Dropbox**, Google avec **Google Drive**, Microsoft avec **SkyDrive**, Apple avec **iCloud**. Des espaces
+    de stockage gratuits jusqu''à un certain quota (2 à 7 GB à cette date), payants ensuite. Des services qui vont
+    aller en s''accroissant.'
+  themes:
+  - Réseaux et télécoms
+  - Entreprises
+  source: Le Figaro entreprises 7/5/2012
+
+- id: e0687
+  date: '2012'
+  annee: 2012
+  texte: Zoom Video Communications , une société fondée en Californie par Eric Yuan en 2012. Grâce à son expérience
+    acquise précédemment chez Webex, il crée sa propre société de viséoconférence, sur base d'un concept d'utilisation
+    très simple pour les invités Ce sera Zoom, un énorme succès. En 2020, grâce à la crise du Covid, plus de 300
+    millions d'utilisateurs par jour dans le monde ! Connu pour ses faiblesse en matière de sécurité, Tuan a corrigé
+    en 2020 cet aspect dangereux de son système.
+  constructeurs:
+  - Zoom
+  themes:
+  - Entreprises
+  - Sécurité et chiffrement
+  source: LLB septembre 2020
+
+- id: e0688
+  date: '2012'
+  annee: 2012
+  texte: La société chinoise ByteDance lance l'outil TikToc pour les réseaux sociaux. Naissance d'un très grand
+    concurrent pour les outils américains du même type.
+  constructeurs:
+  - ByteDance
+  themes:
+  - Réseaux et télécoms
+
+- id: e0689
+  date: 2012 jan
+  annee: 2012
+  texte: Le nombre de **tablettes** dans le monde est estimé à cette date à 60 millions, dont une majorité d'environ
+    60 % pour l' iPad d' Apple.
+  nature: machine
+  source: AFP
+
+- id: e0690
+  date: 2012 mars
+  annee: 2012
+  texte: 'La société Bull démarre au Japon son **supercalculateur Hélios** (1,5 Ptfops). Il est destiné au projet
+    international ITER : recherches dans le domaine de la fusion nucléaire.'
+  constructeurs:
+  - Bull
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: Communiqué Bull
+
+- id: e0691
+  date: 2012 avr
+  annee: 2012
+  texte: 'Le **UltraBook** est annoncé par Intel. Dernier avatar de la série des notebooks, toujours plus beaux,
+    performants, légers et fins. Toujours chers à leur sortie aussi : 1.000 euros facilement. Une guerre sans merçi
+    !'
+  constructeurs:
+  - Intel
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  source: Annonce Intel
+
+- id: e0692
+  date: 2012 mai
+  annee: 2012
+  texte: Les constructeurs de disques durs à destination du grand public commencent à ressentir une baisse des ventes,
+    due à la crise, mais aussi au "Cloud" qui se répand et offre des possibilités de stockage énormes. Ainsi le
+    français **LaCie** est rachetée par l'américain **Seagate**.
+  themes:
+  - Composants et mémoires
+  - Entreprises
+  source: LLB 26 mai 2012
+
+- id: e0693
+  date: 2012 aout
+  annee: 2012
+  texte: 'Les parts de marché des **OS pour PC** dans le monde seraient les suivantes : 89% pour les versions Microsoft
+    XP et WIN 7 (marginales pour WIN 8 en version beta et les plus anciennes versions). Mac OS aurait 5% et LINUX
+    seulement 1 %. Seulement il existe beaucoup d'' ordi sous WIN mais qui utilisent la suite "Open Office".'
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  source: 01 Informatique
+
+- id: e0694
+  date: 2012 sept
+  annee: 2012
+  texte: '**Facebook** atteint le milliard de membres ! A noter que plusieurs des pages appartiennent à des gens
+    déjà décédés ! sont-ils dans le décompte ?'
+  constructeurs:
+  - Facebook
+  themes:
+  - Réseaux et télécoms
+  source: GN
+
+- id: e0695
+  date: 2012 dec
+  annee: 2012
+  texte: Fin 2012 le nombre de **tablettes électroniques** vendues dans le monde cette année est estimé à 137 millions,
+    surtout vers le grand public. Le prix moyen tend vers les 400 €. Les ventes de portables ont baissé mais se
+    situent quand même à 367 millions (source IDC). Les PC classiques se cantonnent désormais dans le très haut
+    de gamme.
+  themes:
+  - Ordinateurs et calculateurs
+  source: cabinets ABI Research et IDC
+
+- id: e0696
+  date: 2012 dec
+  annee: 2012
+  texte: Fin 2012 on estime que chaque seconde une vidéo est chargée sur Facebook ! Comme on sait que peu de vidéos
+    sont supprimées, cela implique une augmentation exponentielle de la capacité des serveurs informatiques .
+  constructeurs:
+  - Facebook
+  themes:
+  - Ordinateurs et calculateurs
+  - Réseaux et télécoms
+  source: RTBF
+
+- id: e0697
+  date: 2012 dec
+  annee: 2012
+  texte: 200 millions d'utilisateurs actifs, 400 millions de tweets par jour !
+  constructeurs:
+  - Twitter
+
+- id: e0698
+  date: 2013 jan
+  annee: 2013
+  texte: Lancement de la télévision Ultra Haute Définition (UHD ou 4K) (voir dans acronymes)
+
+- id: e0699
+  date: 2013 sept
+  annee: 2013
+  texte: '**Skype**, désormais absorbé par Google, est désormais accessible via smartphone et tablettes. Il récolte
+    de grosses recettes publicitaires et son audience est très importante, surtout auprès des 18 à 35 ans.'
+  constructeurs:
+  - Skype
+  themes:
+  - Réseaux et télécoms
+  - Entreprises
+  source: LLEntreprise 21/09/2013
+
+- id: e0700
+  date: 2013 oct
+  annee: 2013
+  texte: Le groupe Bull annonce la fabrication de son smartphone **Hoox**, qui se veut le premier **totalement sécurisé**.
+    L'ensemble matériel et logiciel est construit autour du logiciel de base Androïd. Annonce qui tombe bien au
+    moment où même le smartphone sécurisé de la chancelière allemande s'est révélé avoir été espionné par les USA
+    !
+  constructeurs:
+  - Bull
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  - Sécurité et chiffrement
+  source: '[www.bull.com](http://www.bull.com)'
+
+- id: e0701
+  date: '2013'
+  annee: 2013
+  texte: 'Des applications **Internet des Objets** se répandent: on désigne ainsi certaines technologies déjà existantes
+    qui permettent à des objets (voitures, frigos, colis...) de communiquer automatiquement des données à leurs
+    propriétaires via Internet. Inversement des utilisateurs peuvent déclencher des actions via Internet (chauffage,
+    paiement, droits d''accès...)'
+  themes:
+  - Réseaux et télécoms
+  source: Voir 2003 Kevin Ashton Regional-IT oct 2013
+
+- id: e0702
+  date: 2013 dec
+  annee: 2013
+  texte: 'Explosion de la communication numérique : Chaque jour, dans le monde, selon les estimations : 3 milliards
+    d''Internautes génèrent 3,5 milliards de recherches sur Google, 181 milliards de mails ! 4 milliards de video
+    visionnées chaque jour !'
+  themes:
+  - Réseaux et télécoms
+  source: Michel Hermans HEC Liège, dans La Libre Entreprise 18/01/14
+
+- id: e0703
+  date: 2013 dec
+  annee: 2013
+  texte: Le réseau **Linked In** prétend avoir atteint les 300 millions de membres. Remarquable en 11 ans pour un
+    réseau à public relativement ciblé. Succès en Belgique où il compte 2 millions de membres.
+  constructeurs:
+  - Linked In
+  themes:
+  - Réseaux et télécoms
+  source: La Libre B
+
+- id: e0704
+  date: 2014 jan
+  annee: 2014
+  texte: On trouve maintenant des **mémoires externes pour PC** de1 TB (1.000 Gb) à 70 euros pièce !
+  nature: machine
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  source: publicités
+
+- id: e0705
+  date: 2014 fev
+  annee: 2014
+  texte: 'Facebook rachète WhatsApp, système d''échange entre smartphones, alors que celui-ci a atteint les 450
+    millions d''utilisateurs par mois. Prix payé : 450 millions de $.'
+  constructeurs:
+  - Facebook
+  themes:
+  - Réseaux et télécoms
+  - Entreprises
+  source: les journaux du 21/02
+
+- id: e0706
+  date: 2014 mars
+  annee: 2014
+  texte: 'Messenger : Système de messagerie instantannee créée par la societe Facebook Inc. de Mark Zuckenberg.
+    Fonctionne sous IOS Android Windows Phone..Très largement utilisé : plus de 2 milliards d''utilisateurs actifs
+    en début 2018. Ne pas confondre avec MSN Messenger ou Windows Live Messenger de Microsoft (1999-2013).'
+  constructeurs:
+  - Facebook
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  source: https://en.wikipedia.org/wiki/Facebook
+
+- id: e0707
+  date: 2014 avr
+  annee: 2014
+  texte: Microsoft arrête la maintenance de **Windows XP**, version lancée en décembre 2001 et qui a connu un succès
+    considérable. A cette date, des millions d'utilisateurs dans le monde en sont encore équipés !
+  constructeurs:
+  - Microsoft
+  themes:
+  - Logiciels et langages
+  source: Annonce Microsoft à ses utilisateurs
+
+- id: e0708
+  date: 2014 jul
+  annee: 2014
+  texte: La société **Apple** met à disposition des développeurs d'applications sur ses tablettes et iPhones le
+    langage **SWIFT**, bien plus facile que l'ObjectiveC utilisé jusqu'ici.
+  constructeurs:
+  - Apple
+  themes:
+  - Logiciels et langages
+  source: Courrier International sept 2015
+
+- id: e0709
+  date: 2014 jul
+  annee: 2014
+  texte: Alcatel-Lucel-Bell annonce technologie qui permet d'atteindre la vitesse de 10 Gb/sec sur 30 m de fil téléphonique.
+    La connexion des câbles hauts débits des réseaux vers les maisons s'en trouverait largement simplifiée !
+  themes:
+  - Réseaux et télécoms
+  source: LLB économie
+
+- id: e0710
+  date: 2014 jul
+  annee: 2014
+  texte: '**ATOS** annonce la fin du rachat d''actions suite à son OPA "amicale" **sur la Cie Bull**. Bull devient
+    ainsi une marque à l''intérieur du département technologie d''ATOS.'
+  constructeurs:
+  - Bull
+  - Atos
+  themes:
+  - Entreprises
+  source: Les journaux économiques
+
+- id: e0711
+  date: 2014 dec
+  annee: 2014
+  texte: '**ATOS** annonce le rachat de la filiale informatique de **Rank Xerox aux US**. La plus grande société
+    de service française conforte ainsi sa position aux USA.'
+  constructeurs:
+  - Atos
+  themes:
+  - Entreprises
+  source: Les journaux économiques
+
+- id: e0712
+  date: '2015'
+  annee: 2015
+  texte: T. Berners-Lee lance le projet SOLID, qui est un projet de web décentralisé. Une équipe de IMEC Leuven
+    y participe. voir aussi dans les définitions.
+  constructeurs:
+  - Solid
+  themes:
+  - Réseaux et télécoms
+  source: livre de G. M. De Ketelaere
+
+- id: e0713
+  date: 2015 jul
+  annee: 2015
+  texte: '**ATOS** annonce la finalisation du rachat de la filiale informatique de **Rank Xerox aux US**.'
+  constructeurs:
+  - Atos
+  themes:
+  - Entreprises
+  source: Les journaux économiques français
+
+- id: e0714
+  date: 2015 aout
+  annee: 2015
+  texte: '**sa Bull nv Belgique** est officiellement dissout au 31/07.'
+  constructeurs:
+  - Bull
+  lieux:
+  - Belgique
+  source: GN
+
+- id: e0715
+  date: 2015 aout
+  annee: 2015
+  texte: '**Google** annonce qu''il va diviser ses activités en deux grandes divisions, sous le chapeau " **ABCDE**
+    " : les activités traditionelles et très rebntables : moteur de recherche, facebook, ... et les activités type
+    "start-up".'
+  constructeurs:
+  - Google
+  themes:
+  - Réseaux et télécoms
+  source: Les journaux économiques
+
+- id: e0716
+  date: '2015'
+  annee: 2015
+  texte: Microsoft remplace son célèbre moteur de recherche Internet Explorer par Edge. Le succès n'est pas au rendez-vous.
+    Microsoft va faire d'intense efforts pour pousser ses utilisateurs vers Edge.
+  constructeurs:
+  - Microsoft
+  themes:
+  - Réseaux et télécoms
+  source: GN
+
+- id: e0717
+  date: 2015 oct
+  annee: 2015
+  texte: '**Dell** , troisième fabricant de PC au monde, a mis 67 milliards de $ pour racheter EMC, numéro un en
+    stockage des données. Il acquiert aussi, par ce fait, **VMware**, éditeur de virtualisation des données sur
+    machines physiques. Mais VMware reste une société indépendante, désormais associée à DELL. Michaël Dell reste
+    à la tète du nouveau "mastodonte".'
+  constructeurs:
+  - DELL
+  themes:
+  - Ordinateurs et calculateurs
+  - Entreprises
+  source: LLB Economie 14/10/2015
+
+- id: e0718
+  date: 2015 jan
+  annee: 2015
+  texte: 'Trois grands acteurs US dans le domaine des services "Cloud" : IBM, CISCO, DELL en Europe : ATOS'
+
+- id: e0719
+  date: 2015 nov
+  annee: 2015
+  texte: A cette date, le supercalculateur le plus rapide du monde est le chinois Tianhe-2 avec 33 petaflops.
+  themes:
+  - Ordinateurs et calculateurs
+  source: Wikipedia 08/01/2016
+
+- id: e0720
+  date: 2016 mai
+  annee: 2016
+  texte: Microsoft annonce la fin de fabrication de sa célèbre série de consoles de jeu Xbox.
+  constructeurs:
+  - Microsoft
+  source: LLB Quid 30/4/2016
+
+- id: e0721
+  date: 2016 juin
+  annee: 2016
+  texte: Microsoft rachète **Linkedin** pour 26,2 milliards de $ ! Récupérera une centainr de millions d'utilisateurs
+    actifs sur Linkedin. En juin 2018, Microsoft revendiquera 546 millions d'utilisateurs pour son réseau social
+    LinkedIn.
+  constructeurs:
+  - Microsoft
+  themes:
+  - Réseaux et télécoms
+  - Entreprises
+  source: Les journaux 14/06/2016 Wikipedia sujet LinkedIn
+
+- id: e0722
+  date: 2016 juin
+  annee: 2016
+  texte: Le jeu Pokémon jusqu'ici sur console de jeu est mis à disposition pour tablettes et smartphones dans une
+    version massivement multi-joueurs. On ne parle plus de succès, mais de phénomène de société !
+  themes:
+  - Réseaux et télécoms
+  source: Les journaux juillet 2016
+
+- id: e0723
+  date: 2016 juin
+  annee: 2016
+  texte: 'La Chine annonce la mise à disposition du plus puissant ordinateur actuel : **Sunway TaihuLight** atteindrait
+    les 93 petaflops. Il est constitué iniquement de composants chinois ! La Chine dispose aussi du plus grand parc
+    de supercalulateurs au monde : 167 contre 165 aux USA!'
+  themes:
+  - Ordinateurs et calculateurs
+  source: La presse 25 juin 2016
+
+- id: e0724
+  date: 2016 juin
+  annee: 2016
+  texte: L'entrepris liégeoise Cerhum fait savoir qu'elle exporte désormais des **implants osseux en céramique**,
+    via la technique d'impression 3D. L'intérêt majeur est que la céramique ne provoque pas de réaction de rejet
+    de l'organisme humein.
+  source: LL Entreprise 25 juin 2016
+
+- id: e0725
+  date: 2016 nov
+  annee: 2016
+  texte: Première apparition d'un "Deepfake" sonore à la BBC. Logiciel Adobe Voco imitant une voix humaine de manière
+    très réaliste.
+  themes:
+  - Logiciels et langages
+  source: '[Deepfake — Wikipédia (wikipedia.org)](https://fr.wikipedia.org/wiki/Deepfake)'
+
+- id: e0726
+  date: '2017'
+  annee: 2017
+  texte: 'Cisco devient partenaire de UCL pour la mise en oeuvre pratique du protocole **Internet IP V6**, toujours
+    pas utilisé sauf à usage interne par de grosses sociétés. La situation devient cependant critique : saturation
+    des réseaux sur certains axes très fréquentés et bientôt maque d''adresse IP sur 32 bits !'
+  themes:
+  - Réseaux et télécoms
+  source: revue UCL avril 2017
+
+- id: e0727
+  date: '2017'
+  annee: 2017
+  texte: EncroChat, Découverte par la poice frnçaise, ce réseau d'échange codé utilisait des portables spéciaux
+    pour une parfaite sécurité. Il était au service des Barons de la drogue. Il fut décodé par la police scientifique
+    en juin 2020, mais alors rapidement mis hors service par ses utilisateurs. N'empêche, il autorisa des saisises
+    record de drogues et de billets de banque dans divers ports Europens
+  constructeurs:
+  - Cryptage
+  themes:
+  - Réseaux et télécoms
+  - Sécurité et chiffrement
+  source: LLB 6 juillet 2020
+
+- id: e0728
+  date: 2017 mai
+  annee: 2017
+  texte: le 12/05 la plus grande attaque de " **ramsonware** " jamais vue. Elle touche des ordinateurs dans une
+    centaine de pays. Les pirates avaient pris connaissance d'une faille de sécurité dans le système Windows 10
+    de Microsoft.
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  - Sécurité et chiffrement
+  source: Tous les médias en ont parlé
+
+- id: e0729
+  date: 2017 mai
+  annee: 2017
+  texte: Le système opératoire **Android** atteint le milliard d'utilisateurs, surtout les "smartphones". IPhone
+    en aurait 500 millions.
+  constructeurs:
+  - Google
+  themes:
+  - Réseaux et télécoms
+  source: LL Entreprise
+
+- id: e0730
+  date: 2017 juin
+  annee: 2017
+  texte: 'Date de lancement prévue d''un nouveau type de chip au silicium : technologie "**FinFET**" où les transistors
+    sont répartis en 3D. Donc plusieurs canaux et plusieurs grilles dans la même cellule au silicium.'
+  constructeurs:
+  - Intel
+  themes:
+  - Composants et mémoires
+
+- id: e0731
+  date: 2017 juin
+  annee: 2017
+  texte: Apple lance son **HomePod**. Il n'est pas le premier à commercialiser une enceinte connectée, mais le HomePod
+    est le plus complet dans son genre et lance définitivement la mode des enceinte intelligentes.
+  constructeurs:
+  - Apple
+  source: LLB 5 juin 2017
+
+- id: e0732
+  date: 2017 juin
+  annee: 2017
+  texte: 'Atos commercialise un supercalculateur compact muni d''un simulateur de calculateur quantique: le **QLM**
+    (Atos Quantum Learning Machine). En configuration maximale, il peut simuler un calculateur quantique de 10 Qubits.'
+  constructeurs:
+  - Atos
+  themes:
+  - Ordinateurs et calculateurs
+  source: Annonce à la presse spécialisée
+
+- id: e0733
+  date: null
+  annee: null
+  texte: Possibilité de rcherche d'images similaires à celle soumise. Par là, identification possible, mais pas
+    certaine.
+  constructeurs:
+  - Google
+  source: Testé GN
+
+- id: e0734
+  date: '2018'
+  annee: 2018
+  texte: Premieères imprimantes 3D traitant du verre. Cealouvre de noyveaux horizons à cette technique
+  source: LLB 14 sept 2018
+
+- id: e0735
+  date: 2018 sept
+  annee: 2018
+  texte: Lancement de Google Art & Culture vaste numérisation des trésors mondiaux en la matière, avec commentaires
+    !
+  constructeurs:
+  - Google
+  themes:
+  - Réseaux et télécoms
+
+- id: e0736
+  date: 2018 nov
+  annee: 2018
+  texte: Seagate annonc des disques durs de 100 To. Basés sur une nouvelle technologie HAMR (Heated Assist Magn.
+    Recording).
+  constructeurs:
+  - Seagate
+  themes:
+  - Composants et mémoires
+  source: Annonce Internet 8/11/2018
+
+- id: e0737
+  date: '2018'
+  annee: 2018
+  texte: La région Bruxelloise autorise enfin le développement d'un réseau 5G. Beaucoup d'opposants avancent des
+    dangers potentiels. Quand aura-t-on une preuve
+  constructeurs:
+  - Proximus
+  themes:
+  - Réseaux et télécoms
+  source: Les journaux
+
+- id: e0738
+  date: '2018'
+  annee: 2018
+  texte: Des téléphones intelligents permettent aux locuteurs de **langue différente** de se parler entre eux. Ceci
+    se réalise par l'intermédiaire du WI-FI 4.
+  themes:
+  - Réseaux et télécoms
+  source: Publicités
+
+- id: e0739
+  date: 2018 mars
+  annee: 2018
+  texte: Révélation du scandale "Cambridge Analytica". Facebook reconnait avoir vendu des données utilisateur à
+    la société qui les exploite à des fins de statistiques commerciales. C'est la première prise de conscience aux
+    USA de la nécessité de légiférer en ce domaine.
+  constructeurs:
+  - Facebook
+  themes:
+  - Réseaux et télécoms
+  source: Toute le presse.
+
+- id: e0740
+  date: 2018 juin
+  annee: 2018
+  texte: ATOS et le CEA placent le supercalculateur TERA 1000 à la puissaance 25 petaflop. C'est à ce moment le
+    plus puissant supercalculateur européen.
+  constructeurs:
+  - Atos CEA
+  themes:
+  - Ordinateurs et calculateurs
+  source: voir FEB Actualités n° 94
+
+- id: e0741
+  date: 2018 oct
+  annee: 2018
+  texte: IBM fait offre de rachat du groupe Red Hat pour 34 milliards $ !. Ce groupe est spécialisé dans la distribution
+    du système d'exploitation LINUX et les programmes liés. Déjà fort liés, IBM veut s'assurer le leadership mondial
+    en matière de services "cloud computing".
+  constructeurs:
+  - IBM
+  themes:
+  - Logiciels et langages
+  source: LLB 30/10/2018
+
+- id: e0742
+  date: 2018 dec
+  annee: 2018
+  texte: Netscape Communications estime qu'i y a à cette date 3 milliards de scripts JAVA utilisés dans le monde.
+    Presque tous les sites web en utilisent..
+  constructeurs:
+  - Java
+  themes:
+  - Réseaux et télécoms
+  source: Site JAVA
+
+- id: e0743
+  date: 2018 dec
+  annee: 2018
+  texte: 57% de la population mondiale est connectée à un réseau ( téléphonique ou Internet)
+  themes:
+  - Réseaux et télécoms
+  source: étude de Simon Kemp
+
+- id: e0744
+  date: '2019'
+  annee: 2019
+  texte: Sans doute l'année qui marque le démarrage pratique d'applications de la technique Blockchain. Dans des
+    échnages bancaires (Voltron), dans la logistique industrielle, et dans d'autres domaines d'échange de documents
+    exigeant une tracabilité forte et fiable.
+  themes:
+  - Sécurité et chiffrement
+  source: La Libre Entreprise 3/3/2019
+
+- id: e0745
+  date: 2019 jan
+  annee: 2019
+  texte: 'IBM a présenté au CNET son premeir ordianteur quantique : IBM Q System One. Directeur du développement
+    : Bob Sutor. splendide mostre sous verre épais, il protège ses 20 qbits sous une t° très proche du zéro absolu.
+    IBM développe un ensemble d''outils visant à aider à utiliser cet ordinateur quantique.'
+  constructeurs:
+  - IBM
+  themes:
+  - Ordinateurs et calculateurs
+  source: https:/news-24.fr 30/01/2019
+
+- id: e0746
+  date: 2019 jan
+  annee: 2019
+  texte: 'L organisation "Future of Life Institute" aux US a sorti une liste de 23 principes censes servir de base
+    à tout projet utilisant de l''IA. Objectif : canalyser au benefice de l humanite en responsabilisant acteurs
+    et legislateurs.'
+  themes:
+  - Intelligence artificielle
+  source: LLE 12 jan 2019
+
+- id: e0747
+  date: 2019 jan
+  annee: 2019
+  texte: Bilan mitigé de la première expérience d'utilisation d'un ordinateur quantique IBM en gestion par la banque
+    Barclay pour des recherches en I.A. Complexe à programmer, données instables, capacité encore limitée à 20 qbits..
+  constructeurs:
+  - IBM
+  themes:
+  - Ordinateurs et calculateurs
+  source: LeMagIT jan 2019
+
+- id: e0748
+  date: 2019 jan
+  annee: 2019
+  texte: 'Bologne a été désigné pour abriter le Centre Européen pour les Prévisions Météorologiques à Moyen Terme
+    (CEPMMT). Il est prévu pour être équipé dès 2020 d''un super calculateur avec base de donnée contenant des milliards
+    d''infos. accessibles en 1 sec. Il doit amener les prévisions précises de 30 hr en 2019 à 33 hr en 2020, avec
+    une précision plus fine : 10 km².'
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  source: La Presse en général
+
+- id: e0749
+  date: 2019 mars
+  annee: 2019
+  texte: 'Lancement du nouveau portable léger AIR de Apple, le premier portable intégrant une grande quantité de
+    matériaux recyclés : Aluminium et Plastiques.'
+  constructeurs:
+  - Apple
+  source: LLE 11 jan 2019
+
+- id: e0750
+  date: 2019 mars
+  annee: 2019
+  texte: 'Une première dont on aurit pu se passer : La clinique A.R. à Herstal entièrement paralysée par le piratage
+    de son informatique. Le pirate situé en Ukraine réclamait une rencon. Application classique mais grave du "ransonmware".'
+  themes:
+  - Sécurité et chiffrement
+  source: LLB 12 jan 2019
+
+- id: e0751
+  date: 2019 juin
+  annee: 2019
+  texte: Marc Zukerberg annonce la création de sa monaie virtuelle Libra, sur le modèle Bitcoin. Libra se veut surtout
+    un moyen de paiement sécurisé de logiciels, de salaires des employés de Facebook, puis de biens divers via Internet.
+    Mise en place prévue en 2020.
+  constructeurs:
+  - Facebook
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  - Entreprises
+  - Sécurité et chiffrement
+  source: LLB 17 juin 2019
+
+- id: e0752
+  date: '2020'
+  annee: 2020
+  texte: Les processeurs haute performances adoptent en masse les cartes graphique NVIDIA pour gérer les applications
+    De l'IA, en commencant par les machines de "deep learning".
+  constructeurs:
+  - NVIDIA
+  nature: machine
+  themes:
+  - Cartes et mécanographie
+  - Composants et mémoires
+  - Intelligence artificielle
+  source: Site Internet de NVDIA
+
+- id: e0753
+  date: 2020 juin
+  annee: 2020
+  texte: A cette date, le supercalculateur le plus puissant est japonais. Il atteint 415 petaflops.
+  constructeurs:
+  - Fugaku
+  themes:
+  - Ordinateurs et calculateurs
+  source: Le Monde Informatique
+
+- id: e0754
+  date: 2020 dec
+  annee: 2020
+  texte: 'La socité SolarWinds (US) découvre qu''un de ses logicilels : Orion, était corrompu par le maliciel "Sunburst"
+    (UNC2452). Or le logiciel Orion était présent ches 18.000 de ses clients, pour surveiller leur réseau informatique
+    ! Sunburst avait ainsi été méthodiquement préparé à l''attaque depuis septembre 2019, très vraisemblablement
+    piloté depuis la Russie. C''est la plus forte attaque de virus jamais connue. Elle avait sutout un but d''espionage
+    industriel et politique.'
+  constructeurs:
+  - Virus
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  - Sécurité et chiffrement
+  source: LLB janvier le ?
+
+- id: e0755
+  date: '2021'
+  annee: 2021
+  texte: 'L''usage gébéralisé d''Internet est freiné par la multiplication des applications connectées là ou la
+    bande passante est insuffisante. De plus une parade doit être trouvée aux multiples attaques DDos qui mettent
+    en danger la sécurité d''usage des objets connectés tels: voitures, avions, signalisations...Sans compter les
+    ravages des ramsomwares et du "fishing" (hameconage) à grande échelle !'
+  themes:
+  - Composants et mémoires
+  - Réseaux et télécoms
+  - Sécurité et chiffrement
+  source: 'GN, exemple : blocage complet due clinique CHU de Liège le 11/03/2019 par un raconware !'
+
+- id: e0756
+  date: '2021'
+  annee: 2021
+  texte: 'Le marché des NFT (Non Fongible Token, voir définitions) débute vraiment avec des records de vente pour
+    certains objets artistiques : "Rabbit", "The Merge", "Pak", "Clock", etc'
+  constructeurs:
+  - NFT
+  source: Quid, de LLB, 4 février 2023
+
+- id: e0757
+  date: 2021 jan
+  annee: 2021
+  texte: 'Cable souterrain : première liaison par câble sous l''océan entre l''Europe (Madrid) et L''Amérique du
+    Sud (côte du Brézil) via le Portugal, Madère et le Cap Vert. Liaison en fibres optiques, 6000 km, débit de plusiers
+    TB/sec, T Latence \< 60 ms.'
+  source: LLB 6 jan 2020
+
+- id: e0758
+  date: 2021 mai
+  annee: 2021
+  texte: 'Une pénurie mondiale de chips électronique se fait sentir. L''économie reprend, après crise "Covid", la
+    Chine, grosse productrice, devient grosse consomamtrice, l''industrie produit de plus en plus de systèmes commandés
+    électroniquement. Symbolique : des mises à l''arrêt périodiques de la production de voiture de luxe suréquipées
+    en électronique'
+  source: LLB Eco 22 mai 2021
+
+- id: e0759
+  date: 2021juin
+  annee: 2021
+  texte: 'Huawei, le géant chinois de l''IT n''ayant plus accès aux licences Google , et donc à Android, (cause
+    embargo) lance son propre système d''exploitation : HarmonyOS.'
+  constructeurs:
+  - Huawei
+  themes:
+  - Logiciels et langages
+  - Réseaux et télécoms
+  source: LLB 3 juin 2021
+
+- id: e0760
+  date: 2021juin
+  annee: 2021
+  texte: Le groupe US NorttonLifeLock est prêt à racheter son concurrent tchèque AVAST pour plus de 8 milliards
+    de $ ! Ce nouvel ensemble s'adresserait à plus de 500 millions d'utilateurs d'anti-virus dans le monde !
+  constructeurs:
+  - Norton
+  themes:
+  - Entreprises
+  - Sécurité et chiffrement
+  source: LLB 12 aout 2021
+
+- id: e0761
+  date: 2021 oct
+  annee: 2021
+  texte: 'Microsoft : annonce officielle de Windows 11 et disponibilité version alpha Windows 10 restera soutenu
+    encore plusieures années.'
+  constructeurs:
+  - Microsoft
+  themes:
+  - Logiciels et langages
+  source: Mirosoft site Intenet
+
+- id: e0762
+  date: 2022 mars
+  annee: 2022
+  texte: L'Europe s'équipe du premier supercalculateur dépassant les 500 pétaflops
+  nature: technique
+  themes:
+  - Ordinateurs et calculateurs
+
+- id: e0763
+  date: 2022 juin
+  annee: 2022
+  texte: Le parlement européen adopte les règles DSA et DMA qui doivent mettre fin au "laisser faire" dans le domaine
+    du numérique. (Voir définitions)
+  source: LLB 6 juillet 2022
+
+- id: e0764
+  date: 2022 juin
+  annee: 2022
+  texte: Fin de maintenace de Internet Explorer, après 27 années de service ! Il n'avait plus que 1% de part de
+    marché. Microft l'avait lui-même remplacé en 2015 par Microsot Edge.
+  constructeurs:
+  - Microsoft
+  themes:
+  - Réseaux et télécoms
+  source: Microsoft
+
+- id: e0765
+  date: 2022 nov
+  annee: 2022
+  texte: 'Le groupe Meta, fondé il y a un an par Marc Zuterberg, est en grosse perte de valeur. En cause le laboratoire
+    MetaLabs, qui regorge d''inventivité dans le domaine du Métavers, mais qui ne rapporte rien. D''autre part,
+    dans les réseaux sociaux, la concurrence se fait vive pour Facebook : Tictoc, Tweeter'
+  constructeurs:
+  - Meta
+  themes:
+  - Réseaux et télécoms
+  source: Les journaux
+
+- id: e0766
+  date: 2022 nov
+  annee: 2022
+  texte: A la suite d'une véritable "saga", le milliardaire Elon Musk a racheté Twitter et veut le réorganiser ptofonfément.
+    Mais son personnel ne suivra pas sa politique de licenciemets et productivité maximale. Il renonce à gérer l'entreprise
+    en fin décembre 2022.
+  constructeurs:
+  - Tweeter
+  themes:
+  - Entreprises
+  source: Les journaux
+
+- id: e0767
+  date: 2023 jan
+  annee: 2023
+  texte: Apparition publique du robot "omnicient" ChatGP" doté d'une I A avancée, conçu par la société US "Open
+    AL". Dans un contexte prévu, le public peut"chatter" en anglais avec lui. Il répond à toutes les questions avec
+    un niveau linguistique surprenant. Les versions multilingues ne tarderont pas.
+  themes:
+  - Intelligence artificielle
+  source: Salon CES de Las Vegas, 5 au 8 janvier 2023
+
+- id: e0768
+  date: 2024 jul
+  annee: 2024
+  texte: Le vendredi 19/7/2024, un bug a bloqué de très nombreux systèmes informatiques à travers le monde. Ceux
+    utilisant Microsoft ont téléchargé involontaireùment une mise à jour défectueuse de l'antivirus CrownStrike,
+    souvent associé à WIN car plus strict que Windows Defender. Répercussions graves dans plusieurs aéroports, hopitaux,
+    services publics.
+  constructeurs:
+  - Microsoft
+  themes:
+  - Logiciels et langages
+  - Sécurité et chiffrement
+  source: LLB du 20/07/2024
+
+- id: e0769
+  date: 2024 sept
+  annee: 2024
+  texte: Mise à disposition des premiers smarphones équipés pour traiter les ressources de l'IA générative.
+  themes:
+  - Intelligence artificielle
+  source: Annonces Apple, Huwai, Samsung
+
+- id: e0770
+  date: 2024 sept
+  annee: 2024
+  texte: Le 17 septembre 2024, explosion de "bipeurs" en possession des membres du Hesbollah libanais, télécommandés
+    par onde radio de la basse fréquence utilisée par ceux-ci. Il en sera de même le lendemain de certains smartphones.
+    Tous ont la même origine et chaîne de fabrication. Ce fait interpelle tout le monde des télécomm. devant cette
+    nouvelle fragilité révélée des systèmes.
+  nature: technique
+  themes:
+  - Réseaux et télécoms
+  source: Toute la presse
+
+- id: e0771
+  date: 2025 mars
+  annee: 2025
+  texte: Microsoft annoce la fin de la maintenance de Windows 10. Il était disponible au public depuis fin juillet
+    2015. Cela laisse encore beaucoup d'utilisateurs sans maintenance de sécurité. Et les vieux PC ne sont pas conçus
+    pour accueillir Win 11.
+  constructeurs:
+  - Microsoft
+  themes:
+  - Ordinateurs et calculateurs
+  - Logiciels et langages
+  - Sécurité et chiffrement
+  source: Microsoft
+
+- id: e0772
+  date: '2026'
+  annee: 2026
+  texte: Apple relance le concept des lunettes connectées. Mais avec deux très petits capteurs presqu'indétectables.
+    Commande vocale, image projetée sur les verres. Très gros succès. Les concurrents suivron en 2027.
+  constructeurs:
+  - Apple
+  source: LLB avril 2026
+
+- id: e0773
+  date: 2025 déc
+  annee: 2025
+  texte: Le fabricant Taiwanais TMC annonce le début de fabrication de ses puces à dimension de 2 nanomètres. Plus
+    de composnats dans un espace très restreint ! De quoi booster les processeurs orientés IA.
+  nature: technique
+  themes:
+  - Composants et mémoires
+  - Intelligence artificielle
+
+- id: e0774
+  date: '2025'
+  annee: 2025
+  texte: En 2011, des premiers tests furent réalisés pour remplacer, dans les transistors, la couche de silicium
+    par une **couche de graphène** et une couche de composite; L'industrialisation s'est avérée plus complexe que
+    prévu.
+  themes:
+  - Composants et mémoires
+  source: MIT revue, sept 2011
+  prevision: true
+
+- id: e0775
+  date: '2025'
+  annee: 2025
+  texte: Mise au point définitive du remplacement de **signaux électriques par des signaux lumineux en électronique
+    de pointe**. Ces recherches, entamées depuis 2010 visent à réduire drastiquement le dégagement de chaleur dans
+    les serveurs des Datacenter. (Mais d'autres techniques entrent en compétition)
+  themes:
+  - Ordinateurs et calculateurs
+  source: université de Toronto, 2012
+  prevision: true
+
+- id: e0776
+  date: '2025'
+  annee: 2025
+  texte: Les progrès en matière de **nanoélectronique** (utilisation de graphènes comme transmetteurs) multiplient
+    les performances et les vitesses des systèmes.
+  themes:
+  - Cartes et mécanographie
+  source: J-C Charlier UCL
+  prevision: true
+
+- id: e0777
+  date: '2025'
+  annee: 2025
+  texte: 'Les voitures **automobiles et camions "sans conducteur"** sont commercialisés aux USA. Des prototypes
+    roulent déjà depuis 2012. Dans la pratique : une conduite largement assistée. Problèmes : définir les responsabilités
+    en cas d''accident. et il semble difficile à adapter à des circulations moins fluides qu''aux USA et Canada.
+    Les algoritmes s''avèrent compliqués à mettre au point : trop de types de véhicules sur une même voie, situations
+    dans les intempéries notament..'
+  prevision: true
+
+- id: e0778
+  date: '2025'
+  annee: 2025
+  texte: Les **supercalculateurs** dépassent largement les 1.000 petaflop = exaflop. (10 exp 18 instructions par
+    sec)
+  themes:
+  - Ordinateurs et calculateurs
+  source: objectif annoncé en avril 2016 par Bull Atos pour son futur Sequana.
+  prevision: true
+
+- id: e0779
+  date: '2026'
+  annee: 2026
+  texte: '**L''ordinateur " quantique " se répand**. (Quantique : qui reporte et exploite l''information au niveau
+    atomique ou même photonique). Ce genre d''ordinateur apportera de nouvelles possibilités, entre autre dans le
+    domaine cryptage et décryptage de l''information; L''avenir semble se diriger vers une combinaison des supercalculateurs
+    et de modules quantiques associés.'
+  themes:
+  - Ordinateurs et calculateurs
+  - Sécurité et chiffrement
+  source: Jean-Jacques Quisquater
+  prevision: true
+
+- id: e0780
+  date: '2020'
+  annee: 2020
+  texte: 'La demande de stockage d''infos était de 4,4 zettabytes en 2014. A l''allure d''accroissement actuel,
+    elle atteindra **44 zettabytes en 2020**. On travaille cependant sur des système intelligents de **"nettoyage"
+    des bases** de données : élimination des redondances et de la multiplicité des back-up.'
+  source: étude de EMC, spécialiste en matériels de mémorisation de masse
+  prevision: true
+
+- id: e0781
+  date: '2030'
+  annee: 2030
+  texte: '**Simulation du cerveau d''animaux**, et partiellement du cerveau humain, grâce à l''IA. Cet objectif
+    qui semblait à portée en 2014 s''est révélé très vite au delà des capacités de traitement et de mémoire des
+    supercalculateurs.'
+  themes:
+  - Ordinateurs et calculateurs
+  - Composants et mémoires
+  - Intelligence artificielle
+  source: Geo, juin 2014
+  prevision: true
+
+- id: e0782
+  date: '2025'
+  annee: 2025
+  texte: 'En 2014, premiers essais concluants de réalisation de **mémoires à base d''ADN** artificiel. Ce type de
+    mémoire, inaltérable en milieu sec, permet d''envisager une capacité de stockage de 1 million de Gbits par cm³.
+    Pour réaliser cela, il faut transcoder le binaire en code ADN : ACTG'
+  themes:
+  - Composants et mémoires
+  source: '[www.futurascience.com](http://www.futurascience.com)'
+  prevision: true

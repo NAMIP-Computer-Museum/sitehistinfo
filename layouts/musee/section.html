@@ -1,0 +1,3 @@
+{{ define "main" }}<h1>{{ .Title }}</h1><div class="chapo">{{ .Content }}</div>
+<ul class="parcours">{{ range .RegularPages.ByWeight }}<li><a href="{{ .RelPermalink }}"{{ with .Params.langue }} lang="{{ . }}"{{ end }}><b>{{ .Title }}</b><span>{{ .Params.resume }}</span></a></li>{{ end }}</ul>
+<h2>Visiter par les machines</h2><p class="texte">Les <a href="{{ "machines/" | relURL }}">fiches des machines</a> remplacent les anciens menus « Mécanographie », « Ordinateurs » et « Micros ». On peut aussi les parcourir <a href="{{ "generations/" | relURL }}">par génération</a>.</p>{{ end }}

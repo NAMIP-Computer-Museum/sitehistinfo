@@ -1,0 +1,3 @@
+{{- with .PageInner.Resources.Get .Destination }}{{ $g := . }}{{ $i := . }}{{ if gt .Width 1000 }}{{ $i = .Process "resize 1000x webp" }}{{ end -}}
+<a class="photo" href="{{ $g.RelPermalink }}"><img src="{{ $i.RelPermalink }}" width="{{ $i.Width }}" height="{{ $i.Height }}" alt="{{ $.PlainText | default (printf "Photo : %s" $.Page.Title) }}" loading="lazy"></a>
+{{- else }}{{ errorf "Image introuvable : %s dans %s" .Destination .Page.Path }}{{ end -}}
